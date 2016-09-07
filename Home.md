@@ -1,2 +1,2 @@
 ## Helpers
-* [Icon](helper/icon.md)
+* [Icon](helper/Icon.md)

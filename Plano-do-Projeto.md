@@ -12,5 +12,7 @@ As tarefas estão categorizadas em sete disciplinas: análise, requisitos, desig
 
 ### Fases do processo
 
-1. **Concepção** - Esta é a primeira fase do processo, onde os Stakeholders e o desenvolvedor colaboram para determinar o escopo e os objetivos do projeto, e determinar se o projeto deve continuar;
-2. Elaboração - Segunda das quatro fases no ciclo de vida do projeto, quando riscos arquiteturais significantes são tratados;
+1. **Concepção** - Determinação do escopo e dos objetivos do projeto;
+2. **Elaboração** - Tratamento da arquitetura do sistema;
+3. **Construção** - Implementação e teste da maior parte do software;
+4. **Transição** -  Transição do software para o ambiente do cliente e obtenção da concordância dos Stakeholders de que o desenvolvimento do produto está completo.

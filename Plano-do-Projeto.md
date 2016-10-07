@@ -10,9 +10,7 @@ O desenvolvimento será dividido em quatro fases, seguindo os princípios do [Pr
 
 As tarefas estão categorizadas em sete disciplinas: análise, requisitos, design (projeto), testes, gestão do projeto, implementação e implantação. 
 
-### Fase: Concepção
-### Fase: Elaboração
-### Fase: Construção
-### Fase: Transição
+### Fases do processo
 
-
+1. **Concepção** - Esta é a primeira fase do processo, onde os Stakeholders e o desenvolvedor colaboram para determinar o escopo e os objetivos do projeto, e determinar se o projeto deve continuar;
+2. Elaboração - Segunda das quatro fases no ciclo de vida do projeto, quando riscos arquiteturais significantes são tratados;

@@ -12,10 +12,29 @@ As tarefas estão categorizadas em sete disciplinas: análise, requisitos, desig
 
 ### Fases do processo
 
-1. **Concepção** - Determinação do escopo e dos objetivos do projeto;
-2. **Elaboração** - Tratamento da arquitetura do sistema;
-3. **Construção** - Implementação e teste da maior parte do software;
-4. **Transição** -  Transição do software para o ambiente do cliente e obtenção da concordância dos Stakeholders de que o desenvolvimento do produto está completo.
+#### 1. Fase de Concepção
+
+* **Objetivo**: Determinar o escopo e os objetivos do projeto;
+* **Início**: 08/10/2016;
+* **Previsão de término**: 16/10/2016.
+
+#### 2. Fase de Elaboração
+
+* **Objetivo**: Desenvolver a arquitetura do sistema e projetar suas funcionalidades;
+* **Previsão de Início**: 17/10/2016;
+* **Previsão de término**: 13/11/2016.
+
+#### 3. Fase de Construção
+
+* **Objetivo**: Implementar e testar da maior parte do software;
+* **Previsão de Início**: 14/11/2016;
+* **Previsão de término**: 15/01/2017.
+
+#### 3. Fase de Transição
+
+* **Objetivo**: Implantar o software para no ambiente do cliente e obter da concordância dos _stakeholders_ de que o desenvolvimento do produto está completo;
+* **Previsão de Início**: 16/01/2017;
+* **Previsão de término**: 23/01/2017.
 
 ### Marcos (milestones)
 #### Marco 1: Objetivos
@@ -40,7 +59,7 @@ As tarefas estão categorizadas em sete disciplinas: análise, requisitos, desig
 
 #### Marco 3: Capacidade operacional inicial
 
-* **Previsão**: 16/01/2017 (final da fase de Construção);
+* **Previsão**: 15/01/2017 (final da fase de Construção);
 * **Objetivos**:
  1. 100% do backlog implementado.
 
@@ -48,5 +67,6 @@ As tarefas estão categorizadas em sete disciplinas: análise, requisitos, desig
 
 * **Previsão**: 23/01/2017 (final da fase de transição);
 * **Objetivos**:
- 1. Sistema implantado no ambiente de produção;
- 2. Usuários treinados.
+ 1. Sistema implantado no ambiente do cliente;
+ 2. Usuários treinados;
+ 3. Sistema homologado.

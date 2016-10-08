@@ -16,3 +16,20 @@ As tarefas estão categorizadas em sete disciplinas: análise, requisitos, desig
 2. **Elaboração** - Tratamento da arquitetura do sistema;
 3. **Construção** - Implementação e teste da maior parte do software;
 4. **Transição** -  Transição do software para o ambiente do cliente e obtenção da concordância dos Stakeholders de que o desenvolvimento do produto está completo.
+
+### Marcos (milestones)
+#### Marco 1: Objetivos
+
+* Previsão: 16/10/2016
+
+#### Marco 2: Arquitetura
+
+* Previsão: 13/11/2016
+
+#### Marco 3: Capacidade operacional inicial
+
+* Previsão: 16/01/2017
+
+#### Marco 4: Liberação do produto
+
+* Previsão: 23/01/2017

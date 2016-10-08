@@ -1,3 +1,3 @@
-* [Plano do Projeto](Plano do Projeto)
-* [Visão](Visão)
-* [Cronograma](Cronograma)
+* [[Cronograma]]
+* [[Plano do Projeto]]
+* [[Visão]]

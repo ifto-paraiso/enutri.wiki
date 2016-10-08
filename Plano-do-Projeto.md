@@ -1,6 +1,6 @@
 ## Introdução
 
-Este plano abrange a concepção do projeto **Enutri** e a implementação dos componentes básicos de seu funcionamento.
+Este artefato registra todas as informações necessárias para gerenciar o projeto Enutri. Seu principal objetivo consiste em definir um plano genérico, contendo as fases e os marcos do projeto.
 
 ## Organização do projeto
 

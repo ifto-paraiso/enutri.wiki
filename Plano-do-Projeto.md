@@ -36,7 +36,7 @@ As tarefas estão categorizadas em sete disciplinas: análise, requisitos, desig
 * **Previsão de Início**: 16/01/2017;
 * **Previsão de término**: 23/01/2017.
 
-### Marcos (milestones)
+### Marcos (_milestones_)
 #### Marco 1: Objetivos
 
 * **Previsão**: 16/10/2016 (final da fase de Concepção);
@@ -45,7 +45,7 @@ As tarefas estão categorizadas em sete disciplinas: análise, requisitos, desig
  2. Requisitos principais do sistema identificados;
  4. Ciclo de vida do desenvolvimento descrito;
  3. Projeto planejado;
- 4. Consenso obtido entre os stakeholders.
+ 4. Consenso obtido entre os _stakeholders_.
 
 #### Marco 2: Arquitetura
 

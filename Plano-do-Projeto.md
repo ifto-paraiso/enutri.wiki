@@ -20,7 +20,7 @@ As tarefas estão categorizadas em sete disciplinas: análise, requisitos, desig
 ### Marcos (milestones)
 #### Marco 1: Objetivos
 
-* **Previsão**: 16/10/2016
+* **Previsão**: 16/10/2016 (final da fase de Concepção);
 * **Objetivos**:
  1. Escopo do projeto definido;
  2. Requisitos principais do sistema identificados;
@@ -30,7 +30,7 @@ As tarefas estão categorizadas em sete disciplinas: análise, requisitos, desig
 
 #### Marco 2: Arquitetura
 
-* **Previsão**: 13/11/2016
+* **Previsão**: 13/11/2016 (final da fase de Elaboração);
 * **Objetivos**:
  1. Casos de uso especificados;
  2. Banco de dados implantado;
@@ -40,13 +40,13 @@ As tarefas estão categorizadas em sete disciplinas: análise, requisitos, desig
 
 #### Marco 3: Capacidade operacional inicial
 
-* **Previsão**: 16/01/2017
+* **Previsão**: 16/01/2017 (final da fase de Construção);
 * **Objetivos**:
  1. 100% do backlog implementado.
 
 #### Marco 4: Liberação do produto
 
-* Previsão: 23/01/2017
-* Objetivos:
+* **Previsão**: 23/01/2017 (final da fase de transição);
+* **Objetivos**:
  1. Sistema implantado no ambiente de produção;
  2. Usuários treinados.

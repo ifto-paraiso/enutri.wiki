@@ -43,6 +43,7 @@
  * [[[UC-029] Cadastrar Processo|UC-029]]
  * [[[UC-030] Editar Processo|UC-030]]
  * [[[UC-031] Excluir Processo|UC-031]]
+ * [[[UC-057] Avaliar Processo|UC-057]]
  * [[[UC-053] Emitir Relatório: Resumo do Processo|UC-053]]
  * [[[UC-054] Emitir Relatório: Cardápios do Processo|UC-054]]
  * [[[UC-055] Emitir Relatório: Calendário da Merenda|UC-055]]

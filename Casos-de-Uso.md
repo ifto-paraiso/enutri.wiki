@@ -42,7 +42,7 @@
 * [[[UC-021] Cadastrar Exercício|UC-021]]
 * [[[UC-022] Editar Exercício|UC-022]]
 * [[[UC-023] Excluir Exercício|UC-023]]
-* [[[UC-024] Inserir UEx no Exercício|UC-024]]
+* [[[UC-024] Incluir UEx no Exercício|UC-024]]
 * [[[UC-025] Editar UEx do Exercício|UC-025]]
 * [[[UC-026] Remover UEx do Exercício|UC-026]]
 

@@ -96,4 +96,5 @@
 * [[[UC-059] Visualizar Usuário|UC-058]]
 * [[[UC-060] Cadastrar Usuário|UC-060]]
 * [[[UC-061] Editar Usuário|UC-061]]
+* [[[UC-071] Alterar Senha do Usuário|UC-071]]
 * [[[UC-062] Excluir Usuário|UC-062]]

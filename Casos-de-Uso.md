@@ -46,6 +46,9 @@
 
 ### Gestão de Preparações
 
+ * [[[UC-032] |UC-0]]
+ * [[[UC-0] |UC-0]]
+
 ### Gestão de Cardápios do Processo
 
 ### Centralização de Processos

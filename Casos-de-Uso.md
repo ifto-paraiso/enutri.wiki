@@ -46,10 +46,21 @@
 
 ### Gestão de Preparações
 
- * [[[UC-032] |UC-0]]
- * [[[UC-0] |UC-0]]
+ * [[[UC-032] Listar Preparações|UC-032]]
+ * [[[UC-033] Visualizar Preparação|UC-033]]
+ * [[[UC-034] Cadastrar Preparação|UC-034]]
+ * [[[UC-035] Editar Preparação|UC-035]]
+ * [[[UC-036] Excluir Preparação|UC-036]]
 
 ### Gestão de Cardápios do Processo
+
+ * [[[UC-037] Cadastrar Cardápio|UC-037]]
+ * [[[UC-038] Visualizar Cardápio|UC-038]]
+ * [[[UC-039] Editar Cardápio|UC-039]]
+ * [[[UC-040] Excluir Cardápio|UC-040]]
+ * [[[UC-041] Usar Preparação|UC-041]]
+ * [[[UC-042] Editar Ingredientes|UC-042]]
+ * [[[UC-043] Editar Atendimentos|UC-043]]
 
 ### Centralização de Processos
 

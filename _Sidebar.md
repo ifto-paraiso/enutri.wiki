@@ -10,7 +10,7 @@
 #### Requisitos
 
 * [[Visão]]
-* [[Casos de Uso|Modelo de Casos de Uso]]
+* [[Casos de Uso]]
 * [[Glossário]]
 
 #### Implementação

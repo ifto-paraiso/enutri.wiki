@@ -12,8 +12,29 @@
  * [[[UC-007] Visualizar Alimento|UC-007]]
  * [[[UC-008] Cadastrar Alimento|UC-008]]
  * [[[UC-009] Editar Alimento|UC-009]]
- * [[[UC-010]|UC-010]]
- * [[[UC-011]|UC-011]]
- * [[[UC-012]|UC-012]]
- * [[[UC-013]|UC-013]]
- * [[[UC-014]|UC-014]]
+ * [[[UC-010] Excluir Alimento|UC-010]]
+ * [[[UC-011] Inserir Nutriente no Alimento|UC-011]]
+ * [[[UC-012] Editar Nutriente do Alimento|UC-012]]
+ * [[[UC-013] Remover Nutriente do Alimento|UC-013]]
+
+### Gestão de Unidades Executoras
+
+ * [[[UC-014] Listar Unidades Executoras|UC-014]]
+ * [[[UC-015] Visualizar Unidade Executora|UC-015]]
+ * [[[UC-016] Cadastrar Unidade Executora|UC-016]]
+ * [[[UC-017] Editar Unidade Executora|UC-017]]
+ * [[[UC-018] Excluir Unidade Executora|UC-018]]
+
+### Gestão de Exercícios
+
+ * [[[UC-019] Listar Exercícios|UC-019]]
+ * [[[UC-020] Visualizar Exercício|UC-020]]
+ * [[[UC-021] Cadastrar Exercício|UC-021]]
+ * [[[UC-022] Editar Exercício|UC-022]]
+ * [[[UC-023] Excluir Exercício|UC-023]]
+ * [[[UC-024] Inserir UEx no Exercício|UC-024]]
+ * [[[UC-025] Editar UEx do Exercício|UC-025]]
+ * [[[UC-026] Remover UEx do Exercício|UC-026]]
+
+ * [[[UC-0] |UC-0]]
+ * [[[UC-0] |UC-0]]

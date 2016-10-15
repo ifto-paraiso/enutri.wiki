@@ -43,10 +43,11 @@ O sistema tem por objetivo, inicialmente, a informatização do processo de [[pl
 
 Relação de funcionalidades previstas:
 
-* **Gestão de [[Exercícios|Exercício Financeiro]]** -
-* **Gestão de Alimentos** -
+* **Gestão de [[Exercícios|Exercício Financeiro]]** - Os Processos de Execução da Alimentação deverão estar relacionados a um [[Exercício Financeiro]]. Os Exercícios deverão ser gerenciáveis, ou seja, deverá ser possível criar, editar e excluir Exercícios.
+
+* **Gestão de Alimentos** - Os alimentos (elementos fundamentais dos cardápios) deverão estar armazenados em uma base gerenciável, contendo seus atributos necessários à instrução das informações nutricionais.
 * **Gestão de [[Unidades Executoras|Unidade Executora]]**
-* **Gestão de Processos** -
+* **Gestão de [[Processos de Execução da Alimentação|Processo de Execução da Alimentação]]** -
 * **Gestão de Preparações** -
 * **Gestão de Cardápios** -
 * **Emissão de Relatórios** -

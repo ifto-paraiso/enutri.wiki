@@ -59,15 +59,29 @@ O sistema tem por objetivo, inicialmente, a informatização do processo de [[pl
 
 * **[RF-08] Emissão de Relatórios** - O sistema deverá emitir inicialmente quatro relatórios:
 
- * **[RF-09] Resumo Sintético do Processo** - Contém as informações básicas do processo, a relação de cardápios e a tabela da média diária dos valores nutricionais servidos.
+ * **Resumo Sintético do Processo** - Contém as informações básicas do processo, a relação de cardápios e a tabela da média diária dos valores nutricionais servidos.
 
- * **[RF-10] Cardápios** - Relação de cardápios de um processo, contendo seus ingredientes, quantidade per capita, macronutrientes e datas de atendimento.
+ * **Cardápios** - Relação de cardápios de um processo, contendo seus ingredientes, quantidade per capita, macronutrientes e datas de atendimento.
 
- * **[RF-11] Calendário do Processo** - Relação de cardápios de um processo ordenada por data de atendimento.
+ * **Calendário do Processo** - Relação de cardápios de um processo ordenada por data de atendimento.
 
- * **[RF-12] Previsão de Aquisição de Alimentos** - Relação de todos os alimentos, bem como suas respectivas quantidades, a serem utilizados em um processo.
+ * **Previsão de Aquisição de Alimentos** - Relação de todos os alimentos, bem como suas respectivas quantidades, a serem utilizados em um processo.
+
+* **[RF-09] Gestão de Usuários** - O acesso ao sistema deverá ser restrito a usuários cadastrados em uma base gerenciável. Os usuários deverão ser classificados de acordo com um nível de acesso. Cada nível deverá ter a acesso apenas às funcionalidades determinadas.
 
 ### 4.2.2. Requisitos Não Funcionais
+
+* **[RNF-01] Sistema WEB** - O sistema deverá ter todas as suas funcionalidades plenamente disponíveis através de um navegador _web_.
+
+* **[RNF-02] Interface consistente** - O sistema deverá ter uma interface amigável. Todas as páginas deverão ter consistência visual.
+
+* **[RNF-03] Alta disponibilidade** - O sistema deverá estar disponível em 99% do tempo, priorizado o intervalo compreendido das 6h às 19h, de segunda-feira a sexta-feira.
+
+* **[RNF-04] Modularidade** -
+
+* **[RNF-05] Licenciamento Livre** -
+
+* **[RNF-06] _Backups_ frequentes** - 
 
 ### 4.2.3. Licenciamento e instalação
 

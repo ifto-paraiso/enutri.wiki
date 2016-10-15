@@ -43,6 +43,10 @@
  * [[[UC-029] Cadastrar Processo|UC-029]]
  * [[[UC-030] Editar Processo|UC-030]]
  * [[[UC-031] Excluir Processo|UC-031]]
+ * [[[UC-053] Emitir Relatório: Resumo do Processo|UC-053]]
+ * [[[UC-054] Emitir Relatório: Cardápios do Processo|UC-054]]
+ * [[[UC-055] Emitir Relatório: Calendário da Merenda|UC-055]]
+ * [[[UC-056] Emitir Relatório: Previsão de Aquisição de Alimentos|UC-056]]
 
 ### Gestão de Preparações
 
@@ -63,5 +67,15 @@
  * [[[UC-043] Editar Atendimentos|UC-043]]
 
 ### Centralização de Processos
+
+ * [[[UC-044] Listar Centralizações|UC-044]]
+ * [[[UC-045] Visualizar Centralização|UC-045]]
+ * [[[UC-046] Cadastrar Centralização|UC-046]]
+ * [[[UC-047] Editar Centralização|UC-047]]
+ * [[[UC-048] Incluir Processo na Centralização|UC-048]]
+ * [[[UC-049] Remover Processo da Centralização|UC-049]]
+ * [[[UC-050] Emitir Relatório: Resumo da Centralização|UC-050]]
+ * [[[UC-051] Emitir Relatório: Previsão de Aquisição Centralizada|UC-051]]
+ * [[[UC-052] Emitir Relatório: Mapa de Distribuição de Alimentos|UC-052]]
 
 ### Gestão de Usuários

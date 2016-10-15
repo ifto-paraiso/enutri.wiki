@@ -36,5 +36,18 @@
  * [[[UC-025] Editar UEx do Exercício|UC-025]]
  * [[[UC-026] Remover UEx do Exercício|UC-026]]
 
- * [[[UC-0] |UC-0]]
- * [[[UC-0] |UC-0]]
+### Gestão de Processos
+
+ * [[[UC-027] Listar Processos|UC-027]]
+ * [[[UC-028] Visualizar Processo|UC-028]]
+ * [[[UC-029] Cadastrar Processo|UC-029]]
+ * [[[UC-030] Editar Processo|UC-030]]
+ * [[[UC-031] Excluir Processo|UC-031]]
+
+### Gestão de Preparações
+
+### Gestão de Cardápios do Processo
+
+### Centralização de Processos
+
+### Gestão de Usuários

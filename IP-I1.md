@@ -3,7 +3,7 @@
 ## Cronograma
 
 * **Início**: 08/10/2016
-* **Término**: 14/10/2016
+* **Término**: 15/10/2016
 
 ## Objetivos da Iteração
 
@@ -16,3 +16,7 @@
 2. [[Visão]] do Produto aceita;
 
 ## Avaliação
+
+1. O [[Plano do Projeto]] foi elaborado e aceito;
+2. A [[Visão]] foi elaborada e aceita;
+3. Necessária nova iteração para elaboração inicial do [[Modelo de Casos de Uso]] e refinamento dos requisitos.

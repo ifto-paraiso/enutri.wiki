@@ -5,6 +5,10 @@
 * [[[UC-003] Cadastrar Nutriente|UC-003]]
 * [[[UC-004] Editar Nutriente|UC-004]]
 * [[[UC-005] Excluir Nutriente|UC-005]]
+* [[[UC-063] Listar Referências Nutricionais|UC-063]]
+* [[[UC-064] Exibir Referência Nutricional|UC-064]]
+* [[[UC-065] Cadastrar Referência Nutricional|UC-065]]
+* [[[UC-066] Excluir Referência Nutricional|UC-066]]
 
 ### Gestão de Alimentos
 

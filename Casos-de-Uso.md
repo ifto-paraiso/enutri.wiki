@@ -1,3 +1,15 @@
+## Atores
+
+* **Usuário do Sistema** -
+* **Coordenador de Apoio Escolar** -
+* **Assistente Administrativo** -
+* **Coordenador da Alimentação Escolar** -
+* **Nutricionista** -
+
+![](https://github.com/renatouchoa/enutri/blob/artefatos/uc-modelos/Atores.png)
+
+## Funcionalidades
+
 ### Gestão da Base Nutricional
 
 * [[[UC-001] Listar Nutrientes|UC-001]]

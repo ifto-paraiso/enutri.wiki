@@ -1,25 +1,25 @@
-# Introdução
+# 1. Introdução
 
 Este artefato contém a definição da visão das partes interessadas a respeito do produto a ser desenvolvido, especificada em termos das principais características, necessidades e restrições. Contém um esboço dos principais requisitos vislumbrados para o sistema.
 
-# Posicionamento
+# 2. Posicionamento
 
-## Definição do problema
+## 2.1. Definição do problema
 
 * **O Problema**: A Coordenação da [[Alimentação Escolar|PNAE]] do município de [[Paraíso do Tocantins]] enfrenta dificuldades no planejamento e no [[controle nutricional]] dos [[cardápios]].
 * **Afeta**: Todos os envolvidos na gestão do [[PNAE]] no âmbito municipal (nutricionista, coordenadores, gestores e assistentes): 
 * **Impacto**: Ineficiência do controle nutricional dos cardápios e dos processos administrativos; 
 * **A solução deve:** Ser uma solução informatizada para a gestão das informações, provendo recursos para elaboração de cardápios e previsões de aquisição de alimentos.
 
-## Descrição do produto
+## 2.2. Descrição do produto
 
 * **Público-alvo**: Todos os envolvidos na gestão do [[PNAE]] no município de Paraíso do Tocantins (nutricionista, coordenadores, gestores e assistentes);
 * **Descrição sintética**: Sistema de apoio à gestão da alimentação escolar;
 * **O produto**: Uma solução _open source_ para auxiliar na elaboração de [[cardápios|Cardápio]] e [[previsões de aquisição de alimentos|Previsão de Aquisição de Alimentos]] do PNAE.
 
-# Partes interessadas
+# 3. Partes interessadas
 
-## Descrição das partes interessadas
+## 3.1. Descrição das partes interessadas
 
 * **Nutricionista** - 
 
@@ -29,50 +29,54 @@ Este artefato contém a definição da visão das partes interessadas a respeito
 
 * **Coordenador de Apoio Escolar** -
 
-## Ambiente
+## 3.2. Ambiente
 
 Os usuários deverão ter acesso à internet através de um computador _[[desktop|Desktop]]_ e utilizar uma impressora para impressão dos relatórios gerados pelo sistema.
 
-# Visão do produto
+# 4. Visão do produto
 
-## Perspectiva geral
+## 4.1. Perspectiva geral
 
 O sistema tem por objetivo, inicialmente, a informatização do processo de [[planejamento da alimentação escolar|Planejamento da Alimentação Escolar]], que consiste no planejamento dos cardápios e na emissão de previsões de aquisição de alimentos.
 
-## Funcionalidades
+## 4.2. Funcionalidades
 
-Relação de funcionalidades previstas:
+### 4.2.1. Requisitos Funcionais
 
-* **Gestão de [[Exercícios|Exercício Financeiro]]** - Os Processos de Execução da Alimentação deverão estar relacionados a um [[Exercício Financeiro]]. Os Exercícios deverão ser gerenciáveis, ou seja, deverá ser possível criar, editar e excluir Exercícios.
+* **[RF-01] Gestão de [[Exercícios|Exercício Financeiro]]** - Os Processos de Execução da Alimentação deverão estar relacionados a um [[Exercício Financeiro]]. Os Exercícios deverão ser gerenciáveis, ou seja, deverá ser possível criar, editar e excluir Exercícios.
 
-* **Gestão de Alimentos** - Os alimentos (elementos fundamentais dos cardápios) deverão estar armazenados em uma base gerenciável, contendo seus atributos necessários à instrução das informações nutricionais.
+* **[RF-02] Gestão de Alimentos** - Os alimentos (elementos fundamentais dos cardápios) deverão estar armazenados em uma base gerenciável, contendo seus atributos necessários à instrução das informações nutricionais.
 
-* **Gestão de [[Unidades Executoras|Unidade Executora]]** - As Unidades Executoras deverão ser armazenadas em uma base gerenciável, ou seja, deverá ser possível criar, editar e excluir Unidades Executoras.
+* **[RF-03] Gestão de [[Unidades Executoras|Unidade Executora]]** - As Unidades Executoras deverão ser armazenadas em uma base gerenciável, ou seja, deverá ser possível criar, editar e excluir Unidades Executoras.
 
-* **Gestão de [[Processos de Execução da Alimentação|Processo de Execução da Alimentação]]** - 
+* **[RF-04] Gestão de [[Processos de Execução da Alimentação|Processo de Execução da Alimentação]]** - 
 
-* **Centralização de Processos** - Deverá ser possível elaborar Processos compostos de outros Processos. Isso se faz necessário para a 
+* **[RF-05] Centralização de Processos** - Deverá ser possível elaborar Processos compostos de outros Processos. Isso se faz necessário para a elaboração de licitações centralizadas.
 
-* **Gestão de Preparações** 
+* **[RF-06] Gestão de Preparações** - O sistema deverá possuir uma base gerenciável de preparações (cardápios pré-definidos) para evitar repetição de trabalho pelos usuários.
 
-* **Gestão de Cardápios** -
+* **[RF-07] Gestão de Cardápios** - Os processos serão compostos pelos cardápios. O sistema deverá permitir a inclusão, edição e exclusão de cardápios de um processo.
 
-* **Emissão de Relatórios** -
+* **[RF-08] Emissão de Relatórios** - O sistema deverá emitir inicialmente quatro relatórios:
 
- * **Resumo Sintético do Processo** -
+ * **[RF-09] Resumo Sintético do Processo** - Contém as informações básicas do processo, a relação de cardápios e a tabela da média diária dos valores nutricionais servidos.
 
- * **Cardápios** -
+ * **[RF-10] Cardápios** - Relação de cardápios de um processo, contendo seus ingredientes, quantidade per capita, macronutrientes e datas de atendimento.
 
- * **Calendário do Processo** -
+ * **[RF-11] Calendário do Processo** - Relação de cardápios de um processo ordenada por data de atendimento.
 
- * **Previsão de Aquisição de Alimentos** -
+ * **[RF-12] Previsão de Aquisição de Alimentos** - Relação de todos os alimentos, bem como suas respectivas quantidades, a serem utilizados em um processo.
 
-## Outros requisitos
+### 4.2.2. Requisitos Não Funcionais
 
-## Licenciamento
+### 4.2.3. Licenciamento e instalação
 
-## Instalação
+O sistema será desenvolvido para atender as necessidades específicas da Coordenação da Alimentação Escolar do município de Paraíso do Tocantins. Todo o código-fonte será disponibilizado em repositório público (GitHub) sob licença GPL v3.
 
-# Restrições
+Os mantenedores do código-fonte do repositório original não se responsabilizarão por outras instalações ou [[forks|Fork]].
 
-# Interligação com outros sistemas
+## 4.3. Interligação com outros sistemas
+
+Neste momento não existem interligações com outros sistemas. Porém, em atualizações futuras pode ser considerado o interfaceamento com o [[Sistema de Gestão de Prestação de Contas do FNDE|SIGPC]].
+
+# 5. Restrições

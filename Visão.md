@@ -77,11 +77,9 @@ O sistema tem por objetivo, inicialmente, a informatização do processo de [[pl
 
 * **[RNF-03] Alta disponibilidade** - O sistema deverá estar disponível em 99% do tempo, priorizado o intervalo compreendido das 6h às 19h, de segunda-feira a sexta-feira.
 
-* **[RNF-04] Modularidade** -
+* **[RNF-04] Modularidade** - O sistema deverá ser desenvolvido de forma modular, facilitando o acréscimo de novas funcionalidades no futuro.
 
-* **[RNF-05] Licenciamento Livre** -
-
-* **[RNF-06] _Backups_ frequentes** - 
+* **[RNF-05] Licenciamento Livre** - O sistema deverá ter seu código-fonte aberto distribuído sob licença livre.
 
 ### 4.2.3. Licenciamento e instalação
 
@@ -94,3 +92,6 @@ Os mantenedores do código-fonte do repositório original não se responsabiliza
 Neste momento não existem interligações com outros sistemas. Porém, em atualizações futuras pode ser considerado o interfaceamento com o [[Sistema de Gestão de Prestação de Contas do FNDE|SIGPC]].
 
 # 5. Restrições
+
+1. O desenvolvimento do sistema não levará em consideração a sua utilização através de dispositivos móveis;
+2. A manutenção do sistema, bem como a realização de backups, será de responsabilidade do cliente;

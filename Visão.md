@@ -15,21 +15,43 @@ Este artefato contém a definição da visão das partes interessadas a respeito
 
 * **Público-alvo**: Todos os envolvidos na gestão do [[PNAE]] no município de Paraíso do Tocantins (nutricionista, coordenadores, gestores e assistentes);
 * **Descrição sintética**: Sistema de apoio à gestão da alimentação escolar;
-* **O produto**: Uma solução _open source_ para auxiliar na [[cardápios|Cardápio]] e [[previsões de aquisição de alimentos|Previsão de Aquisição de Alimentos]] do PNAE.
+* **O produto**: Uma solução _open source_ para auxiliar na elaboração de [[cardápios|Cardápio]] e [[previsões de aquisição de alimentos|Previsão de Aquisição de Alimentos]] do PNAE.
 
 # Partes interessadas
 
 ## Descrição das partes interessadas
 
-### Nutricionista
+* **Nutricionista** - 
 
-### Coordenador da Alimentação Escolar
+* **Coordenador da Alimentação Escolar** - 
 
-### Assistente Administrativo
+* **Assistente Administrativo** -
 
-### Coordenador de Apoio Escolar
+* **Coordenador de Apoio Escolar** -
 
 ## Ambiente
+
+Os usuários deverão ter acesso à internet através de um computador _[[desktop|Desktop]]_ e utilizar uma impressora para impressão dos relatórios gerados pelo sistema.
+
 # Visão do produto
+
+## Perspectiva geral
+
+O sistema tem por objetivo, inicialmente, a informatização do processo de [[planejamento da alimentação escolar|Planejamento da Alimentação Escolar]], que consiste no planejamento dos cardápios e na emissão de previsões de aquisição de alimentos.
+
 ## Funcionalidades
+
+Relação de funcionalidades previstas:
+
+* **Gestão de [[Exercícios|Exercício Financeiro]]** -
+* **Gestão de Alimentos** -
+* **Gestão de [[Unidades Executoras|Unidade Executora]]**
+* **Gestão de Processos** -
+* **Gestão de Preparações** -
+* **Gestão de Cardápios** -
+* **Emissão de Relatórios** -
+ * **Resumo Sintético do Processo** -
+ * **Cardápios** -
+ * **Previsão de Aquisição de Alimentos** -
+
 # Outros requisitos

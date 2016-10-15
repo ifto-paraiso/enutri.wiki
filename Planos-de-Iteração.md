@@ -2,7 +2,7 @@ Relação dos planos de iteração do projeto, organizados em ordem cronológica
 
 ### Fase de Concepção
 
-* [[Iniciação do projeto|IP/I1]]
+* [[[IP-I1]Iniciação do projeto|IP/I1]]
 
 ### Fase de Elaboração
 

@@ -83,6 +83,7 @@
 * [[[UC-045] Visualizar Centralização|UC-045]]
 * [[[UC-046] Cadastrar Centralização|UC-046]]
 * [[[UC-047] Editar Centralização|UC-047]]
+* [[[UC-070] Excluir Centralização|UC-070]]
 * [[[UC-048] Incluir Processo na Centralização|UC-048]]
 * [[[UC-049] Remover Processo da Centralização|UC-049]]
 * [[[UC-050] Emitir Relatório: Resumo da Centralização|UC-050]]

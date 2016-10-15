@@ -46,13 +46,33 @@ Relação de funcionalidades previstas:
 * **Gestão de [[Exercícios|Exercício Financeiro]]** - Os Processos de Execução da Alimentação deverão estar relacionados a um [[Exercício Financeiro]]. Os Exercícios deverão ser gerenciáveis, ou seja, deverá ser possível criar, editar e excluir Exercícios.
 
 * **Gestão de Alimentos** - Os alimentos (elementos fundamentais dos cardápios) deverão estar armazenados em uma base gerenciável, contendo seus atributos necessários à instrução das informações nutricionais.
-* **Gestão de [[Unidades Executoras|Unidade Executora]]**
-* **Gestão de [[Processos de Execução da Alimentação|Processo de Execução da Alimentação]]** -
-* **Gestão de Preparações** -
+
+* **Gestão de [[Unidades Executoras|Unidade Executora]]** - As Unidades Executoras deverão ser armazenadas em uma base gerenciável, ou seja, deverá ser possível criar, editar e excluir Unidades Executoras.
+
+* **Gestão de [[Processos de Execução da Alimentação|Processo de Execução da Alimentação]]** - 
+
+* **Centralização de Processos** - Deverá ser possível elaborar Processos compostos de outros Processos. Isso se faz necessário para a 
+
+* **Gestão de Preparações** 
+
 * **Gestão de Cardápios** -
+
 * **Emissão de Relatórios** -
+
  * **Resumo Sintético do Processo** -
+
  * **Cardápios** -
+
+ * **Calendário do Processo** -
+
  * **Previsão de Aquisição de Alimentos** -
 
-# Outros requisitos
+## Outros requisitos
+
+## Licenciamento
+
+## Instalação
+
+# Restrições
+
+# Interligação com outros sistemas

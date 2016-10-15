@@ -1,4 +1,4 @@
-###  Artefatos do Projeto
+###  Produtos de Trabalho
 
 #### Gestão do Projeto
 

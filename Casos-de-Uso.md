@@ -31,6 +31,8 @@
 * [[[UC-012] Editar Nutriente do Alimento|UC-012]]
 * [[[UC-013] Remover Nutriente do Alimento|UC-013]]
 
+![](https://github.com/renatouchoa/enutri/blob/artefatos/uc-modelos/Gest%C3%A3o%20de%20Alimentos.png)
+
 ### Gestão de Unidades Executoras
 
 * [[[UC-014] Listar Unidades Executoras|UC-014]]
@@ -38,6 +40,8 @@
 * [[[UC-016] Cadastrar Unidade Executora|UC-016]]
 * [[[UC-017] Editar Unidade Executora|UC-017]]
 * [[[UC-018] Excluir Unidade Executora|UC-018]]
+
+![](https://github.com/renatouchoa/enutri/blob/artefatos/uc-modelos/Gest%C3%A3o%20de%20Unidades%20Executoras.png)
 
 ### Gestão de Exercícios
 
@@ -49,6 +53,8 @@
 * [[[UC-024] Incluir UEx no Exercício|UC-024]]
 * [[[UC-025] Editar UEx do Exercício|UC-025]]
 * [[[UC-026] Remover UEx do Exercício|UC-026]]
+
+![](https://github.com/renatouchoa/enutri/blob/artefatos/uc-modelos/Gest%C3%A3o%20de%20Exerc%C3%ADcios.png)
 
 ### Gestão de Processos
 
@@ -63,6 +69,8 @@
 * [[[UC-055] Emitir Relatório: Calendário da Merenda|UC-055]]
 * [[[UC-056] Emitir Relatório: Previsão de Aquisição de Alimentos|UC-056]]
 
+![](https://github.com/renatouchoa/enutri/blob/artefatos/uc-modelos/Gest%C3%A3o%20de%20Processos.png)
+
 ### Gestão de Preparações
 
 * [[[UC-032] Listar Preparações|UC-032]]
@@ -70,6 +78,8 @@
 * [[[UC-034] Cadastrar Preparação|UC-034]]
 * [[[UC-035] Editar Preparação|UC-035]]
 * [[[UC-036] Excluir Preparação|UC-036]]
+
+![](https://github.com/renatouchoa/enutri/blob/artefatos/uc-modelos/Gest%C3%A3o%20de%20Prepara%C3%A7%C3%B5es.png)
 
 ### Gestão de Cardápios do Processo
 
@@ -80,6 +90,8 @@
 * [[[UC-041] Usar Preparação|UC-041]]
 * [[[UC-042] Editar Ingredientes|UC-042]]
 * [[[UC-043] Editar Atendimentos|UC-043]]
+
+![](https://github.com/renatouchoa/enutri/blob/artefatos/uc-modelos/Gest%C3%A3o%20de%20Card%C3%A1pios.png)
 
 ### Centralização de Processos
 
@@ -94,6 +106,8 @@
 * [[[UC-051] Emitir Relatório: Previsão de Aquisição Centralizada|UC-051]]
 * [[[UC-052] Emitir Relatório: Mapa de Distribuição de Alimentos|UC-052]]
 
+![](https://github.com/renatouchoa/enutri/blob/artefatos/uc-modelos/Centraliza%C3%A7%C3%A3o%20de%20Processos.png)
+
 ### Gestão de Usuários
 
 * [[[UC-058] Listar Usuários|UC-058]]
@@ -102,3 +116,5 @@
 * [[[UC-061] Editar Usuário|UC-061]]
 * [[[UC-071] Alterar Senha do Usuário|UC-071]]
 * [[[UC-062] Excluir Usuário|UC-062]]
+
+![](https://github.com/renatouchoa/enutri/blob/artefatos/uc-modelos/Gest%C3%A3o%20de%20Usu%C3%A1rios.png)

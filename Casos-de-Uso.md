@@ -1,12 +1,12 @@
 ### Gestão da Base Nutricional
 
-![Casos de Uso: Gestão da Base Nutricional](https://github.com/renatouchoa/enutri/blob/artefatos/uc-modelos/uc-gestao_da_base_nutricional.png)
-
 * [[[UC-001] Listar Nutrientes|UC-001]]
 * [[[UC-002] Visualizar Nutriente|UC-002]]
 * [[[UC-003] Cadastrar Nutriente|UC-003]]
 * [[[UC-004] Editar Nutriente|UC-004]]
 * [[[UC-005] Excluir Nutriente|UC-005]]
+
+![Casos de Uso: Gestão da Base Nutricional](https://github.com/renatouchoa/enutri/blob/artefatos/uc-modelos/uc-gestao_da_base_nutricional.png)
 
 ### Gestão de Referências Nutricionais
 

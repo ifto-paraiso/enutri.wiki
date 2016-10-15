@@ -6,7 +6,7 @@
 * [[[UC-004] Editar Nutriente|UC-004]]
 * [[[UC-005] Excluir Nutriente|UC-005]]
 
-![Casos de Uso: Gestão da Base Nutricional](https://github.com/renatouchoa/enutri/blob/artefatos/uc-modelos/uc-gestao_da_base_nutricional.png)
+![](https://github.com/renatouchoa/enutri/blob/artefatos/uc-modelos/Gest%C3%A3o%20da%20Base%20Nutricional.png)
 
 ### Gestão de Referências Nutricionais
 
@@ -17,6 +17,8 @@
 * [[[UC-067] Inserir Nutriente na Referência Nutricional|UC-067]]
 * [[[UC-068] Remover Nutriente da Referência Nutricional|UC-068]]
 * [[[UC-069] Editar Nutriente da Referência Nutricional|UC-069]]
+
+![](https://github.com/renatouchoa/enutri/blob/artefatos/uc-modelos/Gest%C3%A3o%20de%20Refer%C3%AAncias%20Nutricionais.png)
 
 ### Gestão de Alimentos
 

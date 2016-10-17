@@ -1,10 +1,10 @@
 ## Atores
 
-* **Usuário do Sistema** -
-* **Coordenador de Apoio Escolar** -
-* **Assistente Administrativo** -
-* **Coordenador da Alimentação Escolar** -
-* **Nutricionista** -
+* **Usuário do Sistema** - Ator base para os demais atores. Representa qualquer usuário do sistema;
+* **Coordenador de Apoio Escolar** - Responsável por planejar a [[Alimentação Escolar]] na [[Unidade Executora]];
+* **Assistente Administrativo** - Colaborador localizado na [[Semec]] responsável por auxiliar a gestão da [[Alimentação Escolar]] na [[Rede de Ensino]];
+* **Coordenador da Alimentação Escolar** - Responsável máximo pela gestão da [[Alimentação Escolar]] da [[Rede de Ensino]];
+* **Nutricionista** - Responsável pela gestão nutricional da [[Alimentação Escolar]] da [[Rede de Ensino]].
 
 ## Casos de Uso
 
@@ -22,3 +22,7 @@
 * [[[UC-12] Alterar Senha|UC-12]]
 * [[[UC-13] Efetuar Login|UC-13]]
 * [[[UC-14] Efetuar Logoff|UC-14]]
+
+## Diagrama de Casos de Uso
+
+![Diagrama de Casos de Uso](https://github.com/renatouchoa/enutri/blob/artefatos/Modelo%20de%20Casos%20de%20Uso.png)

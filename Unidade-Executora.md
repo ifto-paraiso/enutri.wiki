@@ -1,0 +1,1 @@
+Unidade Executora, também identificada pela sigla UEx (plural: UExs), é o termo utilizado para representar uma unidade de ensino (escola, creche, etc.).

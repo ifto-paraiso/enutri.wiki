@@ -100,17 +100,20 @@ Este artefato registra todas as informações necessárias para gerenciar o proj
  2. Usuários treinados;
  3. Sistema homologado.
 
-## 4. Desenvolvimento
+## 4. Metodologias e ferramentas
 
 ### 4.1. Gestão do Projeto
 
+* O Cronograma do projeto será mantido por meio do software Planner.
+* A Lista de Itens de Trabalho será mantida através da ferramenta Projects do GitHub;
+
 ### 4.2. Documentação do Projeto
 
-A documentação da maioria dos artefatos do projeto será mantida através da ferramenta Wiki do GitHub.
+A maioria dos artefatos de documentação do projeto será mantida através da ferramenta Wiki do GitHub.
 
 ### 4.3. Modelagem
 
-A produção de modelos UML será feita através do software Astah Community.
+A produção de modelos UML será feita através do software Astah Community. Os artefatos e os diagramas convertidos em imagem (PNG) estarão disponíveis no _branch_ Artefatos do repositório.
 
 ### 4.4. Codificação
 
@@ -118,4 +121,22 @@ A codificação do sistema utilizará preferencialmente a IDE Netbeans.
 
 ### 4.5. Versionamento
 
+* O versionamento será feito através do sistema GIT;
+
+#### 4.5.1. Repositórios
+
+* O código-fonte será mantido através de um repositório público do GitHub, contendo os seguintes _branches_:
+ * **master** - Código em produção (versão homologada do sistema);
+ * **v1-dev** - Código em versão beta (versão em homologação);
+ * **gh-pages** - Código do website de publicidade do Enutri;
+ * **artefatos** - Demais artefatos do projeto (diagramas UML, etc.).
+
+#### 4.5.2. Regras de versionamento
+
+* O versionamento obedecerá às regras da versão 2.0.0 do [[Versionamento Semântico]];
+
 ### 4.5.
+
+## 5. Lições aprendidas
+
+(A ser redigido no fim do projeto)

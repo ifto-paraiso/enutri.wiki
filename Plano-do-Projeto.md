@@ -16,12 +16,12 @@ As tarefas estão categorizadas em sete disciplinas: análise, requisitos, desig
 
 * **Objetivo**: Determinar o escopo e os objetivos do projeto;
 * **Início**: 08/10/2016;
-* **Previsão de término**: 16/10/2016.
+* **Previsão de término**: 18/10/2016.
 
 #### 2. Fase de Elaboração
 
 * **Objetivo**: Desenvolver a arquitetura do sistema e projetar suas funcionalidades;
-* **Previsão de Início**: 17/10/2016;
+* **Previsão de Início**: 19/10/2016;
 * **Previsão de término**: 13/11/2016.
 
 #### 3. Fase de Construção

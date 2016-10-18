@@ -131,11 +131,9 @@ A codificação do sistema utilizará preferencialmente a IDE Netbeans.
  * **gh-pages** - Código do website de publicidade do Enutri;
  * **artefatos** - Demais artefatos do projeto (diagramas UML, etc.).
 
-#### 4.5.2. Regras de versionamento
+#### 4.5.2. Numeração das versões
 
-* O versionamento obedecerá às regras da versão 2.0.0 do [[Versionamento Semântico]];
-
-### 4.5.
+* A numeração das versões seguirá as regras do [[Versionamento Semântico 2.0.0|http://semver.org/lang/pt-BR/]];
 
 ## 5. Lições aprendidas
 

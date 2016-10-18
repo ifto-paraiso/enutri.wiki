@@ -3,12 +3,13 @@
 ## Cronograma
 
 * **Início**: 08/10/2016
-* **Término**: 15/10/2016
+* **Término**: 18/10/2016
 
 ## Objetivos da Iteração
 
 1. Elaborar o [[Plano do Projeto]];
 2. Elaborar a [[Visão]] do Produto;
+3. Elaborar a descrição inicial da [[Arquitetura]].
 
 ## Critérios de avaliação
 

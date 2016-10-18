@@ -1,3 +1,9 @@
+**Histórico de Revisões**
+
+| Data | Iteração | Descrição |
+|------|----------|-----------|
+| 18/10/2016 | [[IP-I1]] | Elaboração inicial do documento |
+
 # 1. Introdução
 
 Este artefato contém a definição da visão das partes interessadas a respeito do produto a ser desenvolvido, especificada em termos das principais características, necessidades e restrições. Contém um esboço dos principais requisitos vislumbrados para o sistema.

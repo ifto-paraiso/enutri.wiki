@@ -42,10 +42,11 @@ As tarefas estão categorizadas em sete disciplinas: análise, requisitos, desig
 * **Previsão**: 16/10/2016 (final da fase de Concepção);
 * **Objetivos**:
  1. Escopo do projeto definido;
- 2. Requisitos principais do sistema identificados;
- 4. Ciclo de vida do desenvolvimento descrito;
- 3. Projeto planejado;
- 4. Consenso obtido entre os _stakeholders_.
+ 1. Requisitos principais do sistema identificados;
+ 1. Ciclo de vida do desenvolvimento descrito;
+ 1. Abordagem arquitetural definida;
+ 1. Projeto planejado;
+ 1. Consenso obtido entre os _stakeholders_.
 
 #### Marco 2: Arquitetura
 

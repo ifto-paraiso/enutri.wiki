@@ -64,6 +64,13 @@ Este artefato registra todas as informações necessárias para gerenciar o proj
 
 ### 3.2. Marcos (_milestones_)
 
+Data Prevista | Data da Entrega | Objetivos                                                                                                                                                                                                                                                     |
+|-----------------------------------------|---------------|-----------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Marco dos Objetivos                     | 19/10/2016    | -               | 1. Escopo do projeto definido; <br> 1. Requisitos principais do sistema identificados; <br> 1. Ciclo de vida do desenvolvimento descrito; <br> 1. Abordagem arquitetural definida;<br> 1. Projeto planejado; <br> 1. Consenso obtido entre os _stakeholders_. |
+| Marco da Arquitetura                    | 13/11/2016    | -               |                                                                                                                                                                                                                                                               |
+| Marco da Capacidade Operacional Inicial | 15/01/2017    | -               |                                                                                                                                                                                                                                                               |
+| Marco da Liberação do Produto           | 23/01/2017    | -               |                                                                                                                                                                                                                                                               |
+
 #### 3.2.1. Marco 1: Objetivos
 
 * **Previsão**: 18/10/2016 (final da fase de Concepção);

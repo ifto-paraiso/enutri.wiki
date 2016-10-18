@@ -7,16 +7,20 @@
 * [[Planos de Iteração]]
 * [[Visão]]
 
+#### Arquitetura
+
+* [[Documento da Arquitetura]]
+
 #### Requisitos
 
 * [[Visão]]
 * [[Casos de Uso]]
 * [[Glossário]]
 
-#### Implementação
+#### Desenvolvimento
 
 * [[Repositórios de Código]]
 
-#### Testes
+#### Teste
 
 * [[Scripts de Testes]]

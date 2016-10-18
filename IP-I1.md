@@ -1,23 +1,21 @@
 # Plano de Iteração: [IP-I1] Iniciação do Projeto
 
-## Cronograma
+## 1. Cronograma
 
 * **Início**: 08/10/2016
 * **Término**: 18/10/2016
 
-## Objetivos da Iteração
+## 2. Objetivos da Iteração
 
 1. Elaborar o [[Plano do Projeto]];
 2. Elaborar a [[Visão]] do Produto;
-3. Elaborar a descrição inicial da [[Arquitetura]].
+3. Identificar uma [[Arquitetura]] viável.
 
-## Critérios de avaliação
+## 4. Critérios de avaliação
 
-1. [[Plano do Projeto]] aceito;
-2. [[Visão]] do Produto aceita;
+1. [[Plano do Projeto]] elaborado;
+2. [[Visão]] do Produto elaborada;
+1. [[Arquitetura]] candidata identificada;
+1. Consenso obtido entre as partes interessadas.
 
-## Avaliação
-
-1. O [[Plano do Projeto]] foi elaborado e aceito;
-2. A [[Visão]] foi elaborada e aceita;
-3. Necessária nova iteração para elaboração inicial do [[Modelo de Casos de Uso]] e refinamento dos requisitos.
+## 5. Avaliação

@@ -1,5 +1,4 @@
-# Plano de Iteração IP-I1
-# Iniciação do Projeto
+# Plano de Iteração: [IP-I1] Iniciação do Projeto
 
 ## Cronograma
 

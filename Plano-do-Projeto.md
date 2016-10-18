@@ -99,3 +99,23 @@ Este artefato registra todas as informações necessárias para gerenciar o proj
  1. Sistema implantado no ambiente do cliente;
  2. Usuários treinados;
  3. Sistema homologado.
+
+## 4. Desenvolvimento
+
+### 4.1. Gestão do Projeto
+
+### 4.2. Documentação do Projeto
+
+A documentação da maioria dos artefatos do projeto será mantida através da ferramenta Wiki do GitHub.
+
+### 4.3. Modelagem
+
+A produção de modelos UML será feita através do software Astah Community.
+
+### 4.4. Codificação
+
+A codificação do sistema utilizará preferencialmente a IDE Netbeans.
+
+### 4.5. Versionamento
+
+### 4.5.

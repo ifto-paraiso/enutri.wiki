@@ -27,24 +27,3 @@
 | RS-08 | Suportabilidade | As dependências do sistema deverão ser atualizadas semanalmente.                            |
 | RS-09 | Suportabilidade | Os softwares do servidor da aplicação, incluindo o O.S., devem ser atualizados semanalmente |
 | RS-10 | Restrições      | Todo o processo de desenvolvimento e vida do sistema deve ser feito com suporte de software livre |
-| RS-11 |||
-
-## 2. Requisitos de Confiabilidade
-
-| ID      | Descrição                                              |
-|---------|--------------------------------------------------------|
-| RS-U-01 | As telas do sistema devem possuir consistência visual. |
-
-## 3. Requisitos de Desempenho
-
-## 4. Requisitos de Suportabilidade
-
-## 5. Restrições
-
-## 6. Interfaces Externas
-
-## 7. Requisitos Normativos
-
-## 8. Regras de Negócio
-
-> Vide o documento [[Regras de Negócio]]

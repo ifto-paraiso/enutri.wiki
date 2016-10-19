@@ -69,17 +69,9 @@ O sistema tem por objetivo, inicialmente, a informatização do processo de [[pl
 
 * **[RF-09] Gestão de Usuários** - O acesso ao sistema deverá ser restrito a usuários cadastrados em uma base gerenciável. Os usuários deverão ser classificados de acordo com um nível de acesso. Cada nível deverá ter a acesso apenas às funcionalidades determinadas.
 
-### 4.2.2. Requisitos Não Funcionais
+### 4.2.2. Requisitos Suplementares
 
-* **[RNF-01] Sistema WEB** - O sistema deverá ter todas as suas funcionalidades plenamente disponíveis através de um navegador _web_.
-
-* **[RNF-02] Interface consistente** - O sistema deverá ter uma interface amigável. Todas as páginas deverão ter consistência visual.
-
-* **[RNF-03] Alta disponibilidade** - O sistema deverá estar disponível em 99% do tempo, priorizado o intervalo compreendido das 6h às 19h, de segunda-feira a sexta-feira.
-
-* **[RNF-04] Modularidade** - O sistema deverá ser desenvolvido de forma modular, facilitando o acréscimo de novas funcionalidades no futuro.
-
-* **[RNF-05] Licenciamento Livre** - O sistema deverá ter seu código-fonte aberto distribuído sob licença livre.
+> Verificar o documento [[Requisitos Suplementares]]
 
 ### 4.2.3. Licenciamento e instalação
 

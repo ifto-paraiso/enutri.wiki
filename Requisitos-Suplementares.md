@@ -20,7 +20,7 @@
 | RS-01 | Usabilidade     | As telas do sistema devem possuir consistência visual.                                      |
 | RS-02 | Usabilidade     | Cada funcionalidade deve estar disponível em no máximo 3 cliques.                           |
 | RS-03 | Global          | Os usuários devem estar autenticados para usar o sistema                                    |
-| RS-04 | Global          | O sistema deve registrar em [[_logs_|Log]] as exceções lançadas.                            |
+| RS-04 | Global          | O sistema deve registrar em _[[logs|Log]]_ as exceções lançadas.                            |
 | RS-05 | Desempenho      | O sistema deve responder cada requisição em no máximo 4 segundos.                           |
 | RS-06 | Desempenho      | O sistema deve estar disponível 24h por dia, durante no mínimo 99% do tempo.                |
 | RS-07 | Suportabilidade | Deverão ser realizados _backups_ diários.                                                   |

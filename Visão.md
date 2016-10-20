@@ -5,6 +5,14 @@
 * 2. [Posicionamento](#2-posicionamento)
  * 2.1. [Definição do Problema](#21-definição-do-problema)
  * 2.2. [Descrição do Produto](#22-descrição-do-produto)
+* 3. [Partes Interessadas](#3-partes-interessadas)
+ * 3.1. [Descrição das Partes Interessadas](#31-descrição-das-partes-interessadas)
+ * 3.2. [Ambiente](#32-ambiente)
+* 4. [Visão do Produto](#4-visão-do-produto)
+ * 4.1. [Perspectiva Geral](#41-perspectiva-geral)
+ * 4.2. [Requisitos Funcionais](#42-requisitos-funcionais)
+ * 4.3. [Requisitos Suplementares](#43)
+ 
 
 ## 1. Introdução
 
@@ -25,31 +33,28 @@ Este artefato contém a definição da visão das partes interessadas a respeito
 * **Descrição sintética**: Sistema de apoio à gestão da alimentação escolar;
 * **O produto**: Uma solução _open source_ para auxiliar na elaboração de [[cardápios|Cardápio]] e [[previsões de aquisição de alimentos|Previsão de Aquisição de Alimentos]] do PNAE.
 
-# 3. Partes interessadas
+## 3. Partes interessadas
 
-## 3.1. Descrição das partes interessadas
+### 3.1. Descrição das partes interessadas
 
-* **Nutricionista** - 
+| Nome                                   |Descrição|
+|----------------------------------------|---------|
+| **Nutricionista**                      |  |
+| **Coordenador da Alimentação Escolar** |  |
+| **Técnico Administrativo**             |  |
+| **Coordenador de Apoio Escolar**       |  |
 
-* **Coordenador da Alimentação Escolar** - 
-
-* **Assistente Administrativo** -
-
-* **Coordenador de Apoio Escolar** -
-
-## 3.2. Ambiente
+### 3.2. Ambiente
 
 Os usuários deverão ter acesso à internet através de um computador _[[desktop|Desktop]]_ e utilizar uma impressora para impressão dos relatórios gerados pelo sistema.
 
-# 4. Visão do produto
+## 4. Visão do produto
 
-## 4.1. Perspectiva geral
+### 4.1. Perspectiva geral
 
 O sistema tem por objetivo, inicialmente, a informatização do processo de [[planejamento da alimentação escolar|Planejamento da Alimentação Escolar]], que consiste no planejamento dos cardápios e na emissão de previsões de aquisição de alimentos.
 
-## 4.2. Funcionalidades
-
-### 4.2.1. Requisitos Funcionais
+### 4.2. Requisitos Funcionais
 
 | RF     |Nome                                |Descrição|
 |--------|------------------------------------|---------|
@@ -66,11 +71,11 @@ O sistema tem por objetivo, inicialmente, a informatização do processo de [[pl
 | **11** | Gestão de Usuários                 |  |
 | **12** | Controle de Acesso                 |  |
 
-### 4.2.2. Requisitos Suplementares
+### 4.3. Requisitos Suplementares
 
 > Verificar o documento [[Requisitos Suplementares]]
 
-### 4.2.3. Licenciamento e instalação
+## 4.2.3. Licenciamento e instalação
 
 O sistema será desenvolvido para atender as necessidades específicas da Coordenação da Alimentação Escolar do município de Paraíso do Tocantins. Todo o código-fonte será disponibilizado em repositório público (GitHub) sob licença GPL v3.
 

@@ -101,7 +101,3 @@ A codificação do sistema utilizará preferencialmente a IDE Netbeans.
 #### 4.5.2. Numeração das versões
 
 * A numeração das versões seguirá as regras do [[Versionamento Semântico 2.0.0|http://semver.org/lang/pt-BR/]];
-
-## 5. Lições aprendidas
-
-(A ser redigido no fim do projeto)

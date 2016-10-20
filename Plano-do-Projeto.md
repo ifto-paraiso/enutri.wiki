@@ -1,3 +1,14 @@
+**Índice**
+* 1. [Introdução](#1-introdução)
+* 2. [Organização do Projeto](#2-organização-do-projeto)
+ * 2.1. [Identificação do time de desenvolvimento](#21-identificação-do-time-de-desenvolvimento)
+ * 2.2. [Identificação dos papeis](#22-identificação-dos-papeis)
+ * 2.3. [Distribuição dos papeis](#23-distribuição-dos-papeis)
+* 3. [Processo de desenvolvimento](#3-processo-de-desenvolvimento)
+ * 3.1. [Fases](#31-fases)
+ * 3.2. [Marcos](#32-marcos)
+* 4. [Metodologias e ferramentas](#4-metodologias-e-ferramentas)
+
 ## 1. Introdução
 
 Este artefato registra todas as informações necessárias para gerenciar o projeto Enutri. Seu principal objetivo consiste em definir um plano genérico, contendo as fases e os marcos do projeto.
@@ -45,7 +56,7 @@ Este artefato registra todas as informações necessárias para gerenciar o proj
 | Construção | 14/11/2016 (Previsão) | 15/01/2017 (Previsão) | Implementar e testar da maior parte do software.                                                                                               |
 | Transição  | 16/01/2017 (Previsão) | 23/01/2017 (Previsão) | Implantar o software para no ambiente do cliente e obter da concordância dos _stakeholders_ de que o desenvolvimento do produto está completo. |
 
-### 3.2. Marcos (_milestones_)
+### 3.2. Marcos
 
 | Marco                                   | Data Prevista | Data da Entrega | Objetivos                                                                                                                                                                                                                                                                        |
 |-----------------------------------------|---------------|-----------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|

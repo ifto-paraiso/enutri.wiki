@@ -1,17 +1,25 @@
-# 1. Introdução
+# Enutri: Visão do Produto
+
+**Índice**
+* 1. [Introdução](#1-introdução)
+* 2. [Posicionamento](#2-posicionamento)
+ * 2.1. [Definição do Problema](#21-definição-do-problema)
+ * 2.2. [Descrição do Produto](#22-descrição-do-produto)
+
+## 1. Introdução
 
 Este artefato contém a definição da visão das partes interessadas a respeito do produto a ser desenvolvido, especificada em termos das principais características, necessidades e restrições. Contém um esboço dos principais requisitos vislumbrados para o sistema.
 
-# 2. Posicionamento
+## 2. Posicionamento
 
-## 2.1. Definição do problema
+### 2.1. Definição do problema
 
 * **O Problema**: A Coordenação da [[Alimentação Escolar|PNAE]] do município de [[Paraíso do Tocantins]] enfrenta dificuldades no planejamento e no [[controle nutricional]] dos [[cardápios]].
 * **Afeta**: Todos os envolvidos na gestão do [[PNAE]] no âmbito municipal (nutricionista, coordenadores, gestores e assistentes): 
 * **Impacto**: Ineficiência do controle nutricional dos cardápios e dos processos administrativos; 
 * **A solução deve:** Ser uma solução informatizada para a gestão das informações, provendo recursos para elaboração de cardápios e previsões de aquisição de alimentos.
 
-## 2.2. Descrição do produto
+### 2.2. Descrição do produto
 
 * **Público-alvo**: Todos os envolvidos na gestão do [[PNAE]] no município de Paraíso do Tocantins (nutricionista, coordenadores, gestores e assistentes);
 * **Descrição sintética**: Sistema de apoio à gestão da alimentação escolar;
@@ -43,31 +51,20 @@ O sistema tem por objetivo, inicialmente, a informatização do processo de [[pl
 
 ### 4.2.1. Requisitos Funcionais
 
-* **[RF-01] Gestão de [[Exercícios|Exercício Financeiro]]** - Os Processos de Execução da Alimentação deverão estar relacionados a um [[Exercício Financeiro]]. Os Exercícios deverão ser gerenciáveis, ou seja, deverá ser possível criar, editar e excluir Exercícios.
-
-* **[RF-02] Gestão de Alimentos** - Os alimentos (elementos fundamentais dos cardápios) deverão estar armazenados em uma base gerenciável, contendo seus atributos necessários à instrução das informações nutricionais.
-
-* **[RF-03] Gestão de [[Unidades Executoras|Unidade Executora]]** - As Unidades Executoras deverão ser armazenadas em uma base gerenciável, ou seja, deverá ser possível criar, editar e excluir Unidades Executoras.
-
-* **[RF-04] Gestão de [[Processos de Execução da Alimentação|Processo de Execução da Alimentação]]** - 
-
-* **[RF-05] Centralização de Processos** - Deverá ser possível elaborar Processos compostos de outros Processos. Isso se faz necessário para a elaboração de licitações centralizadas.
-
-* **[RF-06] Gestão de Preparações** - O sistema deverá possuir uma base gerenciável de preparações (cardápios pré-definidos) para evitar repetição de trabalho pelos usuários.
-
-* **[RF-07] Gestão de Cardápios** - Os processos serão compostos pelos cardápios. O sistema deverá permitir a inclusão, edição e exclusão de cardápios de um processo.
-
-* **[RF-08] Emissão de Relatórios** - O sistema deverá emitir inicialmente quatro relatórios:
-
- * **Resumo Sintético do Processo** - Contém as informações básicas do processo, a relação de cardápios e a tabela da média diária dos valores nutricionais servidos.
-
- * **Cardápios** - Relação de cardápios de um processo, contendo seus ingredientes, quantidade per capita, macronutrientes e datas de atendimento.
-
- * **Calendário do Processo** - Relação de cardápios de um processo ordenada por data de atendimento.
-
- * **Previsão de Aquisição de Alimentos** - Relação de todos os alimentos, bem como suas respectivas quantidades, a serem utilizados em um processo.
-
-* **[RF-09] Gestão de Usuários** - O acesso ao sistema deverá ser restrito a usuários cadastrados em uma base gerenciável. Os usuários deverão ser classificados de acordo com um nível de acesso. Cada nível deverá ter a acesso apenas às funcionalidades determinadas.
+| RF     |Nome                                |Descrição|
+|--------|------------------------------------|---------|
+| **01** | Gestão de Unidades Executoras      | As Unidades Executoras deverão ser armazenadas em uma base gerenciável, ou seja, deverá ser possível criar, editar e excluir Unidades Executoras |
+| **02** | Gestão de Nutrientes               |  |
+| **03** | Gestão de Referências Nutricionais |  |
+| **04** | Gestão de Alimentos                |  |
+| **05** | Gestão de Exercícios               |  |
+| **06** | Gestão de Processos                |  |
+| **07** | Gestão de Processos                |  |
+| **08** | Gestão de Preparações              |  |
+| **09** | Gestão de Cardápios                |  |
+| **10** | Centralização de Processos         |  |
+| **11** | Gestão de Usuários                 |  |
+| **12** | Controle de Acesso                 |  |
 
 ### 4.2.2. Requisitos Suplementares
 

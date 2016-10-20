@@ -8,6 +8,13 @@
  * 3.1. [Fases](#31-fases)
  * 3.2. [Marcos](#32-marcos)
 * 4. [Metodologias e ferramentas](#4-metodologias-e-ferramentas)
+ * 4.1. [Gestão do Projeto](#41-gestão-do-projeto)
+ * 4.2. [Documentação do Projeto](#42-documentação-do-projeto)
+ * 4.3. [Modelagem](#43-modelagem)
+ * 4.4. [Implementação](#44-implementação)
+ * 4.5. [Versionamento](#45-versionamento)
+  * 4.5.1. [Repositório](#451-repositório)
+  * 4.5.2. [Numeração das Versões](#452-numeração-das-versões)
 
 ## 1. Introdução
 
@@ -79,7 +86,7 @@ A maioria dos artefatos de documentação do projeto será mantida através da f
 
 A produção de modelos UML será feita através do software Astah Community. Os artefatos e os diagramas convertidos em imagem (PNG) estarão disponíveis no _branch_ Artefatos do repositório.
 
-### 4.4. Codificação
+### 4.4. Implementação
 
 A codificação do sistema utilizará preferencialmente a IDE Netbeans.
 
@@ -87,13 +94,9 @@ A codificação do sistema utilizará preferencialmente a IDE Netbeans.
 
 * O versionamento será feito através do sistema GIT;
 
-#### 4.5.1. Repositórios
+#### 4.5.1. Repositório
 
-* O código-fonte será mantido através de um repositório público do GitHub, contendo os seguintes _branches_:
- * **master** - Código em produção (versão homologada do sistema);
- * **dev** - Código em versão beta (versão em homologação);
- * **gh-pages** - Arquivos do website de apresentação do Enutri;
- * **artefatos** - Demais artefatos do projeto que não estão na Wiki (diagramas, etc.).
+* O código-fonte será mantido em um repositório público do GitHub.
 
 #### 4.5.2. Numeração das versões
 

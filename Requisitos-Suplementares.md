@@ -1,10 +1,13 @@
 # Enutri: Requisitos Suplementares
 
 **Índice**
-* 1. [Categorias de Requisitos Suplementares](#1-categorias-dos-requisitos-suplementares)
-* 2. [Relação dos Requisitos Suplementares](#2-relação-dos-requisitos-suplementares)
+* 1. [Introdução](#1-introdução)
+* 2. [Categorias de Requisitos Suplementares](#2-categorias-dos-requisitos-suplementares)
+* 3. [Relação dos Requisitos Suplementares](#3-relação-dos-requisitos-suplementares)
 
-## 1. Categorias dos Requisitos Suplementares
+## 1. Introdução
+
+## 2. Categorias dos Requisitos Suplementares
 
 | Categoria          | Descrição                                                                                 |
 |--------------------|-------------------------------------------------------------------------------------------|
@@ -17,7 +20,7 @@
 | Interoperabilidade | Interfaces e interações com outros sistemas.                                              |
 | Regulação          | Legislação e normas aplicáveis.                                                           |
 
-## 2. Relação dos Requisitos Suplementares
+## 3. Relação dos Requisitos Suplementares
 
 | RS | Categoria       | Descrição                                                                                   | 
 |----|-----------------|---------------------------------------------------------------------------------------------|

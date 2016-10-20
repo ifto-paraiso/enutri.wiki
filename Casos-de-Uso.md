@@ -26,6 +26,8 @@
 | **[[UC-01.04]]**  | Editar Unidade Executora     |
 | **[[UC-01.05]]**  | Excluir Unidade Executora    |
 
+![](https://github.com/renatouchoa/enutri/blob/artefatos/uc/%5BRF-01%5D%20Gest%C3%A3o%20de%20Unidades%20Executoras.png)
+
 ### 3.2. [RF-02] Gestão de Nutrientes
 
 | ID do Caso de Uso | Nome do Caso de Uso          |
@@ -35,6 +37,8 @@
 | **[[UC-02.03]]**  | Cadastrar Nutriente          |
 | **[[UC-02.04]]**  | Editar Nutriente             |
 | **[[UC-02.05]]**  | Excluir Nutriente            |
+
+https://github.com/renatouchoa/enutri/blob/artefatos/uc/%5BRF-02%5D%20Gest%C3%A3o%20de%20Nutrientes.png
 
 ### 3.3. [RF-03] Gestão de Referências Nutricionais
 

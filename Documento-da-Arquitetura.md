@@ -1,7 +1,7 @@
 # Enutri: Documento da Arquitetura
 
 **Índice**
-* 1. [[Introdução|#Introdução]]
+* 1. [[Introdução|#1. Introdução]]
 
 ## 1. Introdução
 

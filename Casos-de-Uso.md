@@ -1,5 +1,7 @@
 # Enutri: Casos de Uso
 
+**Índice**
+
 ## 1. Introdução
 
 ## 2. Atores

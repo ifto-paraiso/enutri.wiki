@@ -19,7 +19,7 @@
 
 ### Implementação
 
-* [[Repositório de Código]]
+* **[[Repositório de Código]]** - Apresenta os ramos (_branches_) do repositório do Enutri.
 
 ### Testes
 

@@ -74,18 +74,3 @@ O sistema tem por objetivo, inicialmente, a informatização do processo de [[pl
 ### 4.3. Requisitos Suplementares
 
 > Verificar o documento [[Requisitos Suplementares]]
-
-## 4.2.3. Licenciamento e instalação
-
-O sistema será desenvolvido para atender as necessidades específicas da Coordenação da Alimentação Escolar do município de Paraíso do Tocantins. Todo o código-fonte será disponibilizado em repositório público (GitHub) sob licença GPL v3.
-
-Os mantenedores do código-fonte do repositório original não se responsabilizarão por outras instalações ou [[forks|Fork]].
-
-## 4.3. Interligação com outros sistemas
-
-Neste momento não existem interligações com outros sistemas. Porém, em atualizações futuras pode ser considerado o interfaceamento com o [[Sistema de Gestão de Prestação de Contas do FNDE|SIGPC]].
-
-# 5. Restrições
-
-1. O desenvolvimento do sistema não levará em consideração a sua utilização através de dispositivos móveis;
-2. A manutenção do sistema, bem como a realização de backups, será de responsabilidade do cliente;

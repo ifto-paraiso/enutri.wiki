@@ -1,5 +1,3 @@
-
-***
 ### Gestão do Projeto
 
 * [[Plano do Projeto]]

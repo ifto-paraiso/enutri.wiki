@@ -38,7 +38,7 @@
 | **[[UC-02.04]]**  | Editar Nutriente             |
 | **[[UC-02.05]]**  | Excluir Nutriente            |
 
-https://github.com/renatouchoa/enutri/blob/artefatos/uc/%5BRF-02%5D%20Gest%C3%A3o%20de%20Nutrientes.png
+![](https://github.com/renatouchoa/enutri/blob/artefatos/uc/%5BRF-02%5D%20Gest%C3%A3o%20de%20Nutrientes.png)
 
 ### 3.3. [RF-03] Gestão de Referências Nutricionais
 

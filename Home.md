@@ -1,8 +1,10 @@
+
+***
 ### Gestão do Projeto
 
 * [[Plano do Projeto]]
 * [[Cronograma]]
-* [[Lista de Tarefas]]
+* [Lista de Tarefas](https://github.com/renatouchoa/enutri/projects/5)
 * [[Planos de Iteração]]
 
 ### Requisitos

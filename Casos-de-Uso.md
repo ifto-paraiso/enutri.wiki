@@ -36,7 +36,7 @@
 | **[[UC-02.04]]**  | Editar Nutriente             |
 | **[[UC-02.05]]**  | Excluir Nutriente            |
 
-* **[RF-03] Gestão de Referências Nutricionais**
+### 3.3. [RF-03] Gestão de Referências Nutricionais
 
 | ID do Caso de Uso | Nome do Caso de Uso                         |
 |-------------------|---------------------------------------------|
@@ -49,20 +49,21 @@
 | **[[UC-03.07]]**  | Remover Nutriente da Referência Nutricional |
 | **[[UC-03.08]]**  | Editar Nutriente da Referência Nutricional  |
 
-* **[RF-04] Gestão de Alimentos**
-* **[RF-05] Gestão de Exercícios**
-* **[RF-06] Gestão de Processos**
-* **[RF-07] Gestão de Preparações**
-* **[RF-08] Gestão de Cardápios**
-* **[RF-09] Centralização de Processos**
-* **[RF-10] Gestão de Usuários**
- * [UC-10.01] Listar Usuários
- * [UC-10.02] Visualizar Usuário
- * [UC-10.03] Cadastrar Usuário
- * [UC-10.04] Editar Usuário
- * [UC-10.05] Excluir Usuário
- * [UC-10.06] Alterar Senha do Usuário    
-* **[RF-11] Controle de Acesso**
+### 3.4. [RF-04] Gestão de Alimentos
+
+### 3.5. [RF-05] Gestão de Exercícios
+
+### 3.6. [RF-06] Gestão de Processos
+
+### 3.7. [RF-07] Gestão de Preparações
+
+### 3.8. [RF-08] Gestão de Cardápios
+
+### 3.9. [RF-09] Centralização de Processos
+
+### 3.10. [RF-10] Gestão de Usuários
+  
+### 3.11. [RF-11] Controle de Acesso
  * [UC-11.01] Login
  * [UC-11.02] Logout
  * [UC-11.03] Conceder Permissão

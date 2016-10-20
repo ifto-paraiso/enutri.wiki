@@ -37,6 +37,18 @@
 | **[[UC-02.05]]**  | Excluir Nutriente            |
 
 * **[RF-03] Gestão de Referências Nutricionais**
+
+| ID do Caso de Uso | Nome do Caso de Uso                         |
+|-------------------|---------------------------------------------|
+| **[[UC-03.01]]**  | Listar Referências Nutricionais             |
+| **[[UC-03.02]]**  | Visualizar Referência Nutricional           |
+| **[[UC-03.03]]**  | Cadastrar Referência Nutricional            |
+| **[[UC-03.04]]**  | Editar Referência Nutricional               |
+| **[[UC-03.05]]**  | Excluir Referência Nutricional              |
+| **[[UC-03.06]]**  | Inserir Nutriente na Referência Nutricional |
+| **[[UC-03.07]]**  | Remover Nutriente da Referência Nutricional |
+| **[[UC-03.08]]**  | Editar Nutriente da Referência Nutricional  |
+
 * **[RF-04] Gestão de Alimentos**
 * **[RF-05] Gestão de Exercícios**
 * **[RF-06] Gestão de Processos**

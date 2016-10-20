@@ -19,7 +19,6 @@ Este artefato registra todas as informações necessárias para gerenciar o proj
 
 | Nome                 | Descrição                                                                                                                                                                                   |
 |----------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Ângelo Neto          | Acadêmico do [[Curso Superior de Tecnologia em Gestão da Tecnologia da Informação|GTI]] do [[Instituto Federal de Educação, Ciência e Tecnologia do,Tocantins|IFTO]] - [[IFTO]].                                 |
 | Bárbara Cavalcante   | [[Nutricionista]] responsável técnica pelo [[Programa Nacional da Alimentação Escolar|PNAE]] na [[Secretaria Municipal de Educação|Semec]] ([[Semec]]) do município de Paraíso do Tocantins |
 | Renato Uchôa Brandão | Acadêmico do [[Curso Superior de Tecnologia em Gestão da Tecnologia da Informação|GTI]] do [[Instituto Federal de Educação, Ciência e Tecnologia do,Tocantins|IFTO]] - [[IFTO]].                |
 
@@ -36,14 +35,14 @@ Este artefato registra todas as informações necessárias para gerenciar o proj
 
 ### 2.3. Distribuição de Papeis
 
-| Papel              | Renato Uchôa Brandão | Ângelo Neto | Bárbara Cavalcante |
-|--------------------|----------------------|-------------|--------------------|
-| Arquiteto          |           x          |      x      |                    |
-| Gerente do Projeto |           x          |             |                    |
-| Analista           |           x          |      x      |                    |
-| Testador           |           x          |      x      |                    |
-| Desenvolvedor      |           x          |      x      |                    |
-| _Stakeholder_      |                      |             |          x         |
+| Papel              | Renato Uchôa Brandão | Bárbara Cavalcante |
+|--------------------|----------------------|--------------------|
+| Arquiteto          |           x          |                    |
+| Gerente do Projeto |           x          |                    |
+| Analista           |           x          |                    |
+| Testador           |           x          |                    |
+| Desenvolvedor      |           x          |                    |
+| _Stakeholder_      |                      |          x         |
 
 ## 3. Processo de Desenvolvimento
 

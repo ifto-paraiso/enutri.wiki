@@ -8,7 +8,7 @@
 ### Requisitos
 
 * [[Casos de Uso]]
-* [[Glossário]]
+* [[Base de Conhecimento]]
 * [[Visão]]
 
 ### Implementação

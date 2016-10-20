@@ -1,15 +1,15 @@
 ### Gestão do Projeto
 
-* [[Backlog]]
 * [[Plano do Projeto]]
-* [[Planos de Iteração]]
 * [[Cronograma]]
+* [[Lista de Tarefas]]
+* [[Planos de Iteração]]
 
 ### Requisitos
 
-* [[Casos de Uso]]
-* [[Base de Conhecimento]]
 * [[Visão]]
+* [[Base de Conhecimento]]
+* [[Casos de Uso]]
 
 ### Implementação
 

@@ -16,16 +16,24 @@
 
 ### 3.1. [RF-01] Gestão de Unidades Executoras
 
-| ID do Caso de Uso| Nome                         |
-|------------------|------------------------------|
-| **[[UC-01.01]]** | Listar Unidades Executoras   |
-| **[[UC-01.02]]** | Visualizar Unidade Executora |
-| **[[UC-01.03]]** | Cadastrar Unidade Executora  |
-| **[[UC-01.04]]** | Editar Unidade Executora     |
-| **[[UC-01.05]]** | Excluir Unidade Executora    |
+| ID do Caso de Uso | Nome do Caso de Uso          |
+|-------------------|------------------------------|
+| **[[UC-01.01]]**  | Listar Unidades Executoras   |
+| **[[UC-01.02]]**  | Visualizar Unidade Executora |
+| **[[UC-01.03]]**  | Cadastrar Unidade Executora  |
+| **[[UC-01.04]]**  | Editar Unidade Executora     |
+| **[[UC-01.05]]**  | Excluir Unidade Executora    |
 
+### 3.2. [RF-02] Gestão de Nutrientes
 
- **[RF-02] Gestão de Nutrientes**
+| ID do Caso de Uso | Nome do Caso de Uso          |
+|-------------------|------------------------------|
+| **[[UC-02.01]]**  | Listar Nutrientes            |
+| **[[UC-02.02]]**  | Visualizar Nutriente         |
+| **[[UC-02.03]]**  | Cadastrar Nutriente          |
+| **[[UC-02.04]]**  | Editar Nutriente             |
+| **[[UC-02.05]]**  | Excluir Nutriente            |
+
 * **[RF-03] Gestão de Referências Nutricionais**
 * **[RF-04] Gestão de Alimentos**
 * **[RF-05] Gestão de Exercícios**

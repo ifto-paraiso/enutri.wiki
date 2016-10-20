@@ -1,4 +1,8 @@
-## Atores
+# Enutri: Casos de Uso
+
+## 1. Introdução
+
+## 2. Atores
 
 |Ator|Descrição|
 |----|---------|
@@ -8,9 +12,9 @@
 | **Coordenador da Alimentação Escolar** | Responsável máximo pela gestão da [[Alimentação Escolar]] da [[Rede de Ensino]]. |
 | **Nutricionista** | Responsável pela gestão nutricional da [[Alimentação Escolar]] da [[Rede de Ensino]]. |
 
-## Casos de Uso
+## 3. Casos de Uso
 
-### [RF-01] Gestão de Unidades Executoras
+### 3.1. [RF-01] Gestão de Unidades Executoras
 
 | ID do Caso de Uso| Nome                         |
 |------------------|------------------------------|
@@ -20,11 +24,7 @@
 | **[[UC-01.04]]** | Editar Unidade Executora     |
 | **[[UC-01.05]]** | Excluir Unidade Executora    |
 
-* [[[UC-01.01] Listar Unidades Executoras|UC-01.01]]
-* [[[UC-01.02] Visualizar Unidade Executora|UC-01.02]]
-* [[[UC-01.03] Cadastrar Unidade Executora|UC-01.03]]
-* [[[UC-01.04] Editar Unidade Executora|UC-01.04]]
-* [[[UC-01.05] Excluir Unidade Executora|UC-01.05]]
+
  **[RF-02] Gestão de Nutrientes**
 * **[RF-03] Gestão de Referências Nutricionais**
 * **[RF-04] Gestão de Alimentos**

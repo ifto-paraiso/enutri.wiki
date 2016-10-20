@@ -11,6 +11,10 @@
 * [[Base de Conhecimento]]
 * [[Casos de Uso]]
 
+### Arquitetura
+
+* [[Documento da Arquitetura]]
+
 ### Implementação
 
 * [Repositórios de Código](https://github.com/renatouchoa/enutri)

@@ -1,6 +1,10 @@
-# Enutri
+# Enutri: Requisitos Suplementares
 
-## 1. Categorias de Requisitos Suplementares
+**Índice**
+* 1. [Categorias de Requisitos Suplementares](#1-categorias-dos-requisitos-suplementares)
+* 2. [Relação dos Requisitos Suplementares](#2-relação-dos-requisitos-suplementares)
+
+## 1. Categorias dos Requisitos Suplementares
 
 | Categoria          | Descrição                                                                                 |
 |--------------------|-------------------------------------------------------------------------------------------|

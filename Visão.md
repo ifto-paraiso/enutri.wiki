@@ -64,12 +64,11 @@ O sistema tem por objetivo, inicialmente, a informatização do processo de [[pl
 | **04** | Gestão de Alimentos                |  |
 | **05** | Gestão de Exercícios               |  |
 | **06** | Gestão de Processos                |  |
-| **07** | Gestão de Processos                |  |
-| **08** | Gestão de Preparações              |  |
-| **09** | Gestão de Cardápios                |  |
-| **10** | Centralização de Processos         |  |
-| **11** | Gestão de Usuários                 |  |
-| **12** | Controle de Acesso                 |  |
+| **07** | Gestão de Preparações              |  |
+| **08** | Gestão de Cardápios                |  |
+| **09** | Centralização de Processos         |  |
+| **10** | Gestão de Usuários                 |  |
+| **11** | Controle de Acesso                 |  |
 
 ### 4.3. Requisitos Suplementares
 

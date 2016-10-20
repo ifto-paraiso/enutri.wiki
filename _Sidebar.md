@@ -16,7 +16,7 @@
 * [[Visão]]
 * [[Casos de Uso]]
 * [[Requisitos Suplementares]]
-* [[Glossário]]
+* [[Base de Conhecimento]]
 
 #### Desenvolvimento
 

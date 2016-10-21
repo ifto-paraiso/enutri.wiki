@@ -55,6 +55,8 @@
 | **[[UC-03.07]]**  | Remover Nutriente da Referência Nutricional |
 | **[[UC-03.08]]**  | Editar Nutriente da Referência Nutricional  |
 
+![](https://github.com/renatouchoa/enutri/blob/artefatos/uc/%5BRF-03%5D%20Gest%C3%A3o%20de%20Refer%C3%AAncias%20Nutricionais.png)
+
 ### 3.4. [RF-04] Gestão de Alimentos
 
 | ID do Caso de Uso | Nome do Caso de Uso           |

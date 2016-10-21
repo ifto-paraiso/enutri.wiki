@@ -14,6 +14,8 @@
 | **Coordenador da Alimentação Escolar** | Responsável máximo pela gestão da [[Alimentação Escolar]] da [[Rede de Ensino]]. |
 | **Nutricionista** | Responsável pela gestão nutricional da [[Alimentação Escolar]] da [[Rede de Ensino]]. |
 
+![](https://github.com/renatouchoa/enutri/blob/artefatos/uc/Atores.png)
+
 ## 3. Casos de Uso
 
 ### 3.1. [RF-01] Gestão de Unidades Executoras
@@ -54,6 +56,19 @@
 | **[[UC-03.08]]**  | Editar Nutriente da Referência Nutricional  |
 
 ### 3.4. [RF-04] Gestão de Alimentos
+
+| ID do Caso de Uso | Nome do Caso de Uso           |
+|-------------------|-------------------------------|
+| **[[UC-04.01]]**  | Listar Alimentos              |
+| **[[UC-04.02]]**  | Visualizar Alimento           |
+| **[[UC-04.03]]**  | Cadastrar Alimento            |
+| **[[UC-04.04]]**  | Editar Alimento               |
+| **[[UC-04.05]]**  | Excluir Alimento              |
+| **[[UC-04.06]]**  | Incluir Nutriente no Alimento |
+| **[[UC-04.07]]**  | Excluir Nutriente do Alimento |
+| **[[UC-04.08]]**  | Editar Nutriente do Alimento  |
+
+![](https://github.com/renatouchoa/enutri/blob/artefatos/uc/%5BRF-04%5D%20Gest%C3%A3o%20de%20Alimentos.png)
 
 ### 3.5. [RF-05] Gestão de Exercícios
 

@@ -139,6 +139,18 @@ Este documento tem por objetivo apresentar os atores e casos de uso, bem como a 
 
 ### 3.8. [RF-08] Gestão de Cardápios
 
+| ID do Caso de Uso | Nome do Caso de Uso             |
+|-------------------|---------------------------------|
+| **[[UC-08.01]]**  | Visualizar Cardápio             |
+| **[[UC-08.02]]**  | Cadastrar Cardápio              |
+| **[[UC-08.03]]**  | Editar Cardápio                 |
+| **[[UC-08.04]]**  | Excluir Cardápio                |
+| **[[UC-08.05]]**  | Incluir Ingrediente no Cardápio |
+| **[[UC-08.06]]**  | Remover Ingrediente do Cardápio |
+| **[[UC-08.07]]**  | Editar Ingrediente do Cardápio  |
+
+![](https://github.com/renatouchoa/enutri/blob/artefatos/uc/%5BRF-08%5D%20Gest%C3%A3o%20de%20Card%C3%A1pios.png)
+
 ### 3.9. [RF-09] Centralização de Processos
 
 ### 3.10. [RF-10] Gestão de Usuários

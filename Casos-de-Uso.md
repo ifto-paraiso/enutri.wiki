@@ -124,6 +124,19 @@ Este documento tem por objetivo apresentar os atores e casos de uso, bem como a 
 
 ### 3.7. [RF-07] Gestão de Preparações
 
+| ID do Caso de Uso | Nome do Caso de Uso               |
+|-------------------|-----------------------------------|
+| **[[UC-07.01]]**  | Listar Preparações                |
+| **[[UC-07.02]]**  | Visualizar Preparação             |
+| **[[UC-07.03]]**  | Cadastrar Preparação              |
+| **[[UC-07.04]]**  | Editar Preparação                 |
+| **[[UC-07.05]]**  | Excluir Preparação                |
+| **[[UC-07.06]]**  | Incluir Ingrediente na Preparação |
+| **[[UC-07.07]]**  | Remover Ingrediente da Preparação |
+| **[[UC-07.08]]**  | Editar Ingrediente da Preparação  |
+
+![](https://github.com/renatouchoa/enutri/blob/artefatos/uc/%5BRF-07%5D%20Gest%C3%A3o%20de%20Prepara%C3%A7%C3%B5es.png)
+
 ### 3.8. [RF-08] Gestão de Cardápios
 
 ### 3.9. [RF-09] Centralização de Processos

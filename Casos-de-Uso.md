@@ -101,7 +101,26 @@ Este documento tem por objetivo apresentar os atores e casos de uso, bem como a 
 | **[[UC-05.07]]**  | Remover Participante do Exercício |
 | **[[UC-05.08]]**  | Editar Participante do Exercício  |
 
+![](https://github.com/renatouchoa/enutri/blob/artefatos/uc/%5BRF-05%5D%20Gest%C3%A3o%20de%20Exerc%C3%ADcios.png)
+
 ### 3.6. [RF-06] Gestão de Processos
+
+| ID do Caso de Uso | Nome do Caso de Uso                       |
+|-------------------|-------------------------------------------|
+| **[[UC-06.01]]**  | Listar Processos                          |
+| **[[UC-06.02]]**  | Visualizar Processo                       |
+| **[[UC-06.03]]**  | Cadastrar Processo                        |
+| **[[UC-06.04]]**  | Editar Processo                           |
+| **[[UC-06.05]]**  | Excluir Processo                          |
+| **[[UC-06.06]]**  | Incluir Modalidade de Ensino no Processo  |
+| **[[UC-06.07]]**  | Remover Modalidade de Ensino do Processo  |
+| **[[UC-06.08]]**  | Emitir Resumo do Processo                 |
+| **[[UC-06.09]]**  | Emitir Previsão de Aquisição de Alimentos |
+| **[[UC-06.10]]**  | Emitir Cardápios do Processo              |
+| **[[UC-06.11]]**  | Emitir Calendário do Lanche               |
+| **[[UC-06.12]]**  | Avaliar Processo                          |
+
+![](https://github.com/renatouchoa/enutri/blob/artefatos/uc/%5BRF-06%5D%20Gest%C3%A3o%20de%20Processos.png)
 
 ### 3.7. [RF-07] Gestão de Preparações
 

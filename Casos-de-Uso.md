@@ -18,6 +18,8 @@
 
 ## 1. Introdução
 
+Este documento tem por objetivo apresentar os atores e casos de uso, bem como a relação entre esses elementos.
+
 ## 2. Atores
 
 |Ator|Descrição|
@@ -87,6 +89,17 @@
 ![](https://github.com/renatouchoa/enutri/blob/artefatos/uc/%5BRF-04%5D%20Gest%C3%A3o%20de%20Alimentos.png)
 
 ### 3.5. [RF-05] Gestão de Exercícios
+
+| ID do Caso de Uso | Nome do Caso de Uso               |
+|-------------------|-----------------------------------|
+| **[[UC-05.01]]**  | Listar Exercícios                 |
+| **[[UC-05.02]]**  | Visualizar Exercício              |
+| **[[UC-05.03]]**  | Cadastrar Exercício               |
+| **[[UC-05.04]]**  | Editar Exercício                  |
+| **[[UC-05.05]]**  | Excluir Exercício                 |
+| **[[UC-05.06]]**  | Incluir Participante no Exercício |
+| **[[UC-05.07]]**  | Remover Participante do Exercício |
+| **[[UC-05.08]]**  | Editar Participante do Exercício  |
 
 ### 3.6. [RF-06] Gestão de Processos
 

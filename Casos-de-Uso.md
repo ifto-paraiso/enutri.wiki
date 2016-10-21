@@ -4,7 +4,17 @@
 * 1. [Introdução](#1-introdução)
 * 2. [Atores](#2-atores)
 * 3. [Casos de Uso](#3-casos-de-uso)
-    * 3.1. [[RF-01] Gestão de Unidades Executoras](#31-fr-01-gestão-de-unidades-executoras)
+    * 3.1. [[RF-01] Gestão de Unidades Executoras](#31-rf-01-gestão-de-unidades-executoras)
+    * 3.2. [[RF-02] Gestão de Nutrientes](#32-rf-02-gestão-de-nutrientes)
+    * 3.3. [[RF-03] Gestão de Referências Nutricionais](#33-rf-03-gestão-de-referências-nutricionais)
+    * 3.4. [[RF-04] Gestão de Alimentos](#34-rf-04-gestão-de-alimentos)
+    * 3.5. [[RF-05] Gestão de Exercícios](#35-rf-05-gestão-de-exercícios)
+    * 3.6. [[RF-06] Gestão de Processos](#36-rf-06-gestão-de-processos)
+    * 3.7. [[RF-07] Gestão de Preparações](#37-rf-07-gestão-de-preparações)
+    * 3.8. [[RF-08] Gestão de Cardápios](#38-rf-08-gestão-de-cardápios)
+    * 3.9. [[RF-09] Centralização de Processos](#39-rf-09-centralização-de-processos)
+    * 3.10. [[RF-10] Gestão de Usuários](#310-rf-10-gestão-de-usuários)
+    * 3.11. [[RF-11] Controle de Acesso](#311-rf-11-controle-de-acesso)
 
 ## 1. Introdução
 

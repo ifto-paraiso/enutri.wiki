@@ -17,6 +17,14 @@
 
 * **[[Documento da Arquitetura]]** - Este documento tem por objetivo apresentar uma visão acerca da arquitetura a ser utilizada de modo a estabelecer um padrão de projeto e possibilitar uma melhor modularização e favorecer a manutenibilidade do sistema Enutri.
 
+### Análise
+
+* **[[Modelo de Domínio]]** - 
+
+#### Design
+
+* **[[Modelo Lógico do Banco de Dados]]** - 
+
 ### Implementação
 
 * **[[Repositório de Código]]** - Apresenta os ramos (_branches_) do repositório do Enutri.

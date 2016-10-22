@@ -15,6 +15,7 @@
     * 3.9. [[RF-09] Centralização de Processos](#39-rf-09-centralização-de-processos)
     * 3.10. [[RF-10] Gestão de Usuários](#310-rf-10-gestão-de-usuários)
     * 3.11. [[RF-11] Controle de Acesso](#311-rf-11-controle-de-acesso)
+    * 3.12. [[RF-12] Gestão de Modalidades de Ensino](#312-gestão-de-modalidades-de-ensino)
 
 ## 1. Introdução
 
@@ -153,9 +154,34 @@ Este documento tem por objetivo apresentar os atores e casos de uso, bem como a 
 
 ### 3.9. [RF-09] Centralização de Processos
 
+| ID do Caso de Uso | Nome do Caso de Uso                                     |
+|-------------------|---------------------------------------------------------|
+| **[[UC-09.01]]**  | Listar Centralizações                                   |
+| **[[UC-09.02]]**  | Visualizar Centralização                                |
+| **[[UC-09.03]]**  | Cadastrar Centralização                                 |
+| **[[UC-09.04]]**  | Editar Centralização                                    |
+| **[[UC-09.05]]**  | Excluir Centralização                                   |
+| **[[UC-09.06]]**  | Incluir Processo na Centralização                       |
+| **[[UC-09.07]]**  | Remover Processo da Centralização                       |
+| **[[UC-09.08]]**  | Emitir Resumo da Centralização                          |
+| **[[UC-09.09]]**  | Emitir Previsão de Aquisição de Alimentos Centralizada  |
+| **[[UC-09.10]]**  | Emitir Mapa de Distribuição de Alimentos                |
+
 ### 3.10. [RF-10] Gestão de Usuários
+
+| ID do Caso de Uso | Nome do Caso de Uso |
+|-------------------|---------------------|
+| **[[UC-10.01]]**  | Listar Usuários     |
+| **[[UC-10.02]]**  | Visualizar Usuário  |
+| **[[UC-10.03]]**  | Cadastrar Usuário   |
+| **[[UC-10.04]]**  | Editar Usuário      |
+| **[[UC-10.05]]**  | Excluir Usuário     |
+| **[[UC-10.07]]**  | Lotar Usuário       |
+| **[[UC-10.08]]**  | Excluir Lotação     |
   
 ### 3.11. [RF-11] Controle de Acesso
  * [UC-11.01] Login
  * [UC-11.02] Logout
  * [UC-11.03] Conceder Permissão
+
+### 3.12. [RF-12] Gestão de Modalidades de Ensino

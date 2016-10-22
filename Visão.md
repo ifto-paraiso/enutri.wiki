@@ -69,6 +69,7 @@ O sistema tem por objetivo, inicialmente, a informatização do processo de [[pl
 | **09** | Centralização de Processos         |  |
 | **10** | Gestão de Usuários                 |  |
 | **11** | Controle de Acesso                 |  |
+| **12** | Gestão de Modalidades de Ensino    |  |
 
 ### 4.3. Requisitos Suplementares
 

@@ -15,7 +15,7 @@
     * 3.9. [[RF-09] Centralização de Processos](#39-rf-09-centralização-de-processos)
     * 3.10. [[RF-10] Gestão de Usuários](#310-rf-10-gestão-de-usuários)
     * 3.11. [[RF-11] Controle de Acesso](#311-rf-11-controle-de-acesso)
-    * 3.12. [[RF-12] Gestão de Modalidades de Ensino](#312-gestão-de-modalidades-de-ensino)
+    * 3.12. [[RF-12] Gestão de Modalidades de Ensino](#312-rf-12-gestão-de-modalidades-de-ensino)
 
 ## 1. Introdução
 
@@ -167,6 +167,8 @@ Este documento tem por objetivo apresentar os atores e casos de uso, bem como a 
 | **[[UC-09.09]]**  | Emitir Previsão de Aquisição de Alimentos Centralizada  |
 | **[[UC-09.10]]**  | Emitir Mapa de Distribuição de Alimentos                |
 
+![](https://github.com/renatouchoa/enutri/blob/artefatos/uc/%5BRF-09%5D%20Centraliza%C3%A7%C3%A3o%20de%20Processos.png)
+
 ### 3.10. [RF-10] Gestão de Usuários
 
 | ID do Caso de Uso | Nome do Caso de Uso |
@@ -178,10 +180,27 @@ Este documento tem por objetivo apresentar os atores e casos de uso, bem como a 
 | **[[UC-10.05]]**  | Excluir Usuário     |
 | **[[UC-10.07]]**  | Lotar Usuário       |
 | **[[UC-10.08]]**  | Excluir Lotação     |
+
+![](https://github.com/renatouchoa/enutri/blob/artefatos/uc/%5BRF-10%5D%20Gest%C3%A3o%20de%20Usu%C3%A1rios.png)
   
 ### 3.11. [RF-11] Controle de Acesso
- * [UC-11.01] Login
- * [UC-11.02] Logout
- * [UC-11.03] Conceder Permissão
+
+| ID do Caso de Uso | Nome do Caso de Uso |
+|-------------------|---------------------|
+| **[[UC-11.01]]**  | Login               |
+| **[[UC-12.02]]**  | Logout              |
+| **[[UC-13.03]]**  | Conceder Acesso     |
+
+![](https://github.com/renatouchoa/enutri/blob/artefatos/uc/%5BRF-11%5D%20Controle%20de%20Acesso.png)
 
 ### 3.12. [RF-12] Gestão de Modalidades de Ensino
+
+| ID do Caso de Uso | Nome do Caso de Uso            |
+|-------------------|--------------------------------|
+| **[[UC-12.01]]**  | Listar Modalidades de Ensino   |
+| **[[UC-12.02]]**  | Cadastrar Modalidade de Ensino |
+| **[[UC-12.03]]**  | Editar Modalidade de Ensino    |
+| **[[UC-12.04]]**  | Excluir Modalidade de Ensino   |
+| **[[UC-12.05]]**  | Excluir Usuário                |
+
+![](https://github.com/renatouchoa/enutri/blob/artefatos/uc/%5BRF-12%5D%20Gest%C3%A3o%20de%20Modalidades%20de%20Ensino.png)

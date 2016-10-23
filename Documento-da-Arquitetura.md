@@ -13,21 +13,50 @@ Este documento tem por objetivo apresentar uma visão acerca da [[arquitetura|Ar
 
 ## 2. Representação da Arquitetura
 
-A arquitetura do Enutri está baseada no framework PHP CakePHP, o qual divide a aplicação em três partes lógicas: _Model_, _View_ e _Controller_ (Modelo, Visão e Controle)
+A arquitetura do Enutri está baseada no framework PHP CakePHP, o qual divide a aplicação em três camadas lógicas: modelo, visão e controle.
 
-### 2.1. Camada _Model_
+## 2.1. Pacotes do _framework_ `Cake`
 
-A camada Model representa a parte da aplicação que implementa a lógica de negócio. Ela é responsável por recuperar dados e convertê-los nos conceitos significativos primários na aplicação. Isto inclui processar, validar, associar ou qualquer outra tarefa relacionada à manipulação de dados.
+O pacote-raiz do framework contém todas as classes-base para o funcionamento da aplicação.
 
-### 2.2. Camada _View_
+### 2.1.1. Camada de Controle `Cake\Controller`
 
-A View renderiza uma apresentação de dados modelados. Estando separada dos objetos da _Model_, é responsável por utilizar a informação que tem disponível para produzir qualquer interface de apresentação que a aplicação possa precisar.
+| Classe       | Descrição |
+|--------------|-----------|
+| `Controller` |  |
 
-### 2.3. Camada _Controller_
+#### 2.1.1.1. _Components_ `Cake\Controller\Component`
 
-A camada _Controller_ manipula requisições dos usuários. É responsável por renderizar uma resposta com o auxílio de ambas as camadas, _Model_ e _View_ respectivamente.
+| Classe      | Descrição|
+|-------------|---------|
+| `Component` |  |
+| `Auth`      |  |
 
-Um _controller_ pode ser visto como um gerente que certifica-se que todos os recursos necessários para completar uma tarefa sejam delegados aos trabalhadores corretos. Ele aguarda por petições dos clientes, checa suas validades de acordo com autenticação ou regras de autorização, delega requisições ou processamento de dados da camada _Model_, seleciona o tipo de dados de apresentação que os clientes estão aceitando, e finalmente delega o processo de renderização para a camada _View_.
+### 2.1.2. Mapeamento objeto-relacional `Cake\ORM`
+
+#### 2.1.2.1. Tabelas `Cake\ORM\Table`
+
+#### 2.1.2.2. Entidades `Cake\ORM\Entity`
+
+### 2.1.3. Camada de visão `Cake\View`
+
+#### 2.1.3.
+
+## 2.2. Pacotes da aplicação `Enutri`
+
+### 2.2.1 Camada de Controle `Enutri\Controller`
+
+#### 2.2.1.1. Componentes `Enutri\Controller\Component`
+
+### 2.2.2. Camada de Modelo `Enutri\Model`
+
+#### 2.2.2.1. Tabelas `Enutri\Model\Table`
+
+#### 2.2.2.2. Entidades `Enutri\Model\Entity`
+
+### 2.2.3. Camada de visão `Enutri\View`
+
+#### 2.2.3.1. Helpers `Enutri\View\Helper`
 
 ## 3. Objetivos e restrições arquiteturais
 

@@ -3,6 +3,13 @@
 **Índice**
 * 1. [Introdução](#1-introdução)
 * 2. [Representação da Arquitetura](#2-representação-da-arquitetura)
+    * 2.1. [Pacotes do _Framework_ `Cake`](#21-pacotes-do-framework-cake)
+        * 2.1.1. [Camada de Controle `Cake\Controller`](#211-camada-de-controle-cakecontroller)
+            * 2.1.1.1. [_Components_ `Cake\Controller\Component`](#2111-components-cakecontrollercomponent)
+        * 2.1.2. [Mapeamento Objeto-Relacional `Cake\ORM`](#212-mapeamento-objeto-relacional-cakeorm)
+        * 2.1.3. [Camada de Visão `Cake\View`](#213-camada-de-visao-cakeview)
+            * 2.1.3.1 [Helpers `Cake\View\Helper`](#2131-helpers-cakeviewhelper)
+    * 2.2. [Pacotes da aplicação `Enutri`](#22-pacotes-da-aplicação-enutri)
 * 3. [Objetivos e restrições arquiteturais](#3-objetivos-e-restrições-arquiteturais)
 * 4. [Visão de Casos de Uso](#4-visão-de-casos-de-uso)
 * 5. [Visão lógica](#5-visão-lógica)
@@ -40,17 +47,10 @@ Pacote contendo classes auxiliares dos controladores, fornecendo funcionalidades
 
 Pacote contendo as classes do mapeamento objeto-relacional.
 
-#### 2.1.2.1. Tabelas `Cake\ORM\Table`
-
 | Classe      | Descrição                                                                        |
 |-------------|----------------------------------------------------------------------------------|
 | `Table`     | Classe para mapear uma entidade em um registro no banco de dados, e vice-versa.  |
-
-#### 2.1.2.2. Entidades `Cake\ORM\Entity`
-
-| Classe      | Descrição                                                          |
-|-------------|--------------------------------------------------------------------|
-| `Entity`    | Representação de um registro do banco de dados na forma de objeto. |
+| `Entity`    | Representação de um registro do banco de dados na forma de objeto.               |
 
 ### 2.1.3. Camada de visão `Cake\View`
 
@@ -59,9 +59,13 @@ Pacote contendo as classes-base da camada de visão.
 | Classe      | Descrição|
 |-------------|---------|
 | `View`      |  |
-| `Helper`    ||
+| `Helper` ||
 
-#### 2.1.3.
+##### 2.1.3.1. Helpers `Cake\View\Helper`
+
+| Classe      | Descrição|
+|-------------|---------|
+| `Html`      |  |
 
 ## 2.2. Pacotes da aplicação `Enutri`
 

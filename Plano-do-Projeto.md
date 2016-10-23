@@ -40,7 +40,7 @@ Este artefato registra todas as informações necessárias para gerenciar o proj
 | Desenvolvedor      | Este papel é responsável por desenvolver uma parte do sistema, incluindo a construção de seu design de forma que ele atenda a arquitetura e possivelmente a prototipagem da interface de usuário, e então implementar, executar o teste de unidade e integrar os componentes que são parte da solução. |
 | _Stakeholder_      | Este papel representa grupos de interessados cujas necessidades devem,ser satisfeitas pelo projeto. É um papel que pode ser executado por qualquer um que seja (ou potencialmente possa ser) materialmente afetado,pelo resultado do projeto.                                                          |
 
-### 2.3. Distribuição de Papeis
+### 2.3. Distribuição dos Papeis
 
 | Papel              | Renato Uchôa Brandão | Bárbara Cavalcante |
 |--------------------|----------------------|--------------------|

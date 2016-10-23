@@ -3,7 +3,8 @@
 **Índice**
 * 1. [Introdução](#1-introdução)
 * 2. [Entidades](#2-entidades)
-* 3. [Diagrama de Entidades e Relacionamentos](#4-diagrama-de-entidades-e-relacionamentos)
+* 3. [Relacionamentos](#3-relacionamentos)
+* 4. [Diagrama de Classes de Domínio](#4-diagrama-de-classes-de-domínio)
 
 ## 1. Introdução
 
@@ -13,4 +14,8 @@
 |------------------|----------------------------------------------------------------------------------------|
 | Usuário          | Usuário do sistema.                                                                    |
 
-## 3. Diagrama de Entidades e Relacionamentos
+## 3. Relacionamentos
+
+## 4. Diagrama de Classes de Domínio
+
+![](https://github.com/renatouchoa/enutri/blob/artefatos/analise/Diagrama%20de%20Classes%20do%20Dom%C3%ADnio.png)

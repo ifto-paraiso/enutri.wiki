@@ -7,7 +7,7 @@
         * 2.1.1. [Camada de Controle `Cake\Controller`](#211-camada-de-controle-cakecontroller)
             * 2.1.1.1. [_Components_ `Cake\Controller\Component`](#2111-components-cakecontrollercomponent)
         * 2.1.2. [Mapeamento Objeto-Relacional `Cake\ORM`](#212-mapeamento-objeto-relacional-cakeorm)
-        * 2.1.3. [Camada de Visão `Cake\View`](#213-camada-de-visao-cakeview)
+        * 2.1.3. [Camada de Visão `Cake\View`](#213-camada-de-visão-cakeview)
             * 2.1.3.1 [Helpers `Cake\View\Helper`](#2131-helpers-cakeviewhelper)
     * 2.2. [Pacotes da aplicação `Enutri`](#22-pacotes-da-aplicação-enutri)
 * 3. [Objetivos e restrições arquiteturais](#3-objetivos-e-restrições-arquiteturais)

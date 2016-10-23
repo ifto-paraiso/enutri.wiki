@@ -201,6 +201,5 @@ Este documento tem por objetivo apresentar os atores e casos de uso, bem como a 
 | **[[UC-12.02]]**  | Cadastrar Modalidade de Ensino |
 | **[[UC-12.03]]**  | Editar Modalidade de Ensino    |
 | **[[UC-12.04]]**  | Excluir Modalidade de Ensino   |
-| **[[UC-12.05]]**  | Excluir Usuário                |
 
 ![](https://github.com/renatouchoa/enutri/blob/artefatos/uc/%5BRF-12%5D%20Gest%C3%A3o%20de%20Modalidades%20de%20Ensino.png)

@@ -11,6 +11,12 @@
         * 2.1.3. [Camada de Visão `Cake\View`](#213-camada-de-visão-cakeview)
             * 2.1.3.1 [Helpers `Cake\View\Helper`](#2131-helpers-cakeviewhelper)
     * 2.2. [Pacotes da aplicação `Enutri`](#22-pacotes-da-aplicação-enutri)
+        * 2.2.1. [Camada de controle `Enutri\Controller`](#221-camada-de-controle-enutricontroller)
+            * 2.2.1.1. [_Components_ `Enutri\Controller\Component`](#2211-components-enutricontrollercomponent)
+        * 2.2.2. [Camada de modelo `Enutri\Model`](#222-camada-de-modelo-enutrimodel)
+            * 2.2.2.1. [Tabelas `Enutri\Model\Table`](#2221-tabelas-enutrimodeltable)
+            * 2.2.2.2. [Entidades `Enutri\Model\Entity`](#2222-entidades-enutrimodelentity)
+            * 2.2.2.3. [_Behaviors_ `Enutri\Model\Behavior`](#2223-behaviors-enutrimodelbehavior)
 * 3. [Funções globais](#3-funções-globais)
 * 4. [Objetivos e restrições arquiteturais](#4-objetivos-e-restrições-arquiteturais)
 * 5. [Visão de Casos de Uso](#5-visão-de-casos-de-uso)
@@ -97,7 +103,7 @@ Pacote contendo as classes específicas do sistema Enutri.
 
 > **Observação**: Na configuração _default_ do CakePHP o pacote (_namespace_) padrão da aplicação é denominado `App`. Neste projeto ele foi renomeado para `Enutri` para compreendermos melhor o seu propósito.
 
-### 2.2.1 Camada de Controle `Enutri\Controller`
+### 2.2.1. Camada de Controle `Enutri\Controller`
 
 Contém os controllers da aplicação.
 

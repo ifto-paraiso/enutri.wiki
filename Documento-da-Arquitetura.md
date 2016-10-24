@@ -7,6 +7,7 @@
         * 2.1.1. [Camada de Controle `Cake\Controller`](#211-camada-de-controle-cakecontroller)
             * 2.1.1.1. [_Components_ `Cake\Controller\Component`](#2111-components-cakecontrollercomponent)
         * 2.1.2. [Mapeamento Objeto-Relacional `Cake\ORM`](#212-mapeamento-objeto-relacional-cakeorm)
+            * 2.1.2.1. [_Behaviors_ `Cake\ORM\Behavior`](#2121-behaviors-cakeormbehavior)
         * 2.1.3. [Camada de Visão `Cake\View`](#213-camada-de-visão-cakeview)
             * 2.1.3.1 [Helpers `Cake\View\Helper`](#2131-helpers-cakeviewhelper)
     * 2.2. [Pacotes da aplicação `Enutri`](#22-pacotes-da-aplicação-enutri)
@@ -28,21 +29,21 @@ A arquitetura do Enutri está baseada no framework PHP CakePHP, o qual divide a 
 
 O pacote-raiz do framework contém todas as classes-base para o funcionamento da aplicação.
 
-### 2.1.1. Camada de Controle `Cake\Controller`
+### 2.1.1. Camada de Controle [`Cake\Controller`](http://api.cakephp.org/3.3/namespace-Cake.Controller.html)
 
 Pacote contendo classes-base da camada de controle. 
 
 | Classe       | Descrição                                           |
 |--------------|-----------------------------------------------------|
 | `Controller` | Classe-base de todos os controladores da aplicação. |
+| [`Component`](http://api.cakephp.org/3.3/class-Cake.Controller.Component.html)  | Classe-base de todos os _components_ da aplicação.  |
 
 #### 2.1.1.1. _Components_ `Cake\Controller\Component`
 
-Pacote contendo classes auxiliares dos controladores, fornecendo funcionalidades que são compartilhadas entre eles.
+Pacote contendo classes auxiliares (_components_) dos controladores, fornecendo funcionalidades que são compartilhadas entre eles.
 
 | Classe               | Descrição                                                     |
 |----------------------|---------------------------------------------------------------|
-| `Component`          | Classe-base de todos os _components_ da aplicação.            |
 | `AuthComponent`      | Auxilia os controllers na tarefa de autenticação de usuários. |
 | `CookieComponent`    | Manipulador de cookies.                                       |
 | `FlashComponent`     | Manipulador de mensagens armazenadas em sessão.               |
@@ -54,8 +55,15 @@ Pacote contendo as classes do mapeamento objeto-relacional.
 
 | Classe      | Descrição                                                                        |
 |-------------|----------------------------------------------------------------------------------|
-| `Table`     | Classe para mapear uma entidade em um registro no banco de dados, e vice-versa.  |
-| `Entity`    | Representação de um registro do banco de dados na forma de objeto.               |
+| `Table`     | Classe-base para mapear uma entidade em um registro no banco de dados, e vice-versa.  |
+| `Entity`    | Classe-base de um registro do banco de dados na forma de objeto.               |
+| `Behavior`  | Classe-base dos behaviors (comportamentos) |
+
+#### 2.1.2.1. _Behaviors_ `Cake\ORM\Behavior`
+
+| Classe              | Descrição                                                                |
+|---------------------|--------------------------------------------------------------------------|
+| `TimestampBehavior` | Acrescenta os horários de criação e edição às entidades ao persisti-los. |
 
 ### 2.1.3. Camada de visão `Cake\View`
 

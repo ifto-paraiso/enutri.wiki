@@ -54,7 +54,7 @@ Pacote contendo classes auxiliares (_components_) dos controladores, fornecendo 
 
 ### 2.1.2. Mapeamento objeto-relacional [`Cake\ORM`](http://api.cakephp.org/3.3/namespace-Cake.ORM.html)
 
-Pacote contendo as classes do mapeamento objeto-relacional.
+Pacote contendo as classes do [[mapeamento objeto-relacional|ORM]].
 
 | Classe      | Descrição                                                                        |
 |-------------|----------------------------------------------------------------------------------|
@@ -91,7 +91,7 @@ Pacote (_namespace_) contendo as classes da camada de visão.
 
 Pacote contendo as classes específicas do sistema Enutri.
 
-> Na especificação do _framework_, este pacote é denominado `App`.
+> **Observação**: Na configuração _default_ do CakePHP o pacote (_namespace_) padrão da aplicação é denominado `App`. Neste projeto ele foi renomeado para `Enutri` para dar mais significar melhor o seu propósito.
 
 ### 2.2.1 Camada de Controle `Enutri\Controller`
 

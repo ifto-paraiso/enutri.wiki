@@ -18,8 +18,9 @@
             * 2.2.2.2. [Entidades `Enutri\Model\Entity`](#2222-entidades-enutrimodelentity)
             * 2.2.2.3. [_Behaviors_ `Enutri\Model\Behavior`](#2223-behaviors-enutrimodelbehavior)
         * 2.2.3. [Camada de visão `Enutri\View`](#223-camada-de-visao-enutriview)
-    * 2.3. [Funções globais](#23-funções-globais)
-    * 2.4. [Arquivos de configuração](#24-arquivos-de-configuração)
+    * 2.3. [Templates](#23-templates)
+    * 2.4. [Funções globais](#24-funções-globais)
+    * 2.5. [Arquivos de configuração](#25-arquivos-de-configuração)
 * 3. [Objetivos e restrições arquiteturais](#5-objetivos-e-restrições-arquiteturais)
 * 4. [Visão de Casos de Uso](#6-visão-de-casos-de-uso)
 * 5. [Visão lógica](#7-visão-lógica)
@@ -160,9 +161,11 @@ Contém os _components_ utilizados pelos _controllers_ da aplicação.
 | `ButtonGroupHelper`      |  |
 | `ToolbarHelper`      |  |
 
-### 2.3. Funções Globais
+### 2.3. Templates
 
-### 2.4. Objetivos e restrições arquiteturais
+### 2.4. Funções Globais
+
+### 2.5. Objetivos e restrições arquiteturais
 
 ## 3. Visão de Casos de Uso
 

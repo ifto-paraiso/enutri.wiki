@@ -40,8 +40,6 @@ Este documento utiliza a denominação em língua inglesa dos pacotes (_namespac
 
 A arquitetura do Enutri está baseada no framework PHP CakePHP, o qual divide a aplicação em três camadas lógicas: modelo, visão e controle, as quais estão organizadas em dois [[pacotes|Pacote]]-base: [`Cake`](#21-pacotes-do-framework-cake) e [`Enutri`](#22-pacotes-da-aplicação-enutri).
 
-![Pacotes da Arquitetura](https://github.com/renatouchoa/enutri/blob/artefatos/arquitetura/Pacotes%20da%20Arquitetura.png)
-
 Os nomes dos pacotes (_namespaces_) estão linkados para as suas páginas da documentação oficial do [CakePHP](http://api.cakephp.org).
 
 ## 2.1. Pacotes do _framework_ [`Cake`](http://api.cakephp.org/3.3/namespace-Cake.html)
@@ -191,3 +189,9 @@ _Layouts_ são arquivos contendo a estrutura visual na qual os demais templates 
 ## 3. Visão de Casos de Uso
 
 ## 4. Visão lógica
+
+### 4.1. Diagrama de Pacotes
+
+![Diagrama de Pacotes da Arquitetura](https://github.com/renatouchoa/enutri/blob/artefatos/arquitetura/Vis%C3%A3o%20L%C3%B3gica%20(Pacotes).png)
+
+## 5. Visão da implantação

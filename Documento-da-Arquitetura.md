@@ -21,7 +21,7 @@
     * 2.3. [_Templates_](#23-templates)
         * 2.3.1. [_Elements_](#231-elements)
         * 2.3.2. [_Layouts_](#232-layouts)
-        * 3.2.3. [Extensão (herança) de _templates_](#323-extensao-herança-de-templates)
+        * 2.3.3. [Extensão (herança) de _templates_](#233-extensao-herança-de-templates)
     * 2.4. [Funções globais](#24-funções-globais)
     * 2.5. [Arquivos de configuração](#25-arquivos-de-configuração)
 * 3. [Objetivos e restrições arquiteturais](#5-objetivos-e-restrições-arquiteturais)

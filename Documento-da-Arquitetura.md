@@ -44,10 +44,10 @@ Pacote contendo classes auxiliares (_components_) dos controladores, fornecendo 
 
 | Classe               | Descrição                                                     |
 |----------------------|---------------------------------------------------------------|
-| `AuthComponent`      | Auxilia os controllers na tarefa de autenticação de usuários. |
-| `CookieComponent`    | Manipulador de cookies.                                       |
-| `FlashComponent`     | Manipulador de mensagens armazenadas em sessão.               |
-| `PaginatorComponent` | Auxilia na paginação de resultados.                           |
+| [`AuthComponent`](http://api.cakephp.org/3.3/class-Cake.Controller.Component.AuthComponent.html)      | Auxilia os controllers na tarefa de autenticação de usuários. |
+| [`CookieComponent`](http://api.cakephp.org/3.3/class-Cake.Controller.Component.CookieComponent.html)    | Manipulador de cookies.                                       |
+| [`FlashComponent`](http://api.cakephp.org/3.3/class-Cake.Controller.Component.FlashComponent.html)     | Manipulador de mensagens armazenadas em sessão.               |
+| [`PaginatorComponent`](http://api.cakephp.org/3.3/class-Cake.Controller.Component.PaginatorComponent.html) | Auxilia na paginação de resultados.                           |
 
 ### 2.1.2. Mapeamento objeto-relacional `Cake\ORM`
 
@@ -55,9 +55,9 @@ Pacote contendo as classes do mapeamento objeto-relacional.
 
 | Classe      | Descrição                                                                        |
 |-------------|----------------------------------------------------------------------------------|
-| `Table`     | Classe-base para mapear uma entidade em um registro no banco de dados, e vice-versa.  |
-| `Entity`    | Classe-base de um registro do banco de dados na forma de objeto.               |
-| `Behavior`  | Classe-base dos behaviors (comportamentos) |
+| [`Table`](http://api.cakephp.org/3.3/class-Cake.ORM.Table.html)     | Classe-base para mapear uma entidade em um registro no banco de dados, e vice-versa.  |
+| [`Entity`](http://api.cakephp.org/3.3/class-Cake.ORM.Entity.html)    | Classe-base de um registro do banco de dados na forma de objeto.               |
+| [`Behavior`](http://api.cakephp.org/3.3/class-Cake.ORM.Behavior.html)  | Classe-base dos behaviors (comportamentos) |
 
 #### 2.1.2.1. _Behaviors_ `Cake\ORM\Behavior`
 

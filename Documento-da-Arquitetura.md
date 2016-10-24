@@ -188,10 +188,29 @@ _Layouts_ são arquivos contendo a estrutura visual na qual os demais templates 
 
 ## 3. Visão de Casos de Uso
 
+| Caso de Uso | Descrição |
+|-------------|-----------|
+| | Login |
+| | Logout |
+| | Conceder Permissão |
+| | Listar Unidades Executoras |
+| | Visualizar Unidade Executora |
+| | Cadastrar Unidade Executora |
+| | Editar Unidade Executora |
+| | Excluir Unidade Executora |
+
 ## 4. Visão lógica
 
 ### 4.1. Diagrama de Pacotes
 
 ![Diagrama de Pacotes da Arquitetura](https://github.com/renatouchoa/enutri/blob/artefatos/arquitetura/Vis%C3%A3o%20L%C3%B3gica%20(Pacotes).png)
+
+### 4.2. Diagramas de Classes
+
+#### 4.2.1. Camada de controle
+
+#### 4.2.2. Camada de modelo
+
+#### 4.2.3. Camada de visão
 
 ## 5. Visão da implantação

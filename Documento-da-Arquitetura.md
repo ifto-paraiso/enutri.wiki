@@ -11,9 +11,10 @@
         * 2.1.3. [Camada de Visão `Cake\View`](#213-camada-de-visão-cakeview)
             * 2.1.3.1 [Helpers `Cake\View\Helper`](#2131-helpers-cakeviewhelper)
     * 2.2. [Pacotes da aplicação `Enutri`](#22-pacotes-da-aplicação-enutri)
-* 3. [Objetivos e restrições arquiteturais](#3-objetivos-e-restrições-arquiteturais)
-* 4. [Visão de Casos de Uso](#4-visão-de-casos-de-uso)
-* 5. [Visão lógica](#5-visão-lógica)
+* 3. [Funções globais](#3-funções-globais)
+* 4. [Objetivos e restrições arquiteturais](#4-objetivos-e-restrições-arquiteturais)
+* 5. [Visão de Casos de Uso](#5-visão-de-casos-de-uso)
+* 6. [Visão lógica](#6-visão-lógica)
 
 ## 1. Introdução
 
@@ -51,7 +52,7 @@ Pacote contendo classes auxiliares (_components_) dos controladores, fornecendo 
 | [`FlashComponent`](http://api.cakephp.org/3.3/class-Cake.Controller.Component.FlashComponent.html)     | Manipulador de mensagens armazenadas em sessão.               |
 | [`PaginatorComponent`](http://api.cakephp.org/3.3/class-Cake.Controller.Component.PaginatorComponent.html) | Auxilia na paginação de resultados.                           |
 
-### 2.1.2. Mapeamento objeto-relacional `Cake\ORM`
+### 2.1.2. Mapeamento objeto-relacional [`Cake\ORM`](http://api.cakephp.org/3.3/namespace-Cake.ORM.html)
 
 Pacote contendo as classes do mapeamento objeto-relacional.
 
@@ -76,17 +77,21 @@ Pacote (_namespace_) contendo as classes da camada de visão.
 | Classe      | Descrição|
 |-------------|---------|
 | [`View`](http://api.cakephp.org/3.3/class-Cake.View.View.html)      | Apresenta os dados oriundos das ações dos controllers. |
-| [`Helper`)[http://api.cakephp.org/3.3/class-Cake.View.Helper.html]    | Classe-base para os _helpers_. |
+| [`Helper`](http://api.cakephp.org/3.3/class-Cake.View.Helper.html)    | Classe-base para os _helpers_. |
 
-##### 2.1.3.1. Helpers `Cake\View\Helper`
+##### 2.1.3.1. Helpers [`Cake\View\Helper`](http://api.cakephp.org/3.3/namespace-Cake.View.Helper.html)
 
 | Classe      | Descrição|
 |-------------|---------|
-| `Html`      |  |
+| [`HtmlHelper`](http://api.cakephp.org/3.3/class-Cake.View.Helper.HtmlHelper.html)  | Helper para a construção de elementos HTML. |
+| [`FormHelper`](http://api.cakephp.org/3.3/class-Cake.View.Helper.FormHelper.html) | Contém métodos para a construção de formulários HTML. |
+| [`PaginatorHelper`](http://api.cakephp.org/3.3/class-Cake.View.Helper.PaginatorHelper.html) | Auxilia na construção de links de paginação de resultados. |
 
 ## 2.2. Pacotes da aplicação `Enutri`
 
 Pacote contendo as classes específicas do sistema Enutri.
+
+> Na especificação do _framework_, este pacote é denominado `App`.
 
 ### 2.2.1 Camada de Controle `Enutri\Controller`
 
@@ -137,8 +142,10 @@ Pacote contendo as classes específicas do sistema Enutri.
 | `ButtonGroupHelper`      |  |
 | `ToolbarHelper`      |  |
 
-## 3. Objetivos e restrições arquiteturais
+## 3. Funções Globais
 
-## 4. Visão de Casos de Uso
+## 4. Objetivos e restrições arquiteturais
 
-## 5. Visão lógica
+## 5. Visão de Casos de Uso
+
+## 6. Visão lógica

@@ -22,9 +22,13 @@ Este documento tem por objetivo apresentar uma visão acerca da [[arquitetura|Ar
 
 O sistema utiliza o _framework_ CakePHP, que oferece um enorme biblioteca com inúmeros recursos. No entanto, este documento descreve apenas os pacotes (_namespaces_) e classes relevantes ao entendimento da arquitetura do projeto.
 
+Este documento utiliza a denominação em língua inglesa dos pacotes (_namespaces_) e classes para evitar ambiguidades.
+
 ## 2. Representação da Arquitetura
 
 A arquitetura do Enutri está baseada no framework PHP CakePHP, o qual divide a aplicação em três camadas lógicas: modelo, visão e controle, as quais estão organizadas em dois [[pacotes|Pacote]]-base: [`Cake`](#21-pacotes-do-framework-cake) e [`Enutri`](#22-pacotes-da-aplicação-enutri).
+
+![Pacotes da Arquitetura](https://github.com/renatouchoa/enutri/blob/artefatos/arquitetura/Pacotes%20da%20Arquitetura.png)
 
 Os nomes dos pacotes (_namespaces_) estão linkados para as suas páginas da documentação oficial do [CakePHP](http://api.cakephp.org).
 
@@ -91,9 +95,11 @@ Pacote (_namespace_) contendo as classes da camada de visão.
 
 Pacote contendo as classes específicas do sistema Enutri.
 
-> **Observação**: Na configuração _default_ do CakePHP o pacote (_namespace_) padrão da aplicação é denominado `App`. Neste projeto ele foi renomeado para `Enutri` para dar mais significar melhor o seu propósito.
+> **Observação**: Na configuração _default_ do CakePHP o pacote (_namespace_) padrão da aplicação é denominado `App`. Neste projeto ele foi renomeado para `Enutri` para compreendermos melhor o seu propósito.
 
 ### 2.2.1 Camada de Controle `Enutri\Controller`
+
+Contém os controllers da aplicação.
 
 | Classe                 | Descrição|
 |------------------------|-----------------------------------------------------------------------------------------|
@@ -107,6 +113,8 @@ Pacote contendo as classes específicas do sistema Enutri.
 > **TODO**: Concluir a relação de controllers
 
 #### 2.2.1.1. _Components_ `Enutri\Controller\Component`
+
+Contém os _components_ utilizados pelos _controllers_ da aplicação.
 
 | Classe      | Descrição|
 |-------------|---------|

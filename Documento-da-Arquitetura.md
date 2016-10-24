@@ -18,9 +18,11 @@
 
 Este documento tem por objetivo apresentar uma visão acerca da [[arquitetura|Arquitetura de Software]] a ser utilizada de modo a estabelecer um padrão de projeto e possibilitar uma melhor modularização e favorecer a [[manutenibilidade|Manutenibilidade]] do sistema Enutri.
 
+O sistema utiliza o _framework_ CakePHP, que oferece um enorme biblioteca com inúmeros recursos. No entanto, este documento descreve apenas os pacotes e classes relevantes ao entendimento da arquitetura do projeto.
+
 ## 2. Representação da Arquitetura
 
-A arquitetura do Enutri está baseada no framework PHP CakePHP, o qual divide a aplicação em três camadas lógicas: modelo, visão e controle.
+A arquitetura do Enutri está baseada no framework PHP CakePHP, o qual divide a aplicação em três camadas lógicas: modelo, visão e controle, as quais estão organizadas em dois [[pacotes|Pacote]]-base: `Cake` e `Enutri`.
 
 ## 2.1. Pacotes do _framework_ `Cake`
 
@@ -38,10 +40,13 @@ Pacote contendo classes-base da camada de controle.
 
 Pacote contendo classes auxiliares dos controladores, fornecendo funcionalidades que são compartilhadas entre eles.
 
-| Classe      | Descrição                                        |
-|-------------|--------------------------------------------------|
-| `Component` | Classe-base de todos os components da aplicação. |
-| `Auth`      | Componente de autenticação.                      |
+| Classe               | Descrição                                                     |
+|----------------------|---------------------------------------------------------------|
+| `Component`          | Classe-base de todos os _components_ da aplicação.            |
+| `AuthComponent`      | Auxilia os controllers na tarefa de autenticação de usuários. |
+| `CookieComponent`    | Manipulador de cookies.                                       |
+| `FlashComponent`     | Manipulador de mensagens armazenadas em sessão.               |
+| `PaginatorComponent` | Auxilia na paginação de resultados.                           |
 
 ### 2.1.2. Mapeamento objeto-relacional `Cake\ORM`
 

@@ -166,6 +166,19 @@ Contém os _components_ utilizados pelos _controllers_ da aplicação.
 
 ### 2.3. Templates
 
+
+Os _templates_ no CakePHP são arquivos com extensão `.ctp` (CakePHP template) utilizados pela _view_ para a geração da saída (normalmente HTML). Os arquivos estão localizados no diretório `Template` da aplicação.
+
+#### 2.3.1. _Elements_
+
+Os _elements_ (diretório `Template/Element` da aplicação) são pequenos pedaços de código HTML reutilizáveis pelos templates.
+
+#### 2.3.2. _Layouts_
+
+_Layouts_ são arquivos contendo a estrutura visual na qual os demais templates são apresentados.
+
+#### 2.3.3. Extensão (herança) de templates
+
 ### 2.4. Funções Globais
 
 ### 2.5. Objetivos e restrições arquiteturais

@@ -25,7 +25,7 @@ O sistema utiliza o _framework_ CakePHP, que oferece um enorme biblioteca com in
 
 A arquitetura do Enutri está baseada no framework PHP CakePHP, o qual divide a aplicação em três camadas lógicas: modelo, visão e controle, as quais estão organizadas em dois [[pacotes|Pacote]]-base: `Cake` e `Enutri`.
 
-## 2.1. Pacotes do _framework_ `Cake`
+## 2.1. Pacotes do _framework_ [`Cake`](http://api.cakephp.org/3.3/namespace-Cake.html)
 
 O pacote-raiz do framework contém todas as classes-base para o funcionamento da aplicação.
 
@@ -38,7 +38,7 @@ Pacote contendo classes-base da camada de controle.
 | `Controller` | Classe-base de todos os controladores da aplicação. |
 | [`Component`](http://api.cakephp.org/3.3/class-Cake.Controller.Component.html)  | Classe-base de todos os _components_ da aplicação.  |
 
-#### 2.1.1.1. _Components_ `Cake\Controller\Component`
+#### 2.1.1.1. _Components_ [`Cake\Controller\Component`](http://api.cakephp.org/3.3/namespace-Cake.Controller.Component.html)
 
 Pacote contendo classes auxiliares (_components_) dos controladores, fornecendo funcionalidades que são compartilhadas entre eles.
 

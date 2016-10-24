@@ -19,11 +19,13 @@
 
 Este documento tem por objetivo apresentar uma visão acerca da [[arquitetura|Arquitetura de Software]] a ser utilizada de modo a estabelecer um padrão de projeto e possibilitar uma melhor modularização e favorecer a [[manutenibilidade|Manutenibilidade]] do sistema Enutri.
 
-O sistema utiliza o _framework_ CakePHP, que oferece um enorme biblioteca com inúmeros recursos. No entanto, este documento descreve apenas os pacotes e classes relevantes ao entendimento da arquitetura do projeto.
+O sistema utiliza o _framework_ CakePHP, que oferece um enorme biblioteca com inúmeros recursos. No entanto, este documento descreve apenas os pacotes (_namespaces_) e classes relevantes ao entendimento da arquitetura do projeto.
 
 ## 2. Representação da Arquitetura
 
-A arquitetura do Enutri está baseada no framework PHP CakePHP, o qual divide a aplicação em três camadas lógicas: modelo, visão e controle, as quais estão organizadas em dois [[pacotes|Pacote]]-base: `Cake` e `Enutri`.
+A arquitetura do Enutri está baseada no framework PHP CakePHP, o qual divide a aplicação em três camadas lógicas: modelo, visão e controle, as quais estão organizadas em dois [[pacotes|Pacote]]-base: [`Cake`](#21-pacotes-do-framework-cake) e [`Enutri`](#22-pacotes-da-aplicação-enutri).
+
+Os nomes dos pacotes (_namespaces_) estão linkados para as suas páginas da documentação oficial do [CakePHP](http://api.cakephp.org).
 
 ## 2.1. Pacotes do _framework_ [`Cake`](http://api.cakephp.org/3.3/namespace-Cake.html)
 
@@ -59,20 +61,22 @@ Pacote contendo as classes do mapeamento objeto-relacional.
 | [`Entity`](http://api.cakephp.org/3.3/class-Cake.ORM.Entity.html)    | Classe-base de um registro do banco de dados na forma de objeto.               |
 | [`Behavior`](http://api.cakephp.org/3.3/class-Cake.ORM.Behavior.html)  | Classe-base dos behaviors (comportamentos) das classes `Table` |
 
-#### 2.1.2.1. _Behaviors_ `Cake\ORM\Behavior`
+#### 2.1.2.1. _Behaviors_ [`Cake\ORM\Behavior`](http://api.cakephp.org/3.3/namespace-Cake.ORM.Behavior.html)
+
+Pacote com os _Behaviors_ do _framework_. Essas classes fornecem comportamentos para as classes `Cake\ORM\Table`.
 
 | Classe              | Descrição                                                                |
 |---------------------|--------------------------------------------------------------------------|
-| `TimestampBehavior` | Acrescenta os horários de criação e edição às entidades ao persisti-los. |
+| [`TimestampBehavior`](http://api.cakephp.org/3.3/class-Cake.ORM.Behavior.TimestampBehavior.html) | Acrescenta os horários de criação e edição às entidades ao persisti-las. |
 
-### 2.1.3. Camada de visão `Cake\View`
+### 2.1.3. Camada de visão [`Cake\View`](http://api.cakephp.org/3.3/namespace-Cake.View.html)
 
-Pacote contendo as classes-base da camada de visão.
+Pacote (_namespace_) contendo as classes da camada de visão.
 
 | Classe      | Descrição|
 |-------------|---------|
-| `View`      |  |
-| `Helper` ||
+| [`View`](http://api.cakephp.org/3.3/class-Cake.View.View.html)      | Apresenta os dados oriundos das ações dos controllers. |
+| [`Helper`)[http://api.cakephp.org/3.3/class-Cake.View.Helper.html]    | Classe-base para os _helpers_. |
 
 ##### 2.1.3.1. Helpers `Cake\View\Helper`
 

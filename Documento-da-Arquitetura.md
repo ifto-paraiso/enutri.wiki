@@ -35,7 +35,7 @@ Pacote contendo classes-base da camada de controle.
 
 | Classe       | Descrição                                           |
 |--------------|-----------------------------------------------------|
-| `Controller` | Classe-base de todos os controladores da aplicação. |
+| [`Controller`](http://api.cakephp.org/3.3/class-Cake.Controller.Controller.html) | Classe-base de todos os controladores da aplicação. |
 | [`Component`](http://api.cakephp.org/3.3/class-Cake.Controller.Component.html)  | Classe-base de todos os _components_ da aplicação.  |
 
 #### 2.1.1.1. _Components_ [`Cake\Controller\Component`](http://api.cakephp.org/3.3/namespace-Cake.Controller.Component.html)
@@ -57,7 +57,7 @@ Pacote contendo as classes do mapeamento objeto-relacional.
 |-------------|----------------------------------------------------------------------------------|
 | [`Table`](http://api.cakephp.org/3.3/class-Cake.ORM.Table.html)     | Classe-base para mapear uma entidade em um registro no banco de dados, e vice-versa.  |
 | [`Entity`](http://api.cakephp.org/3.3/class-Cake.ORM.Entity.html)    | Classe-base de um registro do banco de dados na forma de objeto.               |
-| [`Behavior`](http://api.cakephp.org/3.3/class-Cake.ORM.Behavior.html)  | Classe-base dos behaviors (comportamentos) |
+| [`Behavior`](http://api.cakephp.org/3.3/class-Cake.ORM.Behavior.html)  | Classe-base dos behaviors (comportamentos) das classes `Table` |
 
 #### 2.1.2.1. _Behaviors_ `Cake\ORM\Behavior`
 

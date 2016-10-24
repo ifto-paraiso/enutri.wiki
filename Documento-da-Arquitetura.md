@@ -21,16 +21,16 @@ Este documento apresenta a arquitetura como uma série de visões: visão de cas
 
 Para a compreensão da arquitetura, foram identificados os casos de uso relacionados ao controle de acesso, bem como cinco casos de uso para exemplificar operações CRUD (criação, recuperação, alteração, e exclusão) básicas do sistema.
 
-| Caso de Uso | Descrição |
-|-------------|-----------|
-| [[UC-11.01]] | Login |
-| [[UC-11.02]] | Logout |
-| [[UC-11.03]] | Conceder Permissão |
-| | Listar Unidades Executoras |
-| | Visualizar Unidade Executora |
-| | Cadastrar Unidade Executora |
-| | Editar Unidade Executora |
-| | Excluir Unidade Executora |
+| Caso de Uso  | Descrição                    |
+|--------------|------------------------------|
+| [[UC-11.01]] | Login                        |
+| [[UC-11.02]] | Logout                       |
+| [[UC-11.03]] | Conceder Permissão           |
+| [[UC-01.01]] | Listar Unidades Executoras   |
+| [[UC-01.02]] | Visualizar Unidade Executora |
+| [[UC-01.03]] | Cadastrar Unidade Executora  |
+| [[UC-01.04]] | Editar Unidade Executora     |
+| [[UC-01.05]] | Excluir Unidade Executora    |
 
 ## 4. Visão lógica
 

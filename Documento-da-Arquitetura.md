@@ -21,7 +21,7 @@
     * 2.3. [_Templates_](#23-templates)
         * 2.3.1. [_Elements_](#231-elements)
         * 2.3.2. [_Layouts_](#232-layouts)
-        * 2.3.3. [Extensão (herança) de _templates_](#233-extensao-herança-de-templates)
+        * 2.3.3. [Extensão (herança) de _templates_](#233-extensão-herança-de-templates)
     * 2.4. [Funções globais](#24-funções-globais)
     * 2.5. [Arquivos de configuração](#25-arquivos-de-configuração)
 * 3. [Objetivos e restrições arquiteturais](#5-objetivos-e-restrições-arquiteturais)
@@ -180,6 +180,11 @@ _Layouts_ são arquivos contendo a estrutura visual na qual os demais templates 
 #### 2.3.3. Extensão (herança) de templates
 
 ### 2.4. Funções Globais
+
+| Função   | Descrição |
+|----------|-----------|
+| [`h`](http://api.cakephp.org/3.3/function-h.html)  | Alternativa para a função nativa do PHP [`htmlspecialchars`](http://php.net/manual/en/function.htmlspecialchars.php) |
+| [`pr`](http://api.cakephp.org/3.3/function-pr.html) | Alternativa para a função nativa do PHP [`print_r`](http://php.net/manual/en/function.print-r.php). Gera uma saída formatada. |
 
 ### 2.5. Objetivos e restrições arquiteturais
 

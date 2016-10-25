@@ -1,4 +1,4 @@
-# Enutri [IP-E1] Refinamento dos Requisitos
+# Enutri: Plano de Iteração IP-E1
 
 **Índice**
 

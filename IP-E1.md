@@ -11,7 +11,7 @@
 
 ## 1. Introdução
 
-Este documento tem por objetivo refinar os requisitos, especificando todos os [[Casos de Uso]] identificados.
+Este documento tem por objetivo descrever o cronograma, os objetivos, critérios de avaliação e resultados da primeira iteração da fase de Elaboração do projeto.
 
 ## 2. Cronograma
 

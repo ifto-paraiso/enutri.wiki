@@ -7,7 +7,7 @@
 Gênero alimentício utilizado nas preparações e cardápios. Por exemplo: arroz, feijão, farinha de trigo, maçã, etc. 
 
 {|
-|+ '''Atributos'''
+!colspan="2"| '''Atributos'''
 |-
 ! Atributo
 ! Descrição
@@ -20,7 +20,7 @@ Gênero alimentício utilizado nas preparações e cardápios. Por exemplo: arro
 |}
 
 {|
-|+ '''Relacionamentos'''
+!colspan="3"| '''Relacionamentos'''
 |-
 ! Entidade
 ! Relação
@@ -40,7 +40,7 @@ Gênero alimentício utilizado nas preparações e cardápios. Por exemplo: arro
 Unidade de medida utilizada para medir os alimentos. Por exemplo: quilograma, miligrama, grama, litro, etc. 
 
 {|
-|+ '''Atributos'''
+!colspan="2"| '''Atributos'''
 |-
 ! Atributo
 ! Descrição
@@ -54,7 +54,7 @@ Unidade de medida utilizada para medir os alimentos. Por exemplo: quilograma, mi
 
 
 {|
-|+ '''Relacionamentos'''
+!colspan="3"| '''Relacionamentos'''
 |-
 ! Entidade
 ! Relação
@@ -70,7 +70,7 @@ Unidade de medida utilizada para medir os alimentos. Por exemplo: quilograma, mi
 Unidade de ensino onde a alimentação escolar é diretamente executada. No contexto do município de Paraíso do Tocantins, as Unidades Executoras são as escolas e creches municipais. Também chamada de UEx (sigla).
 
 {|
-|+ '''Atributos'''
+!colspan="2"| '''Atributos'''
 |-
 ! Atributo
 ! Descrição
@@ -168,4 +168,4 @@ Categoria de usuários do sistema.
 
 ## 3. Diagrama de Classes de Domínio
 
-![](https://github.com/renatouchoa/enutri/blob/artefatos/analise/Diagrama%20de%20Classes%20do%20Dom%C3%ADnio.png)
+[[https://github.com/renatouchoa/enutri/blob/artefatos/analise/Diagrama%20de%20Classes%20do%20Dom%C3%ADnio.png|alt=asdf]]

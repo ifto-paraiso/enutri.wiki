@@ -36,3 +36,4 @@
 | 10 | Restrições      | Todo o processo de desenvolvimento e vida do sistema deve ser feito com suporte de software livre |
 | 11 | Regulação       | O sistema deve ser disponibilizado em repositório público sob licença de software livre     |
 | 12 | Restrição       | Os mantenedores do sistema original não se responsabilizarão por _forks_ de outros desenvolvedores |
+| 13 | Usabilidade     | Todas as telas do sistema devem possuir uma barra de localização (_breadcrumb_). |

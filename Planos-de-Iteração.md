@@ -6,7 +6,7 @@ Relação dos planos de iteração do projeto, organizados em ordem cronológica
 
 ### Fase de Elaboração
 
-* [[IP-E1] Refinamento dos Requisitos|IP-E1]]
+* [[[IP-E1] Refinamento dos Requisitos|IP-E1]]
 
 ### Fase de Construção
 

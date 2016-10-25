@@ -69,6 +69,26 @@ Unidade de ensino onde a alimentação escolar é diretamente executada. No cont
 |--------------------|--------------------|-----------|
 | Unidade Federativa | uf                 | Unidade Federativa (estado ou DF) onde a UEx está localizada. |
 
+### 2.4. Exercício
+
+Período anual em que ocorre a execução da alimentação escolar.
+
+#### Atributos
+
+| Atributo               | Descrição                                                                  |
+|------------------------|----------------------------------------------------------------------------|
+| ano                    | Ano correspondente ao Exercício.                                           |
+| nome do responsável    | Nome do responsável pelo Exercício (geralmente o(a) prefeito(a) municipal).|
+| função do responsável  | Nome da função do responsável pelo Exercício (geralmente prefeito(a) municipal)|
+
+#### Relacionamentos
+
+| Entidade           | Relação            | Descrição |
+|--------------------|--------------------|-----------|
+| Unidade Executora  | Participante       | Unidade Executora que participa do Exercício. |
+
+
+
 ## 3. Diagrama de Classes de Domínio
 
 ![](https://github.com/renatouchoa/enutri/blob/artefatos/analise/Diagrama%20de%20Classes%20do%20Dom%C3%ADnio.png)

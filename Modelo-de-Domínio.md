@@ -6,7 +6,8 @@
     * 2.1. [Alimento](#21-alimento)
     * 2.2. [Unidade de Medida](#22-unidade-de-medida)
     * 2.3. [Unidade Executora](#23-unidade-executora)
-    * 2.4. [Exercício](#21-exercício)
+    * 2.4. [Exercício](#24-exercício)
+    * 2.5. [Usuário](#25-usuário)
 * 3. [Diagrama de Classes de Domínio](#3-diagrama-de-classes-de-domínio)
 
 ## 1. Introdução
@@ -88,7 +89,30 @@ Período anual em que ocorre a execução da alimentação escolar.
 |--------------------|--------------------|-----------|
 | Unidade Executora  | Participante       | Unidade Executora que participa do Exercício. |
 
+### 2.5. Usuário
 
+Usuário do sistema.
+
+#### Atributos
+
+| Atributo         | Descrição |
+|------------------|-----------|
+| nome             | Nome completo do Usuário. |
+| email            | Endereço de email do Usuário. |
+| nome             | Nome completo do Usuário. |
+| crn              | Número do registro no Conselho Regional de Nutrição (necessário para nutricionistas). |
+| endereço         | Endereço (logradouro e número) do usuário. |
+| bairro           | Bairro da residência do Usuário. |
+| município        | Município da residência do Usuário. |
+| telefone         | Telefone residencial do usuário. |
+| celular          | Telefone celular do Usuário. |
+
+#### Relacionamentos
+
+| Entidade           | Relação            | Descrição |
+|--------------------|--------------------|-----------|
+| Unidade Federativa | uf                 | Unidade Federativa (estado ou DF) da residência do usuário. |
+| Grupo de Usuários  | grupo              | Grupo de usuários ao qual o usuário pertence. |
 
 ## 3. Diagrama de Classes de Domínio
 

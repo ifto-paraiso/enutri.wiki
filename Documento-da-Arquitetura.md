@@ -17,13 +17,15 @@ Este documento tem por objetivo apresentar uma visão acerca da [[arquitetura|Ar
 
 ### 1.3. Referências
 
-* [Framework CakePHP](https://cakephp.org/)
+1. [Framework CakePHP](https://cakephp.org/)
 
 ## 2. Representação da Arquitetura
 
 Este documento apresenta a arquitetura como uma série de visões: visão de casos de uso, visão lógica, visão de processos, visão de implantação e visão de implementação. Essas visões são apresentadas como modelos e utilizam a Linguagem Unificada de Modelagem (UML).
 
 ## 3. Objetivos e restrições arquiteturais
+
+1. O sistema será implementado utilizando o _framework_ CakePHP;
 
 ## 3. Visão de Casos de Uso
 

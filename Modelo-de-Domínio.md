@@ -2,10 +2,31 @@
 
 **Índice**
 * 1. [Introdução](#1-introdução)
-* 2. [Diagrama de Classes de Domínio](#2-diagrama-de-classes-de-domínio)
+* 2. [Entidades](#2-entidades)
+* 3. [Diagrama de Classes de Domínio](#3-diagrama-de-classes-de-domínio)
 
 ## 1. Introdução
 
-## 2. Diagrama de Classes de Domínio
+## 2. Entidades
+
+### 2.1. Alimento
+
+Gênero alimentício utilizado nas preparações e cardápios. Por exemplo: arroz, feijão, farinha de trigo, maçã, etc. 
+
+#### Atributos
+
+| Atributo | Descrição |
+|----------|-----------|
+| nome     | Nome que descreve o alimento. |
+| fator    | Fator de conversão entre a unidade de consumo e a unidade de compra. |
+
+#### Relacionamentos
+
+| Entidade          | Relação            | Descrição |
+|-------------------|--------------------|-----------|
+| Unidade de Medida | Unidade de consumo | Unidade de medida utilizada para medir o alimento nos cardápios e preparações. |
+| Unidade de Medida | Unidade de compra  | Unidade de medida utilizada nas compras do alimento. |
+
+## 3. Diagrama de Classes de Domínio
 
 ![](https://github.com/renatouchoa/enutri/blob/artefatos/analise/Diagrama%20de%20Classes%20do%20Dom%C3%ADnio.png)

@@ -3,9 +3,10 @@
 **Índice**
 * 1. [Introdução](#1-introdução)
 * 2. [Entidades](#2-entidades)
-    * 2.1. [Alimento](#21-alimento
+    * 2.1. [Alimento](#21-alimento)
     * 2.2. [Unidade de Medida](#22-unidade-de-medida)
     * 2.3. [Unidade Executora](#23-unidade-executora)
+    * 2.4. [Exercício](#21-exercício)
 * 3. [Diagrama de Classes de Domínio](#3-diagrama-de-classes-de-domínio)
 
 ## 1. Introdução
@@ -78,8 +79,8 @@ Período anual em que ocorre a execução da alimentação escolar.
 | Atributo               | Descrição                                                                  |
 |------------------------|----------------------------------------------------------------------------|
 | ano                    | Ano correspondente ao Exercício.                                           |
-| nome do responsável    | Nome do responsável pelo Exercício (geralmente o(a) prefeito(a) municipal).|
-| função do responsável  | Nome da função do responsável pelo Exercício (geralmente prefeito(a) municipal)|
+| nome do responsável    | Nome do responsável pelo Exercício (geralmente o(a) prefeito(a) municipal. P. ex. _José da Silva Santos_).|
+| função do responsável  | Nome da função do responsável pelo Exercício (p. ex. _prefeito(a) municipal_)|
 
 #### Relacionamentos
 

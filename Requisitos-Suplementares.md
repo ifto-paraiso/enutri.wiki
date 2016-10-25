@@ -37,3 +37,4 @@
 | 11 | Regulação       | O sistema deve ser disponibilizado em repositório público sob licença de software livre     |
 | 12 | Restrição       | Os mantenedores do sistema original não se responsabilizarão por _forks_ de outros desenvolvedores |
 | 13 | Usabilidade     | Todas as telas do sistema devem possuir uma barra de localização (_breadcrumb_). |
+| 14 | Global          | Todos os registros armazenados no banco de dados devem possuir data e horário de criação e da última modificação. |

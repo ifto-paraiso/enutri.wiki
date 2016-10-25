@@ -185,12 +185,21 @@ Usuário do sistema.
 | Telefone celular do Usuário.
 |}
 
-#### Relacionamentos
-
-| Entidade           | Relação            | Descrição |
-|--------------------|--------------------|-----------|
-| Unidade Federativa | uf                 | Unidade Federativa (estado ou DF) da residência do usuário. |
-| Grupo de Usuários  | grupo              | Grupo de usuários ao qual o usuário pertence. |
+{|
+!colspan="3"| '''Relacionamentos'''
+|-
+! Entidade
+! Relação
+! Descrição
+|-
+| Unidade Federativa
+| uf
+| Unidade Federativa (estado ou DF) da residência do usuário.
+|-
+| Grupo de Usuários
+| grupo
+| Grupo de usuários ao qual o usuário pertence.
+|}
 
 ### 2.6. Grupo de Usuários
 

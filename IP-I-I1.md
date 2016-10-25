@@ -16,7 +16,7 @@ Este documento tem por objetivo descrever o cronograma, os objetivos, os critér
 ## 2. Cronograma
 
 * **Início**: 08/10/2016
-* **Término**: 18/10/2016
+* **Término**: 25/10/2016
 
 ## 3. Objetivos da Iteração
 
@@ -33,8 +33,18 @@ Este documento tem por objetivo descrever o cronograma, os objetivos, os critér
 1. [[Arquitetura]] candidata identificada;
 1. Principais requisitos funcionais e suplementares identificados;
 1. [[Modelo de Classes de Domínio]] com principais entidades e relacionamentos identificados;
+1. [[Casos de Uso]] identificados;
 1. Consenso obtido entre as partes interessadas.
 
 ## 5. Avaliação
 
+1. [[Plano do Projeto]] elaborado;
+1. [[Visão]] elaborada, contendo os requisitos funcionais e suplementares identificados;
+1. [[Arquitetura]] inicial definida
+1. [[Modelo de Classes de Domínio]] com entidades e relacionamentos identificados;
+1. [[Casos de Uso]] identificados;
+1. Concepção aceita por todos os envolvidos.
+
 ## 6. Considerações
+
+> Nenhuma.

@@ -1,70 +1,107 @@
-# Enutri: Modelo de Domínio
+= 1. Introdução =
 
-**Índice**
-* 1. [Introdução](#1-introdução)
-* 2. [Entidades](#2-entidades)
-    * 2.1. [Alimento](#21-alimento)
-    * 2.2. [Unidade de Medida](#22-unidade-de-medida)
-    * 2.3. [Unidade Executora](#23-unidade-executora)
-    * 2.4. [Exercício](#24-exercício)
-    * 2.5. [Usuário](#25-usuário)
-    * 2.6. [Grupo de Usuários](#26-grupo-de-usuários)
-* 3. [Diagrama de Classes de Domínio](#3-diagrama-de-classes-de-domínio)
+= 2. Entidades =
 
-## 1. Introdução
-
-## 2. Entidades
-
-### 2.1. Alimento
+== 2.1. Alimento ==
 
 Gênero alimentício utilizado nas preparações e cardápios. Por exemplo: arroz, feijão, farinha de trigo, maçã, etc. 
 
-#### Atributos
+{|
+|+ '''Atributos'''
+|-
+! Atributo
+! Descrição
+|-
+| nome
+| Nome que descreve o alimento.  
+|- 
+| fator
+| Fator de conversão entre a unidade de consumo e a unidade de compra.
+|}
 
-| Atributo | Descrição                                                            |
-|----------|----------------------------------------------------------------------|
-| nome     | Nome que descreve o alimento.                                        |
-| fator    | Fator de conversão entre a unidade de consumo e a unidade de compra. |
+{|
+|+ '''Relacionamentos'''
+|-
+! Entidade
+! Relação
+! Descrição
+|-
+| Unidade de Medida
+| unidade de consumo
+| Unidade de medida utilizada para medir o alimento nos cardápios e preparações.
+|-
+| Unidade de Medida
+| unidade de compra
+| Unidade de medida utilizada nas compras do alimento.
+|}
 
-#### Relacionamentos
-
-| Entidade          | Relação            | Descrição |
-|-------------------|--------------------|-----------|
-| Unidade de Medida | unidade de consumo | Unidade de medida utilizada para medir o alimento nos cardápios e preparações. |
-| Unidade de Medida | unidade de compra  | Unidade de medida utilizada nas compras do alimento. |
-
-### 2.2. Unidade de Medida
+== 2.2. Unidade de Medida ==
 
 Unidade de medida utilizada para medir os alimentos. Por exemplo: quilograma, miligrama, grama, litro, etc. 
 
-#### Atributos
+{|
+|+ '''Atributos'''
+|-
+! Atributo
+! Descrição
+|-
+| nome
+| Nome que descreve a Unidade de Medida (p. ex. _Quilograma_).
+|-
+| sigla
+| Sigla da Unidade de Medida (p. ex. _kg_).
+|}
 
-| Atributo | Descrição                                                            |
-|----------|----------------------------------------------------------------------|
-| nome     | Nome que descreve a Unidade de Medida (p. ex. _Quilograma_).         |
-| sigla    | Sigla da Unidade de Medida (p. ex. _kg_).                            |
 
-#### Relacionamentos
+{|
+|+ '''Relacionamentos'''
+|-
+! Entidade
+! Relação
+! Descrição
+|-
+| -
+| -
+| -
+|}
 
-> Nenhum relacionamento da perspectiva da Unidade de Medida.
-
-### 2.3. Unidade Executora
+== 2.3. Unidade Executora ==
 
 Unidade de ensino onde a alimentação escolar é diretamente executada. No contexto do município de Paraíso do Tocantins, as Unidades Executoras são as escolas e creches municipais. Também chamada de UEx (sigla).
 
-#### Atributos
-
-| Atributo         | Descrição                                                            |
-|------------------|----------------------------------------------------------------------|
-| nome             | Nome completo da UEx.                                                |
-| nome reduzido    | Forma abreviada do nome da UEx.                                      |
-| email            | Endereço de email da UEx.                                            |
-| nome reduzido    | Forma abreviada do nome da UEx.                                      |
-| endereço         | Endereço (logradouro e número) onde a UEx está localizada.           |
-| bairro           | Bairro onde a UEx está localizada.                                   |
-| município        | Município onde a UEx está localizada.                                |
-| telefone 1       | Número de telefone da UEx.                                           |
-| telefone 2       | Número de telefone alternativo da UEx.                               |
+{|
+|+ '''Atributos'''
+|-
+! Atributo
+! Descrição
+|-
+| nome
+| Nome completo da UEx.
+|-
+| nome reduzido
+| Forma abreviada do nome da UEx.
+|-
+| email
+| Endereço de email da UEx.
+|- 
+| nome reduzido
+| Forma abreviada do nome da UEx.
+|-
+| endereço
+| Endereço (logradouro e número) onde a UEx está localizada.
+|-
+| bairro
+| Bairro onde a UEx está localizada.
+|-
+| município
+| Município onde a UEx está localizada.
+|-
+| telefone 1
+| Número de telefone da UEx.
+|-
+| telefone 2
+| Número de telefone alternativo da UEx.
+|}
 
 #### Relacionamentos
 

@@ -8,6 +8,7 @@
     * 2.3. [Unidade Executora](#23-unidade-executora)
     * 2.4. [Exercício](#24-exercício)
     * 2.5. [Usuário](#25-usuário)
+    * 2.6. [Grupo de Usuários](#26-grupo-de-usuários)
 * 3. [Diagrama de Classes de Domínio](#3-diagrama-de-classes-de-domínio)
 
 ## 1. Introdução
@@ -113,6 +114,20 @@ Usuário do sistema.
 |--------------------|--------------------|-----------|
 | Unidade Federativa | uf                 | Unidade Federativa (estado ou DF) da residência do usuário. |
 | Grupo de Usuários  | grupo              | Grupo de usuários ao qual o usuário pertence. |
+
+### 2.6. Grupo de Usuários
+
+Categoria de usuários do sistema. 
+
+#### Atributos
+
+| Atributo               | Descrição |
+|------------------------|-----------|
+| nome                   | Nome que descreve o grupo de usuários. |
+
+#### Relacionamentos
+
+> Nenhum relacionamento da perspectiva do Grupo de Usuários.
 
 ## 3. Diagrama de Classes de Domínio
 

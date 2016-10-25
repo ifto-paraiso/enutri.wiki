@@ -15,17 +15,17 @@ Gênero alimentício utilizado nas preparações e cardápios. Por exemplo: arro
 
 #### Atributos
 
-| Atributo | Descrição |
-|----------|-----------|
-| nome     | Nome que descreve o alimento. |
+| Atributo | Descrição                                                            |
+|----------|----------------------------------------------------------------------|
+| nome     | Nome que descreve o alimento.                                        |
 | fator    | Fator de conversão entre a unidade de consumo e a unidade de compra. |
 
 #### Relacionamentos
 
 | Entidade          | Relação            | Descrição |
 |-------------------|--------------------|-----------|
-| Unidade de Medida | Unidade de consumo | Unidade de medida utilizada para medir o alimento nos cardápios e preparações. |
-| Unidade de Medida | Unidade de compra  | Unidade de medida utilizada nas compras do alimento. |
+| Unidade de Medida | unidade de consumo | Unidade de medida utilizada para medir o alimento nos cardápios e preparações. |
+| Unidade de Medida | unidade de compra  | Unidade de medida utilizada nas compras do alimento. |
 
 ## 3. Diagrama de Classes de Domínio
 

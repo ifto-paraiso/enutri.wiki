@@ -57,8 +57,8 @@ Este artefato registra todas as informações necessárias para gerenciar o proj
 
 | Fase       | Início                | Término               | Objetivos                                                                                                                                      |
 |------------|-----------------------|-----------------------|------------------------------------------------------------------------------------------------------------------------------------------------|
-| Concepção  | 08/10/2016            | 23/10/2016 (Previsão) | Determinar o escopo e os objetivos do projeto.                                                                                                 |
-| Elaboração | 24/10/2016 (Previsão) | 13/11/2016 (Previsão) | Desenvolver a arquitetura e projetar as funcionalidades do sistema.                                                                            |
+| Concepção  | 08/10/2016            | 25/10/2016            | Determinar o escopo e os objetivos do projeto.                                                                                                 |
+| Elaboração | 25/10/2016            | 13/11/2016 (Previsão) | Desenvolver a arquitetura e projetar as funcionalidades do sistema.                                                                            |
 | Construção | 14/11/2016 (Previsão) | 15/01/2017 (Previsão) | Implementar e testar da maior parte do software.                                                                                               |
 | Transição  | 16/01/2017 (Previsão) | 23/01/2017 (Previsão) | Implantar o software para no ambiente do cliente e obter da concordância dos _stakeholders_ de que o desenvolvimento do produto está completo. |
 

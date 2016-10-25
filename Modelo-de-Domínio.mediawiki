@@ -103,47 +103,87 @@ Unidade de ensino onde a alimentação escolar é diretamente executada. No cont
 | Número de telefone alternativo da UEx.
 |}
 
-#### Relacionamentos
+{|
+!colspan="3"| '''Relacionamentos'''
+|-
+! Entidade
+! Relação
+! Descrição
+|-
+| Unidade Federativa
+| uf
+| Unidade Federativa (estado ou DF) onde a UEx está localizada.
+|}  
 
-| Entidade           | Relação            | Descrição |
-|--------------------|--------------------|-----------|
-| Unidade Federativa | uf                 | Unidade Federativa (estado ou DF) onde a UEx está localizada. |
-
-### 2.4. Exercício
+== 2.4. Exercício ==
 
 Período anual em que ocorre a execução da alimentação escolar.
 
-#### Atributos
+{|
+!colspan="2"| '''Atributos'''
+|-
+! Atributo
+! Descrição
+|-
+| ano
+| Ano correspondente ao Exercício.
+|-
+| nome do responsável
+| Nome do responsável pelo Exercício (geralmente o(a) prefeito(a) municipal. P. ex. "José da Silva Santos").
+|-
+| função do responsável
+| Nome da função do responsável pelo Exercício (p. ex. "Prefeito Municipal").
+|}
 
-| Atributo               | Descrição                                                                  |
-|------------------------|----------------------------------------------------------------------------|
-| ano                    | Ano correspondente ao Exercício.                                           |
-| nome do responsável    | Nome do responsável pelo Exercício (geralmente o(a) prefeito(a) municipal. P. ex. _José da Silva Santos_).|
-| função do responsável  | Nome da função do responsável pelo Exercício (p. ex. _prefeito(a) municipal_)|
+{|
+!colspan="3"| '''Relacionamentos'''
+|-
+! Entidade
+! Relação
+! Descrição
+|-
+| Unidade Executora
+| Participante
+| Unidade Executora que participa do Exercício.
+|}
 
-#### Relacionamentos
-
-| Entidade           | Relação            | Descrição |
-|--------------------|--------------------|-----------|
-| Unidade Executora  | Participante       | Unidade Executora que participa do Exercício. |
-
-### 2.5. Usuário
+== 2.5. Usuário ==
 
 Usuário do sistema.
 
-#### Atributos
-
-| Atributo         | Descrição |
-|------------------|-----------|
-| nome             | Nome completo do Usuário. |
-| email            | Endereço de email do Usuário. |
-| nome             | Nome completo do Usuário. |
-| crn              | Número do registro no Conselho Regional de Nutrição (necessário para nutricionistas). |
-| endereço         | Endereço (logradouro e número) do usuário. |
-| bairro           | Bairro da residência do Usuário. |
-| município        | Município da residência do Usuário. |
-| telefone         | Telefone residencial do usuário. |
-| celular          | Telefone celular do Usuário. |
+{|
+!colspan="2"| '''Atributos'''
+|-
+! Atributo
+! Descrição
+|-
+| nome
+| Nome completo do Usuário.
+|-
+| email
+| Endereço de email do Usuário.
+|-
+| nome
+| Nome completo do Usuário.
+|-
+| crn
+| Número do registro no Conselho Regional de Nutrição (necessário para nutricionistas).
+|-
+| endereço
+| Endereço (logradouro e número) do usuário.
+|-
+| bairro
+| Bairro da residência do Usuário.
+|-
+| município
+| Município da residência do Usuário.
+|-
+| telefone
+| Telefone residencial do usuário.
+|-
+| celular
+| Telefone celular do Usuário.
+|}
 
 #### Relacionamentos
 

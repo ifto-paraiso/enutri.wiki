@@ -9,7 +9,15 @@
 
 ## 1. Introdução
 
+### 1.1. Propósito
+
 Este documento tem por objetivo apresentar uma visão acerca da [[arquitetura|Arquitetura de Software]] a ser utilizada de modo a estabelecer um padrão de projeto e possibilitar uma melhor modularização e favorecer a [[manutenibilidade|Manutenibilidade]] do sistema Enutri.
+
+### 1.2. Escopo
+
+### 1.3. Referências
+
+* [Framework CakePHP](https://cakephp.org/)
 
 ## 2. Representação da Arquitetura
 

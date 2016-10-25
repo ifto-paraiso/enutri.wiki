@@ -3,6 +3,9 @@
 **Índice**
 * 1. [Introdução](#1-introdução)
 * 2. [Entidades](#2-entidades)
+    * 2.1. [Alimento](#21-alimento
+    * 2.2. [Unidade de Medida](#22-unidade-de-medida)
+    * 2.3. [Unidade Executora](#23-unidade-executora)
 * 3. [Diagrama de Classes de Domínio](#3-diagrama-de-classes-de-domínio)
 
 ## 1. Introdução

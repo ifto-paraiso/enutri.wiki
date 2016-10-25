@@ -39,8 +39,9 @@ Este documento tem por objetivo descrever o cronograma, os objetivos, os critér
 ## 5. Avaliação
 
 1. [[Plano do Projeto]] elaborado;
-1. [[Visão]] elaborada, contendo os requisitos funcionais e suplementares identificados;
-1. [[Arquitetura]] inicial definida
+1. [[Visão]] elaborada;
+1. [[Arquitetura]] inicial definida;
+1. Requisitos funcionais e suplementares identificados;
 1. [[Modelo de Classes de Domínio]] com entidades e relacionamentos identificados;
 1. [[Casos de Uso]] identificados;
 1. Concepção aceita por todos os envolvidos.

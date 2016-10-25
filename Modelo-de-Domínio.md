@@ -42,6 +42,30 @@ Unidade de medida utilizada para medir os alimentos. Por exemplo: quilograma, mi
 
 > Nenhum relacionamento da perspectiva da Unidade de Medida.
 
+### 2.3. Unidade Executora
+
+Unidade de ensino onde a alimentação escolar é diretamente executada. No contexto do município de Paraíso do Tocantins, as Unidades Executoras são as escolas e creches municipais. Também chamada de UEx (sigla).
+
+#### Atributos
+
+| Atributo         | Descrição                                                            |
+|------------------|----------------------------------------------------------------------|
+| nome             | Nome completo da UEx.                                                |
+| nome reduzido    | Forma abreviada do nome da UEx.                                      |
+| email            | Endereço de email da UEx.                                            |
+| nome reduzido    | Forma abreviada do nome da UEx.                                      |
+| endereço         | Endereço (logradouro e número) onde a UEx está localizada.           |
+| bairro           | Bairro onde a UEx está localizada.                                   |
+| município        | Município onde a UEx está localizada.                                |
+| telefone 1       | Número de telefone da UEx.                                           |
+| telefone 2       | Número de telefone alternativo da UEx.                               |
+
+#### Relacionamentos
+
+| Entidade           | Relação            | Descrição |
+|--------------------|--------------------|-----------|
+| Unidade Federativa | uf                 | Unidade Federativa (estado ou DF) onde a UEx está localizada. |
+
 ## 3. Diagrama de Classes de Domínio
 
 ![](https://github.com/renatouchoa/enutri/blob/artefatos/analise/Diagrama%20de%20Classes%20do%20Dom%C3%ADnio.png)

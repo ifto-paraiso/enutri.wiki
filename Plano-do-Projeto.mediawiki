@@ -54,27 +54,68 @@ Este artefato registra todas as informações necessárias para gerenciar o proj
 
 == 2.3. Distribuição dos Papeis ==
 
-| Papel              | Renato Uchôa Brandão | Bárbara Cavalcante |
-|--------------------|----------------------|--------------------|
-| Arquiteto          |           x          |                    |
-| Gerente do Projeto |           x          |                    |
-| Analista           |           x          |                    |
-| Testador           |           x          |                    |
-| Desenvolvedor      |           x          |                    |
-| _Stakeholder_      |                      |          x         |
+{|
+! Papel
+! Renato Uchôa Brandão
+! Bárbara
+|-
+| Arquiteto
+| x
+| 
+|-
+| Gerente do Projeto 
+| x
+| 
+|-
+| Analista
+| x
+| 
+|-
+| Testador
+| x
+| 
+|-
+| Desenvolvedor 
+| x
+| 
+|-
+| _Stakeholder_
+| 
+| x
+|}
 
-## 3. Processo de Desenvolvimento
+= 3. Processo de Desenvolvimento =
 
-### 3.1. Fases
+== 3.1. Fases ==
 
-| Fase       | Início                | Término               | Objetivos                                                                                                                                      |
-|------------|-----------------------|-----------------------|------------------------------------------------------------------------------------------------------------------------------------------------|
-| Concepção  | 08/10/2016            | 25/10/2016            | Determinar o escopo e os objetivos do projeto.                                                                                                 |
-| Elaboração | 25/10/2016            | 13/11/2016 (Previsão) | Desenvolver a arquitetura e projetar as funcionalidades do sistema.                                                                            |
-| Construção | 14/11/2016 (Previsão) | 15/01/2017 (Previsão) | Implementar e testar da maior parte do software.                                                                                               |
-| Transição  | 16/01/2017 (Previsão) | 23/01/2017 (Previsão) | Implantar o software para no ambiente do cliente e obter da concordância dos _stakeholders_ de que o desenvolvimento do produto está completo. |
+{|
+! Fase
+! Início
+! Término
+! Objetivos
+|-
+| Concepção
+| 08/10/2016
+| 25/10/2016
+| Determinar o escopo e os objetivos do projeto.
+|-
+| Elaboração
+| 25/10/2016
+| 13/11/2016 (Previsão)
+| Desenvolver a arquitetura e projetar as funcionalidades do sistema.
+|-
+| Construção
+| 14/11/2016 (Previsão)
+| 15/01/2017 (Previsão)
+| Implementar e testar da maior parte do software.
+|-
+| Transição
+| 16/01/2017 (Previsão)
+| 23/01/2017 (Previsão)
+| Implantar o software para no ambiente do cliente e obter da concordância dos _stakeholders_ de que o desenvolvimento do produto está completo.
+|}
 
-### 3.2. Marcos
+== 3.2. Marcos ==
 
 | Marco                                   | Data Prevista | Data da Entrega | Objetivos                                                                                                                                                                                                                                                                        |
 |-----------------------------------------|---------------|-----------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|

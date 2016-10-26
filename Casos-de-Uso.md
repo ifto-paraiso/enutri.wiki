@@ -23,18 +23,65 @@ Este documento tem por objetivo apresentar os atores e casos de uso, bem como a 
 
 ## 3. Casos de Uso
 
-| RF | Caso de Uso | Nome do Caso de Uso |
-|----|-------------|---------------------|
-| [[RF-01|Requisitos-Funcionais#rf-01]] | [[UC-01.01]]  | Listar Unidades Executoras   |
-| [[RF-01|Requisitos-Funcionais#rf-01]] | [[UC-01.02]]  | Visualizar Unidade Executora |
-| [[RF-01|Requisitos-Funcionais#rf-01]] | [[UC-01.03]]  | Cadastrar Unidade Executora  |
-| [[RF-01|Requisitos-Funcionais#rf-01]] | [[UC-01.04]]  | Editar Unidade Executora     |
-| [[RF-01|Requisitos-Funcionais#rf-01]] | [[UC-01.05]]  | Excluir Unidade Executora    |
-| [[RF-02|Requisitos-Funcionais#rf-02]] | [[UC-02.01]]  | Listar Nutrientes            |
-| [[RF-02|Requisitos-Funcionais#rf-02]] | [[UC-02.02]]  | Visualizar Nutriente         |
-| [[RF-02|Requisitos-Funcionais#rf-02]] | [[UC-02.03]]  | Cadastrar Nutriente          |
-| [[RF-02|Requisitos-Funcionais#rf-02]] | [[UC-02.04]]  | Editar Nutriente             |
-| [[RF-02|Requisitos-Funcionais#rf-02]] | [[UC-02.05]]  | Excluir Nutriente            |
+<table>
+<thead>
+  <tr>
+    <th> Requisito Funcional </th>
+    <th> Caso de Uso </th>
+    <th> Nome do Caso de Uso </th> 
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td rowspan="5">
+      [[[RF-01] Gestão de Unidades Executoras|Requisitos-Funcionais#rf-01]]
+    </td>
+  </tr>
+  <tr>
+    <td> [[UC-01.01]] </td>
+    <td> Listar Unidades Executoras </td>
+  </tr>
+  <tr>
+    <td> [[UC-01.02]] </td>
+    <td> Visualizar Unidade Executora </td>
+  </tr>
+  <tr>
+    <td> [[UC-01.03]] </td>
+    <td> Cadastrar Unidade Executora </td>
+  </tr>
+  <tr>
+    <td> [[UC-01.04]] </td>
+    <td> Editar Unidade Executora </td>
+  </tr>
+  <tr>
+    <td> [[UC-01.05]] </td>
+    <td> Excluir Unidade Executora </td>
+  </tr>
+  <tr><td colspan="5">[[[RF-02] Gestão de Nutrientes|Requisitos-Funcionais#rf-02]]</td></tr>
+  <tr>
+    <td> [[UC-02.01]] </td>
+    <td> Listar Nutrientes </td>
+  </tr>
+  <tr>
+    <td> [[UC-02.02]] </td>
+    <td> Visualizar Nutriente </td>
+  </tr>
+  <tr>
+    <td> [[UC-02.03]] </td>
+    <td> Cadastrar Nutriente </td>
+  </tr>
+  <tr>
+    <td> [[UC-02.04]] </td>
+    <td> Editar Nutriente </td>
+  </tr>
+  <tr>
+    <td> [[UC-02.05]] </td>
+    <td> Excluir Nutriente </td>
+  </tr>
+</tbody>
+</table>
+
+
 | [[RF-03|Requisitos-Funcionais#rf-03]] | [[UC-03.01]]  | Listar Referências Nutricionais             |
 | [[RF-03|Requisitos-Funcionais#rf-03]] | [[UC-03.02]]  | Visualizar Referência Nutricional           |
 | [[RF-03|Requisitos-Funcionais#rf-03]] | [[UC-03.03]]  | Cadastrar Referência Nutricional            |

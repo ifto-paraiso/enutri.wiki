@@ -58,18 +58,18 @@ O sistema tem por objetivo, inicialmente, a informatização do processo de [[pl
 
 | RF     |Nome                                |Descrição|
 |--------|------------------------------------|---------|
-| **01** | Gestão de Unidades Executoras      | As Unidades Executoras deverão ser armazenadas em uma base gerenciável, ou seja, deverá ser possível criar, editar e excluir Unidades Executoras |
-| **02** | Gestão de Nutrientes               |  |
-| **03** | Gestão de Referências Nutricionais |  |
-| **04** | Gestão de Alimentos                |  |
-| **05** | Gestão de Exercícios               |  |
-| **06** | Gestão de Processos                |  |
-| **07** | Gestão de Preparações              |  |
-| **08** | Gestão de Cardápios                |  |
-| **09** | Centralização de Processos         |  |
-| **10** | Gestão de Usuários                 |  |
-| **11** | Controle de Acesso                 |  |
-| **12** | Gestão de Modalidades de Ensino    |  |
+| **01** | Gestão de Unidades Executoras      | As Unidades Executoras devem ser armazenadas em uma base gerenciável, ou seja, deverá ser possível criar, editar e excluir Unidades Executoras. |
+| **02** | Gestão de Nutrientes               | O sistema deve manter uma base contendo os nutrientes considerados essenciais para o controle nutricional da alimentação escolar. |
+| **03** | Gestão de Referências Nutricionais | O sistema deve considerar as diversas necessidades nutricionais de grupos específicos de indivíduos (faixa etária, intolerantes à lactose, etc.), armazenando essas necessidades em uma base gerenciável. |
+| **04** | Gestão de Alimentos                | O sistema deve manter uma base de alimentos, incluindo os seus respectivos nutrientes, a serem utilizados nas preparações e cardápios. |
+| **05** | Gestão de Exercícios               | O sistema deve  agrupar os processos da alimentação em exercícios anuais. |
+| **06** | Gestão de Processos                | O sistema deve manter as atividades de planejamento da alimentação em processos periódicos. |
+| **07** | Gestão de Preparações              | O sistema deve manter uma base de modelos de cardápios (preparações). |
+| **08** | Gestão de Cardápios                | Os processos deverão ser constituídos de cardápios. Esses deverão ser compostos por alimentos (ingredientes), e pelas datas em que serão servidos. |
+| **09** | Centralização de Processos         | O sistema deve permitir que o gestor reúna processos de diversas Unidades Executoras para realizar um processo de compra centralizado, caso seja necessário. |
+| **10** | Gestão de Usuários                 | Os dados dos usuários do sistema deverão ser mantidos em uma base gerenciável. |
+| **11** | Controle de Acesso                 | O acesso ao sistema deve ser restrito a usuários cadastrados e autenticados. |
+| **12** | Gestão de Modalidades de Ensino    | O sistema deve manter uma base de modalidades de ensino gerenciável para ser informada nos processos. |
 
 ### 4.3. Requisitos Suplementares
 

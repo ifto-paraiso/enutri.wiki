@@ -1,0 +1,21 @@
+Relação dos planos de iteração do projeto, organizados em ordem cronológica.
+
+{|
+! Plano de Iteração
+! Descrição
+|-
+|colspan="2"| ''Fase de Concepção''
+|-
+| [[IP-I1]]
+| Iniciação do Projeto
+|-
+|colspan="2"| ''Fase de Elaboração''
+|-
+| [[IP-E1]]
+| Refinamento dos Requisitos
+|-
+|colspan="2"| ''Fase de Construção''
+|-
+|colspan="2"| ''Fase de Transição''
+|-
+|}

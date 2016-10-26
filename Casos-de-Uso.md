@@ -4,18 +4,6 @@
 * 1. [Introdução](#1-introdução)
 * 2. [Atores](#2-atores)
 * 3. [Casos de Uso](#3-casos-de-uso)
-    * 3.1. [[RF-01] Gestão de Unidades Executoras](#31-rf-01-gestão-de-unidades-executoras)
-    * 3.2. [[RF-02] Gestão de Nutrientes](#32-rf-02-gestão-de-nutrientes)
-    * 3.3. [[RF-03] Gestão de Referências Nutricionais](#33-rf-03-gestão-de-referências-nutricionais)
-    * 3.4. [[RF-04] Gestão de Alimentos](#34-rf-04-gestão-de-alimentos)
-    * 3.5. [[RF-05] Gestão de Exercícios](#35-rf-05-gestão-de-exercícios)
-    * 3.6. [[RF-06] Gestão de Processos](#36-rf-06-gestão-de-processos)
-    * 3.7. [[RF-07] Gestão de Preparações](#37-rf-07-gestão-de-preparações)
-    * 3.8. [[RF-08] Gestão de Cardápios](#38-rf-08-gestão-de-cardápios)
-    * 3.9. [[RF-09] Centralização de Processos](#39-rf-09-centralização-de-processos)
-    * 3.10. [[RF-10] Gestão de Usuários](#310-rf-10-gestão-de-usuários)
-    * 3.11. [[RF-11] Controle de Acesso](#311-rf-11-controle-de-acesso)
-    * 3.12. [[RF-12] Gestão de Modalidades de Ensino](#312-rf-12-gestão-de-modalidades-de-ensino)
 
 ## 1. Introdução
 
@@ -63,30 +51,14 @@ Este documento tem por objetivo apresentar os atores e casos de uso, bem como a 
 | [[RF-04|Requisitos-Funcionais#rf-04]] | [[UC-04.06]]  | Incluir Nutriente no Alimento |
 | [[RF-04|Requisitos-Funcionais#rf-04]] | [[UC-04.07]]  | Excluir Nutriente do Alimento |
 | [[RF-04|Requisitos-Funcionais#rf-04]] | [[UC-04.08]]  | Editar Nutriente do Alimento  |
-
-
-![](https://github.com/renatouchoa/enutri/blob/artefatos/uc/%5BRF-01%5D%20Gest%C3%A3o%20de%20Unidades%20Executoras.png)
-
-![](https://github.com/renatouchoa/enutri/blob/artefatos/uc/%5BRF-02%5D%20Gest%C3%A3o%20de%20Nutrientes.png)
-
-![](https://github.com/renatouchoa/enutri/blob/artefatos/uc/%5BRF-03%5D%20Gest%C3%A3o%20de%20Refer%C3%AAncias%20Nutricionais.png)
-
-![](https://github.com/renatouchoa/enutri/blob/artefatos/uc/%5BRF-04%5D%20Gest%C3%A3o%20de%20Alimentos.png)
-
-### 3.5. [RF-05] Gestão de Exercícios
-
-| ID do Caso de Uso | Nome do Caso de Uso               |
-|-------------------|-----------------------------------|
-| **[[UC-05.01]]**  | Listar Exercícios                 |
-| **[[UC-05.02]]**  | Visualizar Exercício              |
-| **[[UC-05.03]]**  | Cadastrar Exercício               |
-| **[[UC-05.04]]**  | Editar Exercício                  |
-| **[[UC-05.05]]**  | Excluir Exercício                 |
-| **[[UC-05.06]]**  | Incluir Participante no Exercício |
-| **[[UC-05.07]]**  | Remover Participante do Exercício |
-| **[[UC-05.08]]**  | Editar Participante do Exercício  |
-
-![](https://github.com/renatouchoa/enutri/blob/artefatos/uc/%5BRF-05%5D%20Gest%C3%A3o%20de%20Exerc%C3%ADcios.png)
+| [[RF-05|Requisitos-Funcionais#rf-05]] | [[UC-05.01]]  | Listar Exercícios                 |
+| [[RF-05|Requisitos-Funcionais#rf-05]] | [[UC-05.02]]  | Visualizar Exercício              |
+| [[RF-05|Requisitos-Funcionais#rf-05]] | [[UC-05.03]]  | Cadastrar Exercício               |
+| [[RF-05|Requisitos-Funcionais#rf-05]] | [[UC-05.04]]  | Editar Exercício                  |
+| [[RF-05|Requisitos-Funcionais#rf-05]] | [[UC-05.05]]  | Excluir Exercício                 |
+| [[RF-05|Requisitos-Funcionais#rf-05]] | [[UC-05.06]]  | Incluir Participante no Exercício |
+| [[RF-05|Requisitos-Funcionais#rf-05]] | [[UC-05.07]]  | Remover Participante do Exercício |
+| [[RF-05|Requisitos-Funcionais#rf-05]] | [[UC-05.08]]  | Editar Participante do Exercício  |
 
 ### 3.6. [RF-06] Gestão de Processos
 
@@ -104,6 +76,16 @@ Este documento tem por objetivo apresentar os atores e casos de uso, bem como a 
 | **[[UC-06.10]]**  | Emitir Cardápios do Processo              |
 | **[[UC-06.11]]**  | Emitir Calendário do Lanche               |
 | **[[UC-06.12]]**  | Avaliar Processo                          |
+
+![](https://github.com/renatouchoa/enutri/blob/artefatos/uc/%5BRF-01%5D%20Gest%C3%A3o%20de%20Unidades%20Executoras.png)
+
+![](https://github.com/renatouchoa/enutri/blob/artefatos/uc/%5BRF-02%5D%20Gest%C3%A3o%20de%20Nutrientes.png)
+
+![](https://github.com/renatouchoa/enutri/blob/artefatos/uc/%5BRF-03%5D%20Gest%C3%A3o%20de%20Refer%C3%AAncias%20Nutricionais.png)
+
+![](https://github.com/renatouchoa/enutri/blob/artefatos/uc/%5BRF-04%5D%20Gest%C3%A3o%20de%20Alimentos.png)
+
+![](https://github.com/renatouchoa/enutri/blob/artefatos/uc/%5BRF-05%5D%20Gest%C3%A3o%20de%20Exerc%C3%ADcios.png)
 
 ![](https://github.com/renatouchoa/enutri/blob/artefatos/uc/%5BRF-06%5D%20Gest%C3%A3o%20de%20Processos.png)
 

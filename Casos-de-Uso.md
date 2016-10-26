@@ -35,57 +35,41 @@ Este documento tem por objetivo apresentar os atores e casos de uso, bem como a 
 
 ## 3. Casos de Uso
 
-### 3.1. [RF-01] Gestão de Unidades Executoras
+| RF | Caso de Uso | Nome do Caso de Uso |
+|----|-------------|---------------------|
+| [[RF-01|Requisitos-Funcionais#rf-01]] | [[UC-01.01]]  | Listar Unidades Executoras   |
+| [[RF-01|Requisitos-Funcionais#rf-01]] | [[UC-01.02]]  | Visualizar Unidade Executora |
+| [[RF-01|Requisitos-Funcionais#rf-01]] | [[UC-01.03]]  | Cadastrar Unidade Executora  |
+| [[RF-01|Requisitos-Funcionais#rf-01]] | [[UC-01.04]]  | Editar Unidade Executora     |
+| [[RF-01|Requisitos-Funcionais#rf-01]] | [[UC-01.05]]  | Excluir Unidade Executora    |
+| [[RF-02|Requisitos-Funcionais#rf-02]] | [[UC-02.01]]  | Listar Nutrientes            |
+| [[RF-02|Requisitos-Funcionais#rf-02]] | [[UC-02.02]]  | Visualizar Nutriente         |
+| [[RF-02|Requisitos-Funcionais#rf-02]] | [[UC-02.03]]  | Cadastrar Nutriente          |
+| [[RF-02|Requisitos-Funcionais#rf-02]] | [[UC-02.04]]  | Editar Nutriente             |
+| [[RF-02|Requisitos-Funcionais#rf-02]] | [[UC-02.05]]  | Excluir Nutriente            |
+| [[RF-03|Requisitos-Funcionais#rf-03]] | [[UC-03.01]]  | Listar Referências Nutricionais             |
+| [[RF-03|Requisitos-Funcionais#rf-03]] | [[UC-03.02]]  | Visualizar Referência Nutricional           |
+| [[RF-03|Requisitos-Funcionais#rf-03]] | [[UC-03.03]]  | Cadastrar Referência Nutricional            |
+| [[RF-03|Requisitos-Funcionais#rf-03]] | [[UC-03.04]]  | Editar Referência Nutricional               |
+| [[RF-03|Requisitos-Funcionais#rf-03]] | [[UC-03.05]]  | Excluir Referência Nutricional              |
+| [[RF-03|Requisitos-Funcionais#rf-03]] | [[UC-03.06]]  | Inserir Nutriente na Referência Nutricional |
+| [[RF-03|Requisitos-Funcionais#rf-03]] | [[UC-03.07]]  | Remover Nutriente da Referência Nutricional |
+| [[RF-03|Requisitos-Funcionais#rf-03]] | [[UC-03.08]]  | Editar Nutriente da Referência Nutricional  |
+| [[RF-04|Requisitos-Funcionais#rf-04]] | [[UC-04.01]]  | Listar Alimentos              |
+| [[RF-04|Requisitos-Funcionais#rf-04]] | [[UC-04.02]]  | Visualizar Alimento           |
+| [[RF-04|Requisitos-Funcionais#rf-04]] | [[UC-04.03]]  | Cadastrar Alimento            |
+| [[RF-04|Requisitos-Funcionais#rf-04]] | [[UC-04.04]]  | Editar Alimento               |
+| [[RF-04|Requisitos-Funcionais#rf-04]] | [[UC-04.05]]  | Excluir Alimento              |
+| [[RF-04|Requisitos-Funcionais#rf-04]] | [[UC-04.06]]  | Incluir Nutriente no Alimento |
+| [[RF-04|Requisitos-Funcionais#rf-04]] | [[UC-04.07]]  | Excluir Nutriente do Alimento |
+| [[RF-04|Requisitos-Funcionais#rf-04]] | [[UC-04.08]]  | Editar Nutriente do Alimento  |
 
-| ID do Caso de Uso | Nome do Caso de Uso          |
-|-------------------|------------------------------|
-| **[[UC-01.01]]**  | Listar Unidades Executoras   |
-| **[[UC-01.02]]**  | Visualizar Unidade Executora |
-| **[[UC-01.03]]**  | Cadastrar Unidade Executora  |
-| **[[UC-01.04]]**  | Editar Unidade Executora     |
-| **[[UC-01.05]]**  | Excluir Unidade Executora    |
 
 ![](https://github.com/renatouchoa/enutri/blob/artefatos/uc/%5BRF-01%5D%20Gest%C3%A3o%20de%20Unidades%20Executoras.png)
 
-### 3.2. [RF-02] Gestão de Nutrientes
-
-| ID do Caso de Uso | Nome do Caso de Uso          |
-|-------------------|------------------------------|
-| **[[UC-02.01]]**  | Listar Nutrientes            |
-| **[[UC-02.02]]**  | Visualizar Nutriente         |
-| **[[UC-02.03]]**  | Cadastrar Nutriente          |
-| **[[UC-02.04]]**  | Editar Nutriente             |
-| **[[UC-02.05]]**  | Excluir Nutriente            |
-
 ![](https://github.com/renatouchoa/enutri/blob/artefatos/uc/%5BRF-02%5D%20Gest%C3%A3o%20de%20Nutrientes.png)
 
-### 3.3. [RF-03] Gestão de Referências Nutricionais
-
-| ID do Caso de Uso | Nome do Caso de Uso                         |
-|-------------------|---------------------------------------------|
-| **[[UC-03.01]]**  | Listar Referências Nutricionais             |
-| **[[UC-03.02]]**  | Visualizar Referência Nutricional           |
-| **[[UC-03.03]]**  | Cadastrar Referência Nutricional            |
-| **[[UC-03.04]]**  | Editar Referência Nutricional               |
-| **[[UC-03.05]]**  | Excluir Referência Nutricional              |
-| **[[UC-03.06]]**  | Inserir Nutriente na Referência Nutricional |
-| **[[UC-03.07]]**  | Remover Nutriente da Referência Nutricional |
-| **[[UC-03.08]]**  | Editar Nutriente da Referência Nutricional  |
-
 ![](https://github.com/renatouchoa/enutri/blob/artefatos/uc/%5BRF-03%5D%20Gest%C3%A3o%20de%20Refer%C3%AAncias%20Nutricionais.png)
-
-### 3.4. [RF-04] Gestão de Alimentos
-
-| ID do Caso de Uso | Nome do Caso de Uso           |
-|-------------------|-------------------------------|
-| **[[UC-04.01]]**  | Listar Alimentos              |
-| **[[UC-04.02]]**  | Visualizar Alimento           |
-| **[[UC-04.03]]**  | Cadastrar Alimento            |
-| **[[UC-04.04]]**  | Editar Alimento               |
-| **[[UC-04.05]]**  | Excluir Alimento              |
-| **[[UC-04.06]]**  | Incluir Nutriente no Alimento |
-| **[[UC-04.07]]**  | Excluir Nutriente do Alimento |
-| **[[UC-04.08]]**  | Editar Nutriente do Alimento  |
 
 ![](https://github.com/renatouchoa/enutri/blob/artefatos/uc/%5BRF-04%5D%20Gest%C3%A3o%20de%20Alimentos.png)
 

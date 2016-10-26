@@ -39,10 +39,10 @@ Este artefato contém a definição da visão das partes interessadas a respeito
 
 | Nome                                   |Descrição|
 |----------------------------------------|---------|
-| **Nutricionista**                      |  |
-| **Coordenador da Alimentação Escolar** |  |
-| **Técnico Administrativo**             |  |
-| **Coordenador de Apoio Escolar**       |  |
+| **Nutricionista**                      | Responsável técnico pela alimentação escolar da rede municipal de ensino. |
+| **Coordenador da Alimentação Escolar** | Encarregado pela gestão geral da alimentação escolar no âmbito municipal. |
+| **Técnico Administrativo**             | Assistente das atividades da alimentação escolar na Secretaria Municipal de Educação e Cultura.  |
+| **Coordenador de Apoio Escolar**       | Encarregado pela gestão da alimentação escolar no âmbito da unidade executora. |
 
 ### 3.2. Ambiente
 

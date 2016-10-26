@@ -8,6 +8,7 @@
 * '''Requisitos'''
 ** [[Visão]]
 ** [[Casos de Uso]]
+** [[Requisitos Funcionais]]
 ** [[Requisitos Suplementares]]
 ** [[Regras de Negócio]]
 ** [[Base de Conhecimento]]

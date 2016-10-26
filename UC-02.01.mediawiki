@@ -36,7 +36,7 @@ Este caso de uso é definido como a funcionalidade na qual o usuário poderá vi
 |-
 | P-02
 | O sistema apresenta a relação de todos os [[Nutriente|Nutrientes]] cadastrados.
-| [[#61_ri_01_lista_de_nutrientes|RI-01]]<br>[[#431-fe-01-nenhum-nutriente-cadastrado|FE-01]]
+| [[#61_ri_01_lista_de_nutrientes|RI-01]]<br>[[UC-02.01#FE-01|FE-01]]
 |}
 
 
@@ -49,6 +49,7 @@ Este caso de uso é definido como a funcionalidade na qual o usuário poderá vi
 == 4.3. Fluxos de exceção ==
 
 === 4.3.1. [FE-01] Nenhum Nutriente cadastrado ===
+<span id="FE-01"></span>
 
 | Passo | Descrição                                                            | Referências |
 |-------|----------------------------------------------------------------------|-------------|

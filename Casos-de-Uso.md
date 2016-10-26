@@ -33,7 +33,7 @@ Este documento tem por objetivo apresentar os atores e casos de uso, bem como a 
 </thead>
 <tbody>
   <tr>
-    <td rowspan="5">
+    <td rowspan="6">
       [[[RF-01] Gestão de Unidades Executoras|Requisitos-Funcionais#rf-01]]
     </td>
   </tr>
@@ -57,7 +57,12 @@ Este documento tem por objetivo apresentar os atores e casos de uso, bem como a 
     <td> [[UC-01.05]] </td>
     <td> Excluir Unidade Executora </td>
   </tr>
-  <tr><td colspan="5">[[[RF-02] Gestão de Nutrientes|Requisitos-Funcionais#rf-02]]</td></tr>
+  <!------------------------------------------------------------>
+  <tr>
+    <td rowspan="6">
+      [[[RF-02] Gestão de Nutrientes|Requisitos-Funcionais#rf-02]]
+    </td>
+  </tr>
   <tr>
     <td> [[UC-02.01]] </td>
     <td> Listar Nutrientes </td>
@@ -78,18 +83,47 @@ Este documento tem por objetivo apresentar os atores e casos de uso, bem como a 
     <td> [[UC-02.05]] </td>
     <td> Excluir Nutriente </td>
   </tr>
+  <!------------------------------------------------------------>
+  <tr>
+    <td rowspan="9">
+      [[[RF-03] Gestão de Referências Nutricionais|Requisitos-Funcionais#rf-03]]
+    </td>
+  </tr>
+  <tr>
+    <td> [[UC-03.01]] </td>
+    <td> Listar Referências Nutricionais </td>
+  </tr>
+  <tr>
+    <td> [[UC-03.02]] </td>
+    <td> Visualizar Referência Nutricional </td>
+  </tr>
+  <tr>
+    <td> [[UC-03.03]] </td>
+    <td> Cadastrar Referência Nutricional </td>
+  </tr>
+  <tr>
+    <td> [[UC-03.04]] </td>
+    <td> Editar Referência Nutricional </td>
+  </tr>
+  <tr>
+    <td> [[UC-03.05]] </td>
+    <td> Excluir Referência Nutricional </td>
+  </tr>
+  <tr>
+    <td> [[UC-03.06]] </td>
+    <td> Inserir Nutriente na Referência Nutricional </td>
+  </tr>
+  <tr>
+    <td> [[UC-03.07]] </td>
+    <td> Remover Nutriente da Referência Nutricional </td>
+  </tr>
+  <tr>
+    <td> [[UC-03.08]] </td>
+    <td> Editar Nutriente da Referência Nutricional </td>
+  </tr>
 </tbody>
 </table>
 
-
-| [[RF-03|Requisitos-Funcionais#rf-03]] | [[UC-03.01]]  | Listar Referências Nutricionais             |
-| [[RF-03|Requisitos-Funcionais#rf-03]] | [[UC-03.02]]  | Visualizar Referência Nutricional           |
-| [[RF-03|Requisitos-Funcionais#rf-03]] | [[UC-03.03]]  | Cadastrar Referência Nutricional            |
-| [[RF-03|Requisitos-Funcionais#rf-03]] | [[UC-03.04]]  | Editar Referência Nutricional               |
-| [[RF-03|Requisitos-Funcionais#rf-03]] | [[UC-03.05]]  | Excluir Referência Nutricional              |
-| [[RF-03|Requisitos-Funcionais#rf-03]] | [[UC-03.06]]  | Inserir Nutriente na Referência Nutricional |
-| [[RF-03|Requisitos-Funcionais#rf-03]] | [[UC-03.07]]  | Remover Nutriente da Referência Nutricional |
-| [[RF-03|Requisitos-Funcionais#rf-03]] | [[UC-03.08]]  | Editar Nutriente da Referência Nutricional  |
 | [[RF-04|Requisitos-Funcionais#rf-04]] | [[UC-04.01]]  | Listar Alimentos              |
 | [[RF-04|Requisitos-Funcionais#rf-04]] | [[UC-04.02]]  | Visualizar Alimento           |
 | [[RF-04|Requisitos-Funcionais#rf-04]] | [[UC-04.03]]  | Cadastrar Alimento            |

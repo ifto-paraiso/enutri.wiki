@@ -1,0 +1,81 @@
+{|
+|colspan="2"| '''Enutri: [UC-02.01] Listar Nutrientes'''
+|-
+| '''Produto de Trabalho''':
+| Caso de Uso
+|-
+| '''Domínio''':
+| Requisitos
+|}
+
+= 1. Descrição =
+
+Este caso de uso é definido como a funcionalidade na qual o usuário poderá visualizar todos os [[Nutriente|Nutrientes]] cadastrados no sistema.
+
+= 2. Atores =
+
+# [[Nutricionista]]
+
+= 3. Pré-condições =
+
+# O [[Usuário]] deve estar [[Autenticação]];
+# O [[Usuário]] deve ter [[Autorização]].
+
+= 4. Fluxo de eventos =
+
+== 4.1. [FP] Fluxo principal ==
+
+{|
+! Passo
+! Descrição
+! Referências
+|-
+| P-01
+| O usuário solicita a visualização da relação de [[Nutriente|Nutrientes]].
+| 
+|-
+| P-02
+| O sistema apresenta a relação de todos os [[Nutriente|Nutrientes]] cadastrados.
+| [[#61_ri_01_lista_de_nutrientes|RI-01]]<br>[[UC-02.01#431_fe_01_nenhum_nutriente_cadastrado|FE-01]]
+|}
+
+
+| P-02  |  | [FE-01]() <br> [RI-01]() |
+
+== 4.2. Fluxos alternativos ==
+
+> Nenhum.
+
+== 4.3. Fluxos de exceção ==
+
+=== 4.3.1. [FE-01] Nenhum Nutriente cadastrado ===
+
+| Passo | Descrição                                                            | Referências |
+|-------|----------------------------------------------------------------------|-------------|
+| P-01  | No passo P-02 do FP, o sistema verifica que não existe nenhum Nutriente cadastrado. ||
+| P-01  | O sistema exibe uma mensagem informando que não existem Nutrientes cadastrados. ||
+
+= 5. Regras de Negócio =
+
+> Nenhuma.
+
+= 6. Regras de Interface =
+
+== 6.1. [RI-01] Lista de Nutrientes ==
+
+A relação de Nutrientes deve ser formada por:
+
+# O nome do Nutriente na forma de link para a tela com as suas informações ([[UC-02.02]]);
+# A sigla do [[nutriente|Nutriente]];
+# Para cada [[nutriente|Nutriente]], opções para:
+## Visualizá-lo ([[UC-02.02]]);
+## Editá-lo ([[UC-02.04]]);
+## Excluí-lo ([[UC-02.05]]);
+
+## 7. Regras de Validação
+
+> Não se aplica.
+
+## 8. Pós-condições
+
+> Nenhuma.

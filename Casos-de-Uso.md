@@ -121,17 +121,47 @@ Este documento tem por objetivo apresentar os atores e casos de uso, bem como a 
     <td> [[UC-03.08]] </td>
     <td> Editar Nutriente da Referência Nutricional </td>
   </tr>
+  <!------------------------------------------------------------>
+  <tr>
+    <td rowspan="9">
+      [[[RF-04] Gestão de Alimentos|Requisitos-Funcionais#rf-04]]
+    </td>
+  </tr>
+  <tr>
+    <td> [[UC-04.01]] </td>
+    <td> Listar Alimentos </td>
+  </tr>
+  <tr>
+    <td> [[UC-04.02]] </td>
+    <td> Visualizar Alimento </td>
+  </tr>
+  <tr>
+    <td> [[UC-04.03]] </td>
+    <td> Cadastrar Alimento </td>
+  </tr>
+  <tr>
+    <td> [[UC-04.04]] </td>
+    <td> Editar Alimento </td>
+  </tr>
+  <tr>
+    <td> [[UC-04.05]] </td>
+    <td> Excluir Alimento </td>
+  </tr>
+  <tr>
+    <td> [[UC-04.06]] </td>
+    <td> Incluir Nutriente no Alimento </td>
+  </tr>
+  <tr>
+    <td> [[UC-04.07]] </td>
+    <td> Excluir Nutriente do Alimento </td>
+  </tr>
+  <tr>
+    <td> [[UC-04.08]] </td>
+    <td> Editar Nutriente do Alimento </td>
+  </tr>
 </tbody>
 </table>
 
-| [[RF-04|Requisitos-Funcionais#rf-04]] | [[UC-04.01]]  | Listar Alimentos              |
-| [[RF-04|Requisitos-Funcionais#rf-04]] | [[UC-04.02]]  | Visualizar Alimento           |
-| [[RF-04|Requisitos-Funcionais#rf-04]] | [[UC-04.03]]  | Cadastrar Alimento            |
-| [[RF-04|Requisitos-Funcionais#rf-04]] | [[UC-04.04]]  | Editar Alimento               |
-| [[RF-04|Requisitos-Funcionais#rf-04]] | [[UC-04.05]]  | Excluir Alimento              |
-| [[RF-04|Requisitos-Funcionais#rf-04]] | [[UC-04.06]]  | Incluir Nutriente no Alimento |
-| [[RF-04|Requisitos-Funcionais#rf-04]] | [[UC-04.07]]  | Excluir Nutriente do Alimento |
-| [[RF-04|Requisitos-Funcionais#rf-04]] | [[UC-04.08]]  | Editar Nutriente do Alimento  |
 | [[RF-05|Requisitos-Funcionais#rf-05]] | [[UC-05.01]]  | Listar Exercícios                 |
 | [[RF-05|Requisitos-Funcionais#rf-05]] | [[UC-05.02]]  | Visualizar Exercício              |
 | [[RF-05|Requisitos-Funcionais#rf-05]] | [[UC-05.03]]  | Cadastrar Exercício               |

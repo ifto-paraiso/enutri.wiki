@@ -9,6 +9,7 @@
 ** [[Visão]]
 ** [[Casos de Uso]]
 ** [[Requisitos Suplementares]]
+** [[Regras de Negócio]]
 ** [[Base de Conhecimento]]
 
 * '''Arquitetura'''

@@ -4,7 +4,7 @@
 
 ## Introdução
 
-Este artefato define termos importantes usados no projeto. Estes termos são a base para a colaboração eficaz com os stakeholders e outros membros da equipe.
+Este artefato define termos importantes usados no projeto. Estes termos são a base para a compreensão do domínio e a colaboração eficaz de todos os envolvidos.
 
 ## A
 

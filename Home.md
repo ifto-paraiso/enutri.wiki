@@ -9,5 +9,6 @@
 
 ## Colaboradores do projeto
 
+* [[Processo de Desenvolvimento]]
 * [[Documentação do Projeto]]
 

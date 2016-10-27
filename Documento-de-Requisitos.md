@@ -3,13 +3,10 @@
 
 ### Requisitos Funcionais
 
-#### RF-01 Gestão de Processos
-
-O sistema deve viabilizar a gestão informatizada de processos de planejamento da alimentação escolar. Isso inclui processos escolarizados (mantidos pelas [[Unidades Executoras|Glossário#unidade-executora]]) e centralizados (elaborados pela [[Entidade Executora|Glossário#entidade-executora]]).
-
-#### RF-02 Gestão de Cardápios
-
-#### RF
+| RF | Nome do Requisito | Descrição |
+|----|:-------------------:|-----------|
+| 01 | Gestão de Processos | O sistema deve viabilizar a gestão informatizada de processos de planejamento da alimentação escolar. Isso inclui processos escolarizados (mantidos pelas [[Unidades Executoras|Glossário#unidade-executora]]) e centralizados (elaborados pela [[Entidade Executora|Glossário#entidade-executora]]). Deve ser permitido ao(à) nutricionista avaliar os processos escolarizados, aprovando-os ou rejeitando-os. |
+| 02 | Gestão de Cardápios | O sistema deve permitir a elaboração dos [[cardápios|Glossário#cardápio]] dos processos, incluindo seus os [[ingredientes|Glossário#ingrediente]] e as suas datas de atendimento.  |
 
 ### Regras de Negócio
 

@@ -1,1 +1,0 @@
-Entidade Executora, também identificada pela sigla EEx, é o termo usado para representar o órgão executor da Alimentação Escolar. No contexto deste projeto, a EEx é a Prefeitura Municipal.

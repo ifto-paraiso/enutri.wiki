@@ -12,7 +12,7 @@ Esta página relaciona os produtos de trabalho produzidos no desenvolvimento do 
 ## Requisitos
 
 * **[[Visão]]** - 
-* **[[Glossário]]** - 
+* **[[Glossário]]** - Este artefato define termos importantes usados no projeto. Estes termos são a base para a compreensão do domínio e a colaboração eficaz de todos os envolvidos.
 * **[[Documento de Requisitos]]** - 
 * **[[Modelo de Casos de Uso]]** - 
 

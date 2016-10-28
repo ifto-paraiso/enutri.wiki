@@ -10,9 +10,15 @@ Este artefato define termos importantes usados no projeto. Estes termos são a b
 
 ### Alimento
 
+### Autenticação
+
+### Autorização
+
 ## C
 
 ### Cardápio
+
+### Controle de Acesso
 
 ## E
 

@@ -15,13 +15,26 @@
 
 ## 1. Introdução
 
+Este artefato contém a definição da visão dos _stakeholders_ a respeito do produto a ser desenvolvido, especificada em termos das principais características e necessidades dos _stakeholders_. Contém um esboço dos principais requisitos vislumbrados para o sistema.
+
 ### 1.1. Referências
+
+* [[Documento de Requisitos|Requisitos]];
+* [[Glossário]];
 
 ## 2. Posicionamento
 
 ### 2.1. Definição do Problema
 
+* **Problema:** Ausência de mecanismos eficientes de gestão do processo de planejamento da alimentação escolar.
+* **Quem é afetado:** Todos os envolvidos na gestão do [[PNAE|Glossário#pnae]] no âmbito municipal de Paraíso do Tocantins (coordenadores, nutricionistas e técnicos administrativos).
+* **Impacto:** Controle nutricional da alimentação escolar e [[porcionamento|Glossário#porcionamento]] ineficientes; alta frequência de erros humanos em cálculos; fragmentação de informações.
+* **A solução deve:** Gerenciar as informações dos processos e cardápios de todas as [[Unidades Executoras|Glossário#unidade-executora]] da rede municipal de ensino; fornecer relatórios precisos e detalhados das informações nutricionais dos cardápios servidos.
+
 ### 2.2. Definição do Produto
+
+* **Público alvo:** Gestores e colaboradores envolvidos na gestão do [[PNAE|Glossário#pnae]] em âmbito municipal de Paraíso do Tocantins.
+* **:**
 
 ## 3. _Stakeholders_
 

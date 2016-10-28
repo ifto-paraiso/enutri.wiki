@@ -20,13 +20,25 @@ Data em que é servido um cardápio.
 
 ## C
 
+### Caso de Uso
+
 ### Cardápio
 
 ### Controle de Acesso
 
+### Coordenador da Alimentação Escolar
+
+### Coordenador de Apoio Escolar
+
 ### Creche
 
 No contexto deste projeto, o termo Creche está definido como [Unidade Executora](#unidade-executora).
+
+### Cronograma
+
+## D
+
+### Domínio
 
 ## E
 
@@ -60,7 +72,11 @@ Vínculo de um [Usuário](#usuário) em uma [Unidade Executora](#unidade-executo
 
 ### Modalidade de Ensino
 
+### Modelo de Caso de Uso
+
 ## N
+
+### Nutricionista
 
 ### Nutriente
 
@@ -80,6 +96,16 @@ Vínculo de um [Usuário](#usuário) em uma [Unidade Executora](#unidade-executo
 
 ### Referência Nutricional
 
+### Regra de Negócio
+
+### Requisito Funcional
+
+### Requisito Não Funcional
+
+## T
+
+### Técnico Administrativo
+
 ## U
 
 ### UEx
@@ -89,3 +115,7 @@ Sigla de [Unidade Executora](#unidade-executora).
 ### Unidade Executora
 
 ### Usuário
+
+## V
+
+### Visão

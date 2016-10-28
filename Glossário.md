@@ -28,6 +28,8 @@ Data em que é servido um cardápio.
 
 ### Autorização
 
+## B
+
 ## C
 
 ### Caso de Uso
@@ -98,6 +100,8 @@ Papel responsável por condizir o planejamento do projeto, coordenar as interaç
 
 No contexto deste projeto, o mesmo que [Alimento](#alimento).
 
+## H
+
 ## I
 
 ### Identificação
@@ -109,6 +113,10 @@ No contexto deste projeto, o mesmo que [Alimento](#alimento).
 ### Integração
 
 ### Iteração
+
+## J
+
+## K
 
 ## L
 
@@ -130,7 +138,7 @@ Vínculo de um [Usuário](#usuário) em uma [Unidade Executora](#unidade-executo
 
 ### Nutriente
 
-##
+## O
 
 ### OpenUP
 
@@ -155,6 +163,8 @@ Acrônimo do [Programa Nacional da Alimentação Escolar](#programa-nacional-da-
 ### Produto de Trabalho
 
 ### Programa Nacional da Alimentação Escolar
+
+## Q
 
 ## R
 
@@ -195,3 +205,11 @@ Sigla de [Unidade Executora](#unidade-executora).
 ## V
 
 ### Visão
+
+## W
+
+## X
+
+## Y
+
+# Z

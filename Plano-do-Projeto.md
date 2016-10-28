@@ -68,10 +68,10 @@ O processo de desenvolvimento segue o modelo de ciclo de vida iterativo e increm
 
 | Fase       | Objetivos | Início     | Fim        | Duração |
 |:----------:|-----------|:----------:|:----------:|:-------:|
-| Concepção  |           | 27/10/2016 | 30/10/2016 | 03 dias |
-| Elaboração |           | 31/10/2016 | 13/11/2016 | 13 dias |
-| Construção |           | 14/11/2016 | 15/01/2017 | 57 dias |
-| Transição  |           | 16/01/2017 | 23/01/2017 | 07 dias |
+| Concepção  | O propósito desta fase é conseguir entendimento simultâneo entre todos os stakeholders dos objetivos de ciclo de vida para o projeto. | 27/10/2016 | 30/10/2016 | 03 dias |
+| Elaboração | O propósito desta fase é estabelecer uma linha de base da arquitetura do sistema e prover uma base estável para o volume de esforço de desenvolvimento na próxima fase. | 31/10/2016 | 13/11/2016 | 13 dias |
+| Construção | Terceira das quatro fases no ciclo de vida do projeto, a construção  tem foco no design, implementação e teste das funcionalidades para desenvolver um sistema completo. | 14/11/2016 | 15/01/2017 | 57 dias |
+| Transição  | A finalidade desta fase é assegurar que o software esteja pronto para ser entregue aos usuários. | 16/01/2017 | 23/01/2017 | 07 dias |
 
 ### 4.2. Iterações
 

@@ -20,7 +20,7 @@ Este artefato define os parâmetros para o acompanhamento do progresso do projet
 
 ## 2. Organização do Projeto
 
-## 2.1. Membros do Time
+### 2.1. Membros do Time
 
 | Nome | Descrição |
 |------|-----------|
@@ -39,6 +39,15 @@ Este artefato define os parâmetros para o acompanhamento do progresso do projet
 | _Stakeholder_ | Este papel representa os grupos de interesse cujas necessidades devem ser atendidas pelo projeto. É um papel que deve ser executado por qualquer pessoa que é, ou será, afetada materialmente pelo resultado do projeto. |
 
 ### 2.3. Distribuição de Papeis
+
+| Papel              | Bárbara | Renato Uchôa Brandão |
+|--------------------|:-------:|:--------------------:|
+| Analista           ||x|
+| Arquiteto          ||x|
+| Desenvolvedor      ||x|
+| Gerente do Projeto ||x|
+| Testador           ||x|
+| _Stakeholder_      |x||
 
 ## 3. Processo de Desenvolvimento
 

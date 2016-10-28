@@ -2,9 +2,17 @@
 
 **Índice**
 * 1. [Introdução](#1-introdução)
+    * 1.1. [Definições, Acrônimos e Abreviações](#11-definições-acrônimos-e-abreviações)
+    * 1.2. [Referências](#12-referências)
 * 2. [Organização do Projeto](#2-organização-do-projeto)
+    * 2.1. [Membros do Time](#21-membros-do-time)
+    * 2.2. [Papéis](#22-papéis)
+    * 2.3. [Distribuição de Papéis](#23-distribuição-de-papéis)
 * 3. [Processo de Desenvolvimento](#3-processo-de-desenvolvimento)
-* 4. [Marcos e Objetivos](#4-marcos-e-objetivos)
+* 4. [Ciclo de Vida](#4-ciclo-de-vida)
+    * 4.1. [Fases](#21-fases)
+    * 4.2. [Iterações](#42-iterações)
+    * 4.3. [Marcos](#43-marcos)
 
 ## 1. Introdução
 

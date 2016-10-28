@@ -40,6 +40,8 @@ No contexto deste projeto, o termo Creche está definido como [Unidade Executora
 
 ## D
 
+### Desenvolvimento Dirigido por Funcionalidade
+
 ### _Design_
 
 ### Domínio
@@ -61,6 +63,18 @@ No contexto deste projeto, o termo Escola está definido como [Unidade Executora
 ### Exercício Financeiro
 
 No contexto deste projeto, o mesmo que [Exercício](#exercício).
+
+## F
+
+### FDD
+
+### _Feature Driven Development_
+
+### FNDE
+
+Sigla para [Fundo Nacional para o Desenvolvimento da Educação](#fundo-nacional-para-o-desenvolvimento-da-educação).
+
+### Fundo Nacional para o Desenvolvimento da Educação
 
 ## G
 

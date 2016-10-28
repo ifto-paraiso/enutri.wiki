@@ -10,6 +10,10 @@
 
 Este artefato define os parâmetros para o acompanhamento do progresso do projeto e especifica os objetivos de alto nível das iterações e seus marcos. Descreve também como o projeto está organizado e quais papéis estão atribuídos a quem.
 
+### 1.1. Definições, Acrônimos e Abreviações
+
+> Consultar o [[Glossário]].
+
 ### 1.2. Referências
 
 * [[Visão]]
@@ -20,10 +24,19 @@ Este artefato define os parâmetros para o acompanhamento do progresso do projet
 
 | Nome | Descrição |
 |------|-----------|
-| Bárbara | Nutricionista da Secretaria Municipal de Educação e Cultura de [Paraíso do Tocantins - TO](http://www.paraiso.to.gov.br), responsável técnico pelo [Programa Nacional da Alimentação Escolar](#Glossário#pnae) em âmbito municipal. |
+| Bárbara | Nutricionista da Secretaria Municipal de Educação e Cultura de [Paraíso do Tocantins - TO](http://www.paraiso.to.gov.br), responsável técnico pelo [[Programa Nacional da Alimentação Escolar|Glossário#pnae]] em âmbito municipal. |
 | Renato Uchôa Brandão | Acadêmico do Curso Superior de Tecnologia em Gestão da Tecnologia da Informação do [Instituto Federal de Educação, Ciência e Tecnologia do Tocantins](http://www.paraiso.ifto.edu.br) |
 
 ### 2.2. Papéis
+
+| Papel | Descrição |
+|:-----:|-----------|
+| Analista | A pessoa nesta responsabilidade representa os interesses do cliente e dos usuários finais recolhendo informações dos _stakeholders_ para entender o problema a ser resolvido, capturando os requisitos e definindo suas prioridades. |
+| Arquiteto | Este papel é responsável por definir a arquitetura do software, incluindo a tomada das principais decisões técnicas que orientam todo o design e a implementação do projeto. |
+| Desenvolvedor | Este papel é responsável por desenvolver uma parte do sistema, incluindo a construção de seu [[_design_|Glossário#design]] de forma que ele atenda a [[arquitetura|Glossário#arquitetura]] e possivelmente a prototipagem da interface de usuário, e então [[implementar|Glossário#implementação]], executar o [[teste de unidade|Glossário#teste-unitário]], e [[integrar|Glossário#integração]] os componentes que são parte da solução. |
+| Gerente do Projeto | Conduz o planejamento do projeto, coordena as interações com os _stakeholders_ e mantêm a equipe de projeto focada em alcançar os objetivos do projeto. |
+| Testador | Este papel é responsável pelas principais atividades do esforço de teste. Estas atividades incluem identificar, definir, implementar e conduzir os testes necessários, bem como registrar os resultados dos testes e analisar os resultados. |
+| _Stakeholder_ | Este papel representa os grupos de interesse cujas necessidades devem ser atendidas pelo projeto. É um papel que deve ser executado por qualquer pessoa que é, ou será, afetada materialmente pelo resultado do projeto. |
 
 ### 2.3. Distribuição de Papeis
 

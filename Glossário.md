@@ -20,7 +20,7 @@ Este artefato define termos importantes usados no projeto. Estes termos são a b
 
 ### Exercício Financeiro
 
-No contexto deste projeto, o mesmo que [Exercício](#exercício)
+No contexto deste projeto, o mesmo que [Exercício](#exercício).
 
 ## P
 

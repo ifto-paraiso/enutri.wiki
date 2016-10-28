@@ -40,4 +40,4 @@
 
 ## 4.1. Necessidades e Funcionalidades
 
-As necessidades e funcionalidades são detalhadas no [[Documento de Requisitos]].
+As necessidades e funcionalidades são detalhadas no [[Documento de Requisitos|Requisitos]].

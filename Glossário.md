@@ -16,6 +16,12 @@ Este artefato define termos importantes usados no projeto. Estes termos são a b
 
 ### Entidade Executora
 
+### Exercício
+
+### Exercício Financeiro
+
+No contexto deste projeto, o mesmo que [Exercício](#exercício)
+
 ## P
 
 ### Processo

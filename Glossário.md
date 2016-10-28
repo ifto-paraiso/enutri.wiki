@@ -20,17 +20,31 @@ Este artefato define termos importantes usados no projeto. Estes termos são a b
 
 ### Controle de Acesso
 
+### Creche
+
+No contexto deste projeto, o termo Creche está definido como [Unidade Executora](#unidade-executora).
+
 ## E
 
 ### EEx
 
 ### Entidade Executora
 
+### Escola
+
+No contexto deste projeto, o termo Escola está definido como [Unidade Executora](#unidade-executora).
+
 ### Exercício
 
 ### Exercício Financeiro
 
 No contexto deste projeto, o mesmo que [Exercício](#exercício).
+
+## L
+
+### Lotação
+
+Vínculo de um [Usuário](#usuário) em uma [Unidade Executora](#unidade-executora).
 
 ## M
 
@@ -41,6 +55,8 @@ No contexto deste projeto, o mesmo que [Exercício](#exercício).
 ### Nutriente
 
 ## P
+
+### Participante
 
 ### Preparação
 

@@ -8,19 +8,73 @@
 
 ## 2. Requisitos Funcionais
 
-| RF | Nome do Requisito | Descrição |
-|:--:|:-------------------:|-----------|
-|  | Gestão de [[Usuários|Glossário#usuário]] ||
-|  | Gestão de [[Unidades Executoras|Glossário#unidade-executora]] | O sistema deve manter uma base gerenciável com as [[Unidades Executoras|Glossário#unidade-executora]]. |
-|  | Gestão de [[Exercícios|Glossário#exercício]] | O sistema deve permitir o gerenciamento de [[Exercícios Financeiros|Glossário#exercício]]. |
-|  | Gestão de [[Nutrientes|Glossário#nutriente]] | O sistema deve permitir o gerenciamento dos [[Nutrientes|Glossário#nutriente]] que comporão os [[Alimentos|Glossário#alimento]]. |
-|  | Gestão de [[Alimentos|Glossário#alimento]] | O sistema deve permitir o gerenciamento dos [[Alimentos|Glossário#alimento]] que comporão os [[Cardápios|Glossário#cardápio]]. |
-|  | Gestão de [[Modalidades de Ensino|Glossário#modalidade-de-ensino]] ||
-|  | Gestão de [[Referências Nutricionais|Glossário#referência-nutricional]] ||
-|  | Gestão de [[Preparações|Glossário#preparação]] ||
-|  | Gestão de [[Processos|Glossário#processo]] |   |
-|  | Gestão de [[Cardápios|Glossário#cardápio]] ||
-|  | [[Centralização de Processos|Glossário#processo-centralizado]]  ||
+### RF-01
+
+| Nome do Requisito Funcional | Descrição | Referências |
+|-----------------------------|-----------|:-----------:|
+| Gestão de [[Usuários|Glossário#usuário]] | O sistema deve manter uma base gerenciável com as [[Unidades Executoras|Glossário#unidade-executora]]. ||
+
+### RF-02
+
+| Nome do Requisito Funcional | Descrição | Referências |
+|-----------------------------|-----------|:-----------:|
+| Gestão de [[Unidades Executoras|Glossário#unidade-executora]] | O sistema deve permitir o gerenciamento de [[Exercícios Financeiros|Glossário#exercício]]. ||
+
+### RF-03
+
+| Nome do Requisito Funcional | Descrição | Referências |
+|-----------------------------|-----------|:-----------:|
+| Gestão de [[Nutrientes|Glossário#nutriente]] | O sistema deve permitir o gerenciamento dos [[Nutrientes|Glossário#nutriente]] que comporão os [[Alimentos|Glossário#alimento]]. ||
+
+### RF-04
+
+| Nome do Requisito Funcional | Descrição | Referências |
+|-----------------------------|-----------|:-----------:|
+| Gestão de [[Nutrientes|Glossário#nutriente]] | O sistema deve permitir o gerenciamento dos [[Nutrientes|Glossário#nutriente]] que comporão os [[Alimentos|Glossário#alimento]]. ||
+
+### RF-05
+
+| Nome do Requisito Funcional | Descrição | Referências |
+|-----------------------------|-----------|:-----------:|
+| Gestão de [[Alimentos|Glossário#alimento]] | O sistema deve permitir o gerenciamento dos [[Alimentos|Glossário#alimento]] que comporão os [[Cardápios|Glossário#cardápio]]. ||
+
+### RF-06
+
+| Nome do Requisito Funcional | Descrição | Referências |
+|-----------------------------|-----------|:-----------:|
+| Gestão de [[Modalidades de Ensino|Glossário#modalidade-de-ensino]] |  ||
+
+
+### RF-07
+
+| Nome do Requisito Funcional | Descrição | Referências |
+|-----------------------------|-----------|:-----------:|
+| Gestão de [[Referências Nutricionais|Glossário#referência-nutricional]] |  ||
+
+### RF-08
+
+| Nome do Requisito Funcional | Descrição | Referências |
+|-----------------------------|-----------|:-----------:|
+| Gestão de [[Preparações|Glossário#preparação]] |  ||
+
+### RF-09
+
+| Nome do Requisito Funcional | Descrição | Referências |
+|-----------------------------|-----------|:-----------:|
+| Gestão de [[Processos|Glossário#processo]] |  ||
+
+### RF-10
+
+| Nome do Requisito Funcional | Descrição | Referências |
+|-----------------------------|-----------|:-----------:|
+| Gestão de [[Cardápios|Glossário#cardápio]]|  ||
+
+### RF-11
+
+| Nome do Requisito Funcional | Descrição | Referências |
+|-----------------------------|-----------|:-----------:|
+| [[Centralização de Processos|Glossário#processo-centralizado]] |  ||
+
 
 ## 3. Regras de Negócio
 

@@ -124,7 +124,9 @@ Acrônimo do [Programa Nacional da Alimentação Escolar](#programa-nacional-da-
 
 ### Requisito Não Funcional
 
-## _Stakeholder_
+## S
+
+### _Stakeholder_
 
 ## T
 

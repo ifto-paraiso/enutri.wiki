@@ -58,6 +58,13 @@ O processo de desenvolvimento segue o modelo de ciclo de vida iterativo e increm
 
 ### 4.1. Fases
 
+| Fase       | Objetivos | Início     | Fim        | Duração |
+|:----------:|-----------|:----------:|:----------:|:-------:|
+| Concepção  |           | 27/10/2016 | 30/10/2016 | 17 dias |
+| Elaboração |           | 31/10/2016 | 13/11/2016 | 00 dias |
+| Construção |           | 14/11/2016 | 15/01/2017 | 00 dias |
+| Transição  |           | 16/01/2017 | 23/01/2017 | 00 dias |
+
 ### 4.2. Iterações
 
 | Fase      | Iteração     | Objetivos  | Início     | Fim        | Duração  |

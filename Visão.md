@@ -34,7 +34,9 @@ Este artefato contém a definição da visão dos _stakeholders_ a respeito do p
 ### 2.2. Definição do Produto
 
 * **Público alvo:** Gestores e colaboradores envolvidos na gestão do [[PNAE|Glossário#pnae]] em âmbito municipal de Paraíso do Tocantins.
-* **:**
+* **Descrição sintética:** Enutri - Sistema de Apoio à Gestão da Alimentação Escolar.
+* **Capacidade:** Auxiliar o processo de planejamento da alimentação escolar.
+* **O produto:** É uma solução que auxilia a gestão de informações necessárias ao planejamento da alimentação escolar, favorecendo o controle nutricional e reduzindo a probabilidade de ocorrências de erros decorrentes de procedimentos manuais. O produto é escalável, permitindo manutenções e acréscimos de funcionalidades no futuro.
 
 ## 3. _Stakeholders_
 

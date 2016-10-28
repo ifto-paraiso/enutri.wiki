@@ -28,7 +28,10 @@ Este documento tem por objetivo documentar a primeira iteração da fase de Conc
 
 | Data       | Descrição |
 |:----------:|-----------|
-| 27/10/2016 | Início da iteração. |
+| 27/10/2016 | Início da iteração |
+|            | [[Visão]] elaborada |
+|            | [[Plano do Projeto]] elaborado |
+|            |  |
 | (30/10/2016) | Previsão do término da iteração |
 
 ## 4. Tarefas

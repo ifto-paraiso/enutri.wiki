@@ -9,7 +9,7 @@
 
 ## 1. Introdução
 
-### 1. Referências
+### 1.1. Referências
 
 * [[Modelo de Casos de Uso]]
 

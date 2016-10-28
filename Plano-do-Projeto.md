@@ -2,8 +2,7 @@
 
 **Índice**
 * 1. [Introdução](#1-introdução)
-    * 1.1. [Definições, Acrônimos e Abreviações](#11-definições-acrônimos-e-abreviações)
-    * 1.2. [Referências](#12-referências)
+    * 1.1. [Referências](#11-referências)
 * 2. [Organização do Projeto](#2-organização-do-projeto)
     * 2.1. [Membros do Time](#21-membros-do-time)
     * 2.2. [Papéis](#22-papéis)
@@ -18,14 +17,10 @@
 
 Este artefato define os parâmetros para o acompanhamento do progresso do projeto e especifica os objetivos de alto nível das iterações e seus marcos. Descreve também como o projeto está organizado e quais papéis estão atribuídos a quem.
 
-### 1.1. Definições, Acrônimos e Abreviações
+### 1.1. Referências
 
-> Consultar o [[Glossário]].
-
-### 1.2. Referências
-
-* [[Glossário]]
-* [[Visão]]
+* [[Glossário]];
+* [[Visão]].
 
 ## 2. Organização do Projeto
 

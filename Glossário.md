@@ -8,7 +8,15 @@ Este artefato define termos importantes usados no projeto. Estes termos são a b
 
 ## A
 
+### Analista
+
+Papel responsável por representar os interesses do cliente e dos usuários finais recolhendo informações dos _stakeholders_ para entender o problema a ser resolvido, capturando os requisitos e definindo suas prioridades. (Consultar o produto de trabalho [[Plano do Projeto|Plano do Projeto#papeis]]).
+
 ### Alimento
+
+### Arquiteto
+
+Papel responsável por definir a arquitetura do software, incluindo a tomada das principais decisões técnicas que orientam todo o design e a implementação do projeto. (Consultar o produto de trabalho [[Plano do Projeto|Plano do Projeto#papeis]]).
 
 ### Atendimento
 
@@ -39,6 +47,10 @@ No contexto deste projeto, o termo Creche está definido como [Unidade Executora
 ### Cronograma
 
 ## D
+
+### Desenvolvedor
+
+Papel responsável por desenvolver uma parte do sistema, incluindo a construção de seu [_design_](#design) de forma que ele atenda a [arquitetura](#arquitetura) e possivelmente a prototipagem da interface de usuário, e então [implementar](#implementação), executar o [teste de unidade](#teste-unitário), e [integrar](#integração) os componentes que são parte da solução. (Consultar o produto de trabalho [[Plano do Projeto|Plano do Projeto#papeis]]).
 
 ### Desenvolvimento Dirigido por Funcionalidade
 
@@ -80,7 +92,7 @@ Sigla para [Fundo Nacional para o Desenvolvimento da Educação](#fundo-nacional
 
 ### Gerente do Projeto
 
-Papel responsável por condizir o planejamento do projeto, coordenar as interações com os _stakeholders_ e manter a equipe de projeto focada em alcançar os objetivos do projeto. Consulte o [[Plano do Projeto|Plano do Projeto#papeis]].
+Papel responsável por condizir o planejamento do projeto, coordenar as interações com os _stakeholders_ e manter a equipe de projeto focada em alcançar os objetivos do projeto. (Consultar o produto de trabalho [[Plano do Projeto|Plano do Projeto#papeis]]).
 
 ### Gênero alimentício
 
@@ -96,6 +108,8 @@ No contexto deste projeto, o mesmo que [Alimento](#alimento).
 
 ### Integração
 
+### Iteração
+
 ## L
 
 ### Lotação
@@ -103,6 +117,8 @@ No contexto deste projeto, o mesmo que [Alimento](#alimento).
 Vínculo de um [Usuário](#usuário) em uma [Unidade Executora](#unidade-executora).
 
 ## M
+
+### Marco
 
 ### Modalidade de Ensino
 
@@ -134,6 +150,8 @@ Acrônimo do [Programa Nacional da Alimentação Escolar](#programa-nacional-da-
 
 ### Processo Escolarizado
 
+### Processo de Desenvolvimento
+
 ### Produto de Trabalho
 
 ### Programa Nacional da Alimentação Escolar
@@ -152,9 +170,15 @@ Acrônimo do [Programa Nacional da Alimentação Escolar](#programa-nacional-da-
 
 ### _Stakeholder_
 
+Este papel representa os grupos de interesse cujas necessidades devem ser atendidas pelo projeto. É um papel que deve ser executado por qualquer pessoa que é, ou será, afetada materialmente pelo resultado do projeto. (Consultar o produto de trabalho [[Plano do Projeto|Plano do Projeto#papeis]]).
+
 ## T
 
 ### Técnico Administrativo
+
+### Testador
+
+Papel responsável pelas principais atividades do esforço de teste. Estas atividades incluem identificar, definir, implementar e conduzir os testes necessários, bem como registrar os resultados dos testes e analisar os resultados. (Consultar o produto de trabalho [[Plano do Projeto|Plano do Projeto#papeis]]).
 
 ### Teste Unitário
 

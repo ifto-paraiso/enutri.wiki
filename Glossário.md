@@ -64,6 +64,10 @@ No contexto deste projeto, o mesmo que [Exercício](#exercício).
 
 ## G
 
+### Gerente do Projeto
+
+Papel responsável por condizir o planejamento do projeto, coordenar as interações com os _stakeholders_ e manter a equipe de projeto focada em alcançar os objetivos do projeto. Consulte o [[Plano do Projeto|Plano do Projeto#papeis]].
+
 ### Gênero alimentício
 
 No contexto deste projeto, o mesmo que [Alimento](#alimento).

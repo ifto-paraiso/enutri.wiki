@@ -57,6 +57,10 @@ Este documento tem por objetivo documentar a primeira iteração da fase de Conc
 
 ### 6.1. Relatório das atividades desenvolvidas
 
+Os requisitos foram identificados através de entrevistas com os _stakeholders_, da observação (_in loco_) do ambiente e dos documentos utilizados nos trabalhos.
+
+Devido a restrições impostas pelo tempo previsto para a finalização do projeto, o escopo foi delimitado ao desenvolvimento de um sistema para atender apenas ao processo de planejamento da alimentação escolar.
+
 ### 6.2. Avaliação
 
 1. Resultado 1;

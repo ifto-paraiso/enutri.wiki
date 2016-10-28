@@ -72,3 +72,10 @@ O processo de desenvolvimento segue o modelo de ciclo de vida iterativo e increm
 | Concepção | [[I1|IP-I1]] |            | 27/10/2016 | 30/10/2016 | 3 dias   |
 
 ### 4.3. Marcos
+
+| Marco                          | Data       | Objetivos |
+|:------------------------------:|:----------:|  |
+| Objetivos                      | 30/10/2016 |  |
+| Arquitetura                    | 13/11/2016 |  |
+| Capacidade Operacional Inicial | 15/01/2017 |  |
+| Liberação do Produto           | 23/01/2017 |  |

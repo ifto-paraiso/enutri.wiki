@@ -16,6 +16,7 @@ Este artefato define os parâmetros para o acompanhamento do progresso do projet
 
 ### 1.2. Referências
 
+* [[Glossário]]
 * [[Visão]]
 
 ## 2. Organização do Projeto
@@ -50,6 +51,8 @@ Este artefato define os parâmetros para o acompanhamento do progresso do projet
 | _Stakeholder_      |x||
 
 ## 3. Processo de Desenvolvimento
+
+O processo de desenvolvimento segue o modelo de ciclo de vida iterativo e incremental, sendo baseado no [[OpenUP|Glossário#openup]] em conjunto com a metodologia _Feature Driven Development_ (Desenvolvimento Dirigido por Funcionalidade) para a fase de construção.
 
 ## 4. Marcos e Objetivos
 

@@ -7,10 +7,10 @@
 * 2. [Organização do Projeto](#2-organização-do-projeto)
     * 2.1. [Membros do Time](#21-membros-do-time)
     * 2.2. [Papéis](#22-papéis)
-    * 2.3. [Distribuição de Papéis](#23-distribuição-de-papéis)
+    * 2.3. [Distribuição de Papéis](#23-distribuição-dos-papéis)
 * 3. [Processo de Desenvolvimento](#3-processo-de-desenvolvimento)
 * 4. [Ciclo de Vida](#4-ciclo-de-vida)
-    * 4.1. [Fases](#21-fases)
+    * 4.1. [Fases](#41-fases)
     * 4.2. [Iterações](#42-iterações)
     * 4.3. [Marcos](#43-marcos)
 
@@ -47,7 +47,7 @@ Este artefato define os parâmetros para o acompanhamento do progresso do projet
 | Testador | Este papel é responsável pelas principais atividades do esforço de teste. Estas atividades incluem identificar, definir, implementar e conduzir os testes necessários, bem como registrar os resultados dos testes e analisar os resultados. |
 | _Stakeholder_ | Este papel representa os grupos de interesse cujas necessidades devem ser atendidas pelo projeto. É um papel que deve ser executado por qualquer pessoa que é, ou será, afetada materialmente pelo resultado do projeto. |
 
-### 2.3. Distribuição de Papeis
+### 2.3. Distribuição dos Papéis
 
 | Papel              | Bárbara | Renato Uchôa Brandão |
 |--------------------|:-------:|:--------------------:|

@@ -75,16 +75,31 @@
 |-----------------------------|-----------|:-----------:|
 | [[Centralização de Processos|Glossário#processo-centralizado]] |  ||
 
-
 ## 3. Regras de Negócio
 
-| RN | Descrição da Regra de Negócio |
-|:--:|-------------------------------|
-|    | Os usuários devem estar autenticados para utilizarem as funcionalidades do sistema. |
-|    | O sistema deve conceder acesso de um usuário a uma funcionalidade específica apenas se o usuário em questão estar relacionado a um grupo de usuários com permissão para utilizar essa funcionalidade. |
-|    | O sistema deve impedir a emissão de [[Previsão de Aquisição|Glossário#previsão-de-aquisição]] de [[Processos|Glossário#processo]] rejeitados pelo(a) [[Nutricionista|Glossário#nutricionista]]. |
-|    | Sempre que houver qualquer alteração em qualquer cardápio, o processo ao qual ele pertence deve receber o status de "Aguardando Avaliação". |
+### RN-01
 
+| Descrição | Referências |
+|-----------|:-----------:|
+| Os usuários devem estar autenticados para utilizarem as funcionalidades do sistema. ||
+
+### RN-02
+
+| Descrição | Referências |
+|-----------|:-----------:|
+| O sistema deve conceder acesso de um usuário a uma funcionalidade específica apenas se o usuário em questão estar relacionado a um grupo de usuários com permissão para utilizar essa funcionalidade. ||
+
+### RN-03
+
+| Descrição | Referências |
+|-----------|:-----------:|
+| O sistema deve impedir a emissão de [[Previsão de Aquisição|Glossário#previsão-de-aquisição]] de [[Processos|Glossário#processo]] rejeitados pelo(a) [[Nutricionista|Glossário#nutricionista]]. ||
+
+### RN-04
+
+| Descrição | Referências |
+|-----------|:-----------:|
+| Sempre que houver qualquer alteração em qualquer cardápio, o processo ao qual ele pertence deve receber o status de "Aguardando Avaliação". ||
 
 ### 4. Requisitos Não Funcionais
 

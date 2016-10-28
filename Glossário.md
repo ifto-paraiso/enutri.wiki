@@ -62,7 +62,9 @@ No contexto deste projeto, o termo Escola está definido como [Unidade Executora
 
 No contexto deste projeto, o mesmo que [Exercício](#exercício).
 
-## Gênero alimentício
+## G
+
+### Gênero alimentício
 
 No contexto deste projeto, o mesmo que [Alimento](#alimento).
 

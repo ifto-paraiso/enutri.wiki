@@ -10,6 +10,10 @@ Este artefato define termos importantes usados no projeto. Estes termos são a b
 
 ### Alimento
 
+## C
+
+### Cardápio
+
 ## E
 
 ### EEx

@@ -88,6 +88,10 @@ Vínculo de um [Usuário](#usuário) em uma [Unidade Executora](#unidade-executo
 
 ### Participante
 
+### PNAE
+
+Acrônimo do [Programa Nacional da Alimentação Escolar](#programa-nacional-da-alimentação-escolar).
+
 ### Preparação
 
 ### Processo
@@ -95,6 +99,8 @@ Vínculo de um [Usuário](#usuário) em uma [Unidade Executora](#unidade-executo
 ### Processo Centralizado
 
 ### Processo Escolarizado
+
+### Programa Nacional da Alimentação Escolar
 
 ## R
 

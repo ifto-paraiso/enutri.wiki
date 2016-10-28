@@ -150,6 +150,8 @@ Vínculo de um [Usuário](#usuário) em uma [Unidade Executora](#unidade-executo
 
 Acrônimo do [Programa Nacional da Alimentação Escolar](#programa-nacional-da-alimentação-escolar).
 
+### Porcionamento
+
 ### Preparação
 
 ### Processo

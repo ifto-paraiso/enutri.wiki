@@ -28,6 +28,8 @@ No contexto deste projeto, o termo Creche está definido como [Unidade Executora
 
 ### EEx
 
+Sigla de [Entidade Executora](#entidade-executora).
+
 ### Entidade Executora
 
 ### Escola
@@ -73,6 +75,8 @@ Vínculo de um [Usuário](#usuário) em uma [Unidade Executora](#unidade-executo
 ## U
 
 ### UEx
+
+Sigla de [Unidade Executora](#unidade-executora).
 
 ### Unidade Executora
 

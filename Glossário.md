@@ -26,12 +26,32 @@ Este artefato define termos importantes usados no projeto. Estes termos são a b
 
 No contexto deste projeto, o mesmo que [Exercício](#exercício).
 
+## M
+
+### Modalidade de Ensino
+
+## N
+
+### Nutriente
+
 ## P
 
+### Preparação
+
 ### Processo
+
+### Processo Centralizado
+
+### Processo Escolarizado
+
+## R
+
+### Referência Nutricional
 
 ## U
 
 ### UEx
 
 ### Unidade Executora
+
+### Usuário

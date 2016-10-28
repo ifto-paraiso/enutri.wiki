@@ -1,17 +1,35 @@
+# Enutri: Documento de Requisitos
 
-## Requisitos
+## 1. Introdução
 
-### Requisitos Funcionais
+### 1. Referências
+
+* [[Modelo de Casos de Uso]]
+
+## 2. Requisitos Funcionais
 
 | RF | Nome do Requisito | Descrição |
-|----|:-------------------:|-----------|
-| 01 | Gestão de Processos | O sistema deve viabilizar a gestão informatizada de processos de planejamento da alimentação escolar. Isso inclui processos escolarizados (mantidos pelas [[Unidades Executoras|Glossário#unidade-executora]]) e centralizados (elaborados pela [[Entidade Executora|Glossário#entidade-executora]]). Deve ser permitido ao(à) nutricionista avaliar os processos escolarizados, aprovando-os ou rejeitando-os. |
-| 02 | Gestão de Cardápios | O sistema deve permitir a elaboração dos [[cardápios|Glossário#cardápio]] dos processos, incluindo seus os [[ingredientes|Glossário#ingrediente]] e as suas datas de atendimento.  |
+|:--:|:-------------------:|-----------|
+|  | Gestão de [[Usuários#usuário]] ||
+|  | [[Controle de Acesso#Glossário#controle-de-acesso]]
+|  | Gestão de [[Unidades Executoras|Glossário#unidade-executora]] | O sistema deve manter uma base gerenciável com as [[Unidades Executoras|Glossário#unidade-executora]]. |
+|  | Gestão de [[Exercícios|Glossário#exercício]] | O sistema deve permitir o gerenciamento de [[Exercícios Financeiros|Glossário#exercício]]. |
+|  | Gestão de [[Nutrientes|Glossário#nutriente]] | O sistema deve permitir o gerenciamento dos [[Nutrientes|Glossário#nutriente]] que comporão os [[Alimentos|Glossário#alimento]]. |
+|  | Gestão de [[Alimentos|Glossário#alimento]] | O sistema deve permitir o gerenciamento dos [[Alimentos|Glossário#alimento]] que comporão os [[Cardápios|Glossário#cardápio]]. |
+|  | Gestão de [[Modalidades de Ensino|Glossário#modalidade-de-ensino]] ||
+|  | Gestão de [[Referências Nutricionais|Glossário#referência-nutricional]] ||
+|  | Gestão de [[Preparações|Glossário#preparação]] ||
+|  | Gestão de [[Processos|Glossário#processo]] |   |
+|  | Gestão de [[Cardápios|Glossário#cardápio]] ||
+|  | [[Centralização de Processos|Glossário#processo-centralizado]]  ||
 
-### Regras de Negócio
+## 3. Regras de Negócio
 
-#### RN-01
+| RN | Descrição da Regra de Negócio |
+|:--:|-------------------------------|
+| 01 | O sistema deve impedir a emissão de [[Previsão de Aquisição|Glossário#previsão-de-aquisição]] de [[Processos|Glossário#processo]] rejeitados pelo(a) [[Nutricionista|Glossário#nutricionista]]. |
+| 02 | Sempre que houver qualquer alteração em qualquer cardápio, o processo ao qual ele pertence deve receber o status de "Aguardando Avaliação" |
 
-O sistema deve impedir a emissão de [[Previsão de Aquisição|Glossário#previsão-de-aquisição]] de [[Processos|Glossário#processo]] rejeitados pelo(a) [[Nutricionista|Glossário#nutricionista]].
 
-### Requisitos Suplementares
+### 4. Requisitos Não Funcionais
+

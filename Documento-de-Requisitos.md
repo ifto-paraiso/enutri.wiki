@@ -11,7 +11,6 @@
 | RF | Nome do Requisito | Descrição |
 |:--:|:-------------------:|-----------|
 |  | Gestão de [[Usuários|Glossário#usuário]] ||
-|  | [[Controle de Acesso|Glossário#controle-de-acesso]]
 |  | Gestão de [[Unidades Executoras|Glossário#unidade-executora]] | O sistema deve manter uma base gerenciável com as [[Unidades Executoras|Glossário#unidade-executora]]. |
 |  | Gestão de [[Exercícios|Glossário#exercício]] | O sistema deve permitir o gerenciamento de [[Exercícios Financeiros|Glossário#exercício]]. |
 |  | Gestão de [[Nutrientes|Glossário#nutriente]] | O sistema deve permitir o gerenciamento dos [[Nutrientes|Glossário#nutriente]] que comporão os [[Alimentos|Glossário#alimento]]. |
@@ -27,8 +26,10 @@
 
 | RN | Descrição da Regra de Negócio |
 |:--:|-------------------------------|
-| 01 | O sistema deve impedir a emissão de [[Previsão de Aquisição|Glossário#previsão-de-aquisição]] de [[Processos|Glossário#processo]] rejeitados pelo(a) [[Nutricionista|Glossário#nutricionista]]. |
-| 02 | Sempre que houver qualquer alteração em qualquer cardápio, o processo ao qual ele pertence deve receber o status de "Aguardando Avaliação" |
+|    | Os usuários devem estar autenticados para utilizarem as funcionalidades do sistema. |
+|    | O sistema deve conceder acesso de um usuário a uma funcionalidade específica apenas se o usuário em questão estar relacionado a um grupo de usuários com permissão para utilizar essa funcionalidade. |
+|    | O sistema deve impedir a emissão de [[Previsão de Aquisição|Glossário#previsão-de-aquisição]] de [[Processos|Glossário#processo]] rejeitados pelo(a) [[Nutricionista|Glossário#nutricionista]]. |
+|    | Sempre que houver qualquer alteração em qualquer cardápio, o processo ao qual ele pertence deve receber o status de "Aguardando Avaliação". |
 
 
 ### 4. Requisitos Não Funcionais

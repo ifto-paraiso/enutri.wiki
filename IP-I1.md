@@ -55,9 +55,13 @@ Este documento tem por objetivo documentar a primeira iteração da fase de Conc
 
 ## 6. Resultados
 
+### 6.1. Relatório das atividades desenvolvidas
+
+### 6.2. Avaliação
+
 1. Resultado 1;
 1. Resultado n.
 
-## 7. Considerações
+### 6.3. Considerações
 
-## 8. Lições Aprendidas
+### 6.4. Lições Aprendidas

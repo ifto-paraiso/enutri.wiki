@@ -13,7 +13,7 @@ Esta página relaciona os produtos de trabalho produzidos no desenvolvimento do 
 
 * **[[Visão]]** - 
 * **[[Glossário]]** - Este artefato define termos importantes usados no projeto. Estes termos são a base para a compreensão do domínio e a colaboração eficaz de todos os envolvidos.
-* **[[Documento de Requisitos]]** - 
+* **[[Documento de Requisitos|Requisitos]]** - 
 * **[[Modelo de Casos de Uso]]** - 
 
 ## Arquitetura

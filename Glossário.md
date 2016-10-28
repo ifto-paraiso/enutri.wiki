@@ -40,6 +40,8 @@ No contexto deste projeto, o termo Creche está definido como [Unidade Executora
 
 ## D
 
+### _Design_
+
 ### Domínio
 
 ## E
@@ -64,7 +66,11 @@ No contexto deste projeto, o mesmo que [Exercício](#exercício).
 
 ### Identificação
 
+### Implementação
+
 ### Ingrediente
+
+### Integração
 
 ## L
 
@@ -112,9 +118,13 @@ Acrônimo do [Programa Nacional da Alimentação Escolar](#programa-nacional-da-
 
 ### Requisito Não Funcional
 
+## _Stakeholder_
+
 ## T
 
 ### Técnico Administrativo
+
+### Teste Unitário
 
 ## U
 

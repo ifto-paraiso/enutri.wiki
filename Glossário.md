@@ -12,6 +12,8 @@ Este artefato define termos importantes usados no projeto. Estes termos são a b
 
 ### Atendimento
 
+### Ator
+
 Data em que é servido um cardápio.
 
 ### Autenticação
@@ -59,6 +61,8 @@ No contexto deste projeto, o termo Escola está definido como [Unidade Executora
 No contexto deste projeto, o mesmo que [Exercício](#exercício).
 
 ## I
+
+### Identificação
 
 ### Ingrediente
 

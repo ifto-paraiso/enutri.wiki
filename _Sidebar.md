@@ -7,7 +7,7 @@
 * **Requisitos**
     * [[Visão]]
     * [[Glossário]]
-    * [[Documento de Requisitos]]
+    * [[Documento de Requisitos|Requisitos]]
     * [[Modelo de Casos de Uso]]
 * **Arquitetura**
     * [[Documento da Arquitetura]]

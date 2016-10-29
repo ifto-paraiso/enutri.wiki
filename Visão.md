@@ -24,6 +24,10 @@ Este artefato contém a definição da visão dos _stakeholders_ a respeito do p
 
 ## 2. Posicionamento
 
+### 2.1. Oportunidade
+
+O desenvolvimento do Enutri atende à demanda por softwares livres que auxiliem a gestão da alimentação escolar de pequenos municípios.
+
 ### 2.1. Definição do Problema
 
 * **Problema:** Ausência de mecanismos eficientes de gestão do processo de planejamento da alimentação escolar.
@@ -33,10 +37,12 @@ Este artefato contém a definição da visão dos _stakeholders_ a respeito do p
 
 ### 2.2. Definição do Produto
 
-* **Público alvo:** Gestores e colaboradores envolvidos na gestão do [[PNAE|Glossário#pnae]] em âmbito municipal de Paraíso do Tocantins.
-* **Descrição sintética:** Enutri - Sistema de Apoio à Gestão da Alimentação Escolar.
-* **Capacidade:** Auxiliar o processo de planejamento da alimentação escolar.
-* **O produto:** É uma solução que auxilia a gestão de informações necessárias ao planejamento da alimentação escolar, favorecendo o controle nutricional e reduzindo a probabilidade de ocorrências de erros decorrentes de procedimentos manuais. O produto é escalável, permitindo manutenções e acréscimos de funcionalidades no futuro.
+* **Para** gestores e colaboradores envolvidos na gestão do [[PNAE|Glossário#pnae]] em âmbito municipal de Paraíso do Tocantins
+* **Que** buscam eficiência nos processos de gestão da alimentação escolar
+* **O Enutri** auxilia o processo de planejamento da alimentação escolar
+* **Que** proporciona a gestão de informações necessárias ao planejamento da alimentação escolar, favorecendo o controle nutricional e reduzindo a probabilidade de ocorrências de erros decorrentes de procedimentos manuais.
+* **Diferente** das soluções proprietárias disponíveis no mercado
+* **Nosso produto** é uma solução livre, de desenvolvimento colaborativo, escalável, e permite manutenções e acréscimos de funcionalidades futuras.
 
 ## 3. _Stakeholders_
 
@@ -56,3 +62,7 @@ Este artefato contém a definição da visão dos _stakeholders_ a respeito do p
 ## 4.1. Necessidades e Funcionalidades
 
 Necessidades e funcionalidades definidas no produto de trabalho [[Documento de Requisitos]].
+
+## 5. Restrições
+
+1. O sistema inicialmente não atenderá aos processos de licitação, execução (entrega de alimentos, controle de estoque e atendimento) e prestação de contas da alimentação escolar.

@@ -107,5 +107,34 @@
 |-----------|:-----------:|
 | Sempre que houver qualquer alteração em qualquer cardápio, o processo ao qual ele pertence deve receber o status de "Aguardando Avaliação". ||
 
-### 4. Requisitos Não Funcionais
+### RN-05
 
+| Descrição | Referências |
+|-----------|:-----------:|
+| Todos os registros armazenados no banco de dados devem conter suas respectivas datas de cadastro. |  |
+
+### RN-06
+
+| Descrição | Referências |
+|-----------|:-----------:|
+| O sistema deve armazenar a data da última alteração de todos os registros do banco de dados. |  |
+
+## 4. Requisitos Não Funcionais
+
+### RNF-01
+
+| Categoria       | Descrição   | Referências |
+|:---------------:|-------------|:-----------:|
+| Usabilidade | O sistema deve possuir uma interface com o usuário intuitiva. Os usuários deverão ser capazes de operar plenamente todas as funcionalidades em no máximo 1 (um) dia de treinamento.  |  |
+
+### RNF-02
+
+| Categoria       | Descrição   | Referências |
+|:---------------:|-------------|:-----------:|
+| Usabilidade | As telas do sistema devem possuir consistência visual. |  |
+
+### RNF-03
+
+| Categoria       | Descrição   | Referências |
+|:---------------:|-------------|:-----------:|
+| Usabilidade | Qualquer funcionalidade do sistema deve estar disponível em no máximo três passos (cliques) do usuário.  |  |

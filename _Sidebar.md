@@ -20,4 +20,7 @@
 #### Templates
 
 * **Gestão do Projeto**
-    * [[Plano de Iteração|Template:-Plano de Iteração]]
+    * [[Plano de Iteração|Template: Plano de Iteração]]
+* **Requisitos**
+    * [[Caso de Uso|Template: Caso de Uso]]
+    * [[Caso de Teste|Template: Caso de Teste]]

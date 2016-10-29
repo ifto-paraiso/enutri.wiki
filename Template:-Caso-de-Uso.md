@@ -32,6 +32,6 @@
 
 ## 7. Pós-condições
 
-| PreC  | Condição | Referências |
+| PosC  | Condição | Referências |
 |:-----:|----------|:-----------:|
 |  00   |  |  |

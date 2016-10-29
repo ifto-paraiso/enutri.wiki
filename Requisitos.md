@@ -84,6 +84,12 @@ Este documento tem por objetivo centralizar o registro de requisitos funcionais,
 |-----------------------------|-----------|:-----------:|
 | [[Centralização de Processos|Glossário#processo-centralizado]] | O sistema deve permitir o gerenciamento de [[Processos Centralizados|Glossário#processo-centralizado]], possibilitando funções de listagem, cadastro, edição e exclusão de [[Processos Centralizados|Glossário#processo-centralizado]]. ||
 
+### RF-12
+
+| Requisito Funcional | Descrição | Referências |
+|-----------------------------|-----------|:-----------:|
+| Gestão de [[Tipos de Cardápios|Glossário#tipo-de-cardápio]] | O sistema deve permitir o gerenciamento de [[Tipos de Cardápios|Glossário#tipo-de-cardápio]], possibilitando funções de listagem, cadastro, edição e exclusão de [[Tipos de Cardápios|Glossário#tipo-de-cardápio]]. ||
+
 ## 3. Regras de Negócio
 
 ### RN-01

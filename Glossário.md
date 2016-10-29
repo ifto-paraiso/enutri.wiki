@@ -32,9 +32,11 @@ Data em que é servido um cardápio.
 
 ## C
 
-### Caso de Uso
-
 ### Cardápio
+
+### Caso de Teste
+
+### Caso de Uso
 
 ### Controle de Acesso
 

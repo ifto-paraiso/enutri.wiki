@@ -9,9 +9,12 @@
 
 ## 1. Introdução
 
+Este documento tem por objetivo centralizar o registro de requisitos funcionais, não funcionais (suplementares) e regras de negócio de todo o projeto.
+
 ### 1.1. Referências
 
 * [[Modelo de Casos de Uso]]
+* [[Visão]]
 
 ## 2. Requisitos Funcionais
 
@@ -138,3 +141,21 @@
 | Categoria       | Descrição   | Referências |
 |:---------------:|-------------|:-----------:|
 | Usabilidade | Qualquer funcionalidade do sistema deve estar disponível em no máximo três passos (cliques) do usuário.  |  |
+
+### RNF-04
+
+| Categoria       | Descrição   | Referências |
+|:---------------:|-------------|:-----------:|
+| Desempenho | As respostas das [[requisições|Glossário#requisição-http]] dos usuários deverão ser entregues em no máximo 4 (quatro) segundos.  |  |
+
+### RNF-05
+
+| Categoria       | Descrição   | Referências |
+|:---------------:|-------------|:-----------:|
+| Suportabilidade | O sistema deve ter característica modular, de forma a facilitar o acréscimo de novas funcionalidades no futuro.  |  |
+
+### RNF-06
+
+| Categoria       | Descrição   | Referências |
+|:---------------:|-------------|:-----------:|
+| Restrição | O servidor do sistema deve operar em sistema operacional Linux.  |  |

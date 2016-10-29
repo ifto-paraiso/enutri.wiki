@@ -78,7 +78,7 @@ O processo de desenvolvimento segue o modelo de ciclo de vida iterativo e increm
 
 | Marco                          | Data       | Objetivos |
 |--------------------------------|:----------:|-----------|
-| Objetivos                      | 30/10/2016 |  |
-| Arquitetura                    | 13/11/2016 |  |
-| Capacidade Operacional Inicial | 15/01/2017 |  |
-| Liberação do Produto           | 23/01/2017 |  |
+| Objetivos                      | 30/10/2016 | Concordância dos _stakeholders_ sobre a definição do escopo, estimativas iniciais do cronograma, definições e prioridades para um conjunto inicial de requisitos. |
+| Arquitetura                    | 13/11/2016 | Estabilidade da [[Visão]] e da arquitetura; elementos de maior risco tratados e resolvidos por meio de protótipos e testes de avaliação; iterações da fase de Construção planejadas; ambiente de desenvolvimento implantado e configurado.  |
+| Capacidade Operacional Inicial | 15/01/2017 | Liberação do produto estável e madura o suficiente para ser implantada na comunidade de usuários; todos os casos de uso, regras de negócio, testes, e demais requisitos implementados; manual do usuário desenvolvido. |
+| Liberação do Produto           | 23/01/2017 | Produto pronto; satisfação dos usuários e aceitação do produto; Início do ciclo de vida de melhorias e manutenção. |

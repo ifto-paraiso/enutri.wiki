@@ -144,19 +144,25 @@ Este documento tem por objetivo centralizar o registro de requisitos funcionais,
 
 | Descrição | Referências |
 |-----------|:-----------:|
-| A senha do usuário deverá ter no mínimo 8 dígitos. |  |
+| A senha do usuário deverá ter no mínimo 8 dígitos. | [[UC-01]] |
 
 ### RN-10
 
 | Descrição | Referências |
 |-----------|:-----------:|
-| A senha de acesso do usuário deverá passar por processo de _hash_ antes de ser armazenada no banco de dados. |  |
+| A senha de acesso do usuário deverá passar por processo de _hash_ antes de ser armazenada no banco de dados. | [[UC-01]] |
 
 ### RN-11
 
 | Descrição | Referências |
 |-----------|:-----------:|
-| São informações obrigatórias para o cadastro de usuário: nome, email, senha, endereço, bairro, UF, município e telefone celular. |  |
+| São informações obrigatórias para o cadastro de usuário: nome, email, senha, endereço, bairro, UF, município e telefone celular. | [[UC-01]] |
+
+### RN-12
+
+| Descrição | Referências |
+|-----------|:-----------:|
+| No cadastro e alteração de senha de um usuário, os valores dos campos "Senha" e "Confirmação" de senha devem ser iguais. | [[UC-01]]  |
 
 ## 4. Requisitos Não Funcionais
 

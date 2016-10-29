@@ -55,4 +55,4 @@ Este artefato contém a definição da visão dos _stakeholders_ a respeito do p
 
 ## 4.1. Necessidades e Funcionalidades
 
-As necessidades e funcionalidades são detalhadas no [[Documento de Requisitos|Requisitos]].
+Necessidades e funcionalidades definidas no produto de trabalho [[Documento de Requisitos]].

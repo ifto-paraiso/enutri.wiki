@@ -152,6 +152,12 @@ Este documento tem por objetivo centralizar o registro de requisitos funcionais,
 |-----------|:-----------:|
 | A senha de acesso do usuário deverá passar por processo de _hash_ antes de ser armazenada no banco de dados. |  |
 
+### RN-11
+
+| Descrição | Referências |
+|-----------|:-----------:|
+| São informações obrigatórias para o cadastro de usuário: nome, email, senha, endereço, bairro, UF, município e telefone celular. |  |
+
 ## 4. Requisitos Não Funcionais
 
 ### RNF-01

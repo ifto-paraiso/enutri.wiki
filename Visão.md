@@ -5,13 +5,15 @@
 * 1. [Introdução](#1-introdução)
     * 1.1. [Referências](#11-referências)
 * 2. [Posicionamento](#2-posicionamento)
-    * 2.1. [Definição do Problema](#21-definição-do-problema)
-    * 2.2. [Definição do Produto](#22-definição-do-produto)
+    * 2.1. [Oportunidade](#21-oportunidade)
+    * 2.2. [Definição do Problema](#22-definição-do-problema)
+    * 2.3. [Definição do Produto](#23-definição-do-produto)
 * 3. [_Stakeholders_](#3-stakeholders)
     * 3.1. [Descrição dos _Stakeholders_](#31-descrição-dos-stakeholders)
     * 3.2. [Ambiente do Usuário](#32-ambiente-do-usuário)
 * 4. [Visão do Produto](#4-visão-do-produto)
     * 4.1. [Necessidades e Funcionalidades](#41-necessidades-e-funcionalidades)
+* 5. [Restrições](#5-restrições)
 
 ## 1. Introdução
 

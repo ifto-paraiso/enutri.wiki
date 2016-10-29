@@ -164,6 +164,18 @@ Este documento tem por objetivo centralizar o registro de requisitos funcionais,
 |-----------|:-----------:|
 | No cadastro e alteração de senha de um usuário, os valores dos campos "Senha" e "Confirmação" de senha devem ser iguais. | [[UC-01]]  |
 
+### RN-13
+
+| Descrição | Referências |
+|-----------|:-----------:|
+| O sistema não deve permitir dois usuários diferentes cadastrados com um mesmo endereço de email. | [[UC-01]] |
+
+### RN-14
+
+| Descrição | Referências |
+|-----------|:-----------:|
+| O email do usuário deve ser um endereço de email válido. | [[UC-01]] |
+
 ## 4. Requisitos Não Funcionais
 
 ### RNF-01

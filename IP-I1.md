@@ -17,21 +17,20 @@ Este documento tem por objetivo documentar a primeira iteração da fase de Conc
 
 ### 1.2. Referências
 
-* [[Glossário]];
-* [[Lista de Tarefas]];
-* [[Plano do Projeto]];
-* [[Visão]].
+* [[Glossário]]
+* [[Lista de Tarefas]]
+* [[Plano do Projeto]]
+* [[Visão]]
 
 ## 2. Objetivos de Alto Nível
 
 ## 3. Eventos
 
-| Data       | Descrição |
-|:----------:|-----------|
-| 27/10/2016 | Início da iteração |
-|            | [[Visão]] elaborada |
-|            | [[Plano do Projeto]] elaborado |
-|            |  |
+| Data       | Descrição                      |
+|:----------:|--------------------------------|
+| 27/10/2016 | Início da iteração             |
+| 30/10/2016 | [[Visão]] definida             |
+|            | [[Plano do Projeto]] definido  |
 | (30/10/2016) | Previsão do término da iteração |
 
 ## 4. Tarefas

@@ -28,23 +28,23 @@
 
 ## 3. Casos de Uso
 
-| ID | Nome do Caso de Uso | Referências |
-|----|---------------------|-------------|
-| [[UC-01]] | Gerenciar Usuários |  |
-| [[UC-02]] | Gerenciar Unidades Executoras |  |
-| [[UC-03]] | Gerenciar Nutrientes |  |
-| [[UC-04]] | Gerenciar Exercícios |  |
-| [[UC-05]] | Gerenciar Alimentos |  |
-| [[UC-06]] | Gerenciar Modalidades de Ensino |  |
-| [[UC-07]] | Gerenciar Referências Nutricionais |  |
-| [[UC-08]] | Gerenciar Preparações |  |
-| [[UC-09]] | Gerenciar Processos |  |
-| [[UC-10]] | Gerenciar Cardápios |  |
-| [[UC-11]] | Gerenciar Processos Centralizados |  |
-| [[UC-12]] | Realizar _Login_ |  |
-| [[UC-13]] | Realizar _Logout_ |  |
-| [[UC-14]] | Avaliar Processo |  |
-| [[UC-15]] | Alterar Senha |  |
-| [[UC-16]] | Gerenciar Tipos de Cardápios |  |
+| ID | Nome do Caso de Uso |
+|:--:|---------------------|
+| [[UC-01]] | Gerenciar Usuários |
+| [[UC-02]] | Gerenciar Unidades Executoras | 
+| [[UC-03]] | Gerenciar Nutrientes |
+| [[UC-04]] | Gerenciar Exercícios |
+| [[UC-05]] | Gerenciar Alimentos |
+| [[UC-06]] | Gerenciar Modalidades de Ensino |
+| [[UC-07]] | Gerenciar Referências Nutricionais |
+| [[UC-08]] | Gerenciar Preparações |
+| [[UC-09]] | Gerenciar Processos |
+| [[UC-10]] | Gerenciar Cardápios |
+| [[UC-11]] | Gerenciar Processos Centralizados |
+| [[UC-12]] | Realizar _Login_ |
+| [[UC-13]] | Realizar _Logout_ |
+| [[UC-14]] | Avaliar Processo |
+| [[UC-15]] | Alterar Senha |
+| [[UC-16]] | Gerenciar Tipos de Cardápios |
 
 ## 4. Diagrama de Casos de Uso

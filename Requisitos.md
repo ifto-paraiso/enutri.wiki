@@ -70,19 +70,19 @@ Este documento tem por objetivo centralizar o registro de requisitos funcionais,
 
 | Requisito Funcional | Descrição | Referências |
 |-----------------------------|-----------|:-----------:|
-| Gestão de [[Processos|Glossário#processo]] | O sistema deve permitir o gerenciamento de [[Processos|Glossário#processo]], possibilitando funções de listagem, cadastro, edição e exclusão de [[Processos|Glossário#processo]] ||
+| Gestão de [[Processos|Glossário#processo]] | O sistema deve permitir o gerenciamento de [[Processos|Glossário#processo]], possibilitando ao [[Coordenador de Apoio Escolar|Glossário#coordenador-de-apoio-escolar]] funções de listagem, cadastro, edição e exclusão de [[Processos|Glossário#processo]] | [[RN-07|Requisitos#rn-07]] |
 
 ### RF-10
 
 | Requisito Funcional | Descrição | Referências |
 |-----------------------------|-----------|:-----------:|
-| Gestão de [[Cardápios|Glossário#cardápio]]|  ||
+| Gestão de [[Cardápios|Glossário#cardápio]] | O sistema deve permitir o gerenciamento de [[Cardápios|Glossário#cardápio]] de um [[Processo|Glossário#processo]], possibilitando ao [[Coordenador de Apoio Escolar|Glossário#coordenador-de-apoio-escolar]] funções de listagem, cadastro, edição e exclusão de [[Cardápios|Glossário#cardápio]] de um [[Processo|Glossário#processo]] | [[RN-07|Requisitos#rn-07]]  ||
 
 ### RF-11
 
 | Requisito Funcional | Descrição | Referências |
 |-----------------------------|-----------|:-----------:|
-| [[Centralização de Processos|Glossário#processo-centralizado]] |  ||
+| [[Centralização de Processos|Glossário#processo-centralizado]] | O sistema deve permitir o gerenciamento de [[Processos Centralizados|Glossário#processo-centralizado]], possibilitando ao(à) [[Coordenador(a) da Alimentação Escolar|Glossário#coordenador-da-alimentação-escolar]] funções de listagem, cadastro, edição e exclusão de [[Processos Centralizados|Glossário#processo-centralizado]]. ||
 
 ## 3. Regras de Negócio
 
@@ -121,6 +121,12 @@ Este documento tem por objetivo centralizar o registro de requisitos funcionais,
 | Descrição | Referências |
 |-----------|:-----------:|
 | O sistema deve armazenar a data da última alteração de todos os registros do banco de dados. |  |
+
+### RN-07
+
+| Descrição | Referências |
+|-----------|:-----------:|
+| Os [[Usuários|Glossário#usuário]] com [[lotação|Glossário#lotação]] em alguma [[Unidade Executora|Glossário#unidade-executora]] só poderão gerenciar os [[Processos|Glossário#processo]] das [[Unidades Executoras|Glossário#unidade-executora]] nas quais estiver lotado. |  |
 
 ## 4. Requisitos Não Funcionais
 

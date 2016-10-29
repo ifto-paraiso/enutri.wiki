@@ -20,13 +20,19 @@ Papel responsável por definir a arquitetura do software, incluindo a tomada das
 
 ### Atendimento
 
+Data em que é servido um cardápio.
+
 ### Ator
 
-Data em que é servido um cardápio.
+
 
 ### Autenticação
 
+Processo de verificação das credenciais de um usuário (email e senha).
+
 ### Autorização
+
+Processo de checagem da permissão de um usuário autenticado para utilizar alguma função específica dentro do sistema.
 
 ## B
 
@@ -39,6 +45,8 @@ Data em que é servido um cardápio.
 ### Caso de Uso
 
 ### Controle de Acesso
+
+No contexto deste projeto, o mesmo que [Autorização](#autorização).
 
 ### Coordenador da Alimentação Escolar
 
@@ -108,9 +116,13 @@ No contexto deste projeto, o mesmo que [Alimento](#alimento).
 
 ### Identificação
 
+Processo em que o usuário apresenta as credenciais (email e senha) para acessar o sistema.
+
 ### Implementação
 
 ### Ingrediente
+
+Alimento que compõe um [Cardápio](#cardápio) ou [Preparação](#preparação).
 
 ### Integração
 

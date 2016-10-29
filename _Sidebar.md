@@ -2,7 +2,7 @@
 
 * **Gestão do Projeto**
     * [[Plano do Projeto]]
-    * [[Lista de Tarefas]]
+    * [Lista de Tarefas](https://github.com/renatouchoa/enutri/projects/5)
     * [[Cronograma]]
 * **Requisitos**
     * [[Visão]]

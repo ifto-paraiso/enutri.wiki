@@ -31,14 +31,14 @@ Este artefato contém a definição da visão dos _stakeholders_ a respeito do p
 
 O desenvolvimento do Enutri atende à demanda por softwares livres que auxiliem a gestão da alimentação escolar de pequenos municípios.
 
-### 2.1. Definição do Problema
+### 2.2. Definição do Problema
 
 * **Problema:** Ausência de mecanismos eficientes de gestão do processo de planejamento da alimentação escolar.
 * **Quem é afetado:** Todos os envolvidos na gestão do [[PNAE|Glossário#pnae]] no âmbito municipal de Paraíso do Tocantins (coordenadores, nutricionistas e técnicos administrativos).
 * **Impacto:** Controle nutricional da alimentação escolar e [[porcionamento|Glossário#porcionamento]] ineficientes; alta frequência de erros humanos em cálculos; fragmentação de informações.
 * **A solução deve:** Gerenciar as informações dos processos e cardápios de todas as [[Unidades Executoras|Glossário#unidade-executora]] da rede municipal de ensino; fornecer relatórios precisos e detalhados das informações nutricionais dos cardápios servidos.
 
-### 2.2. Definição do Produto
+### 2.3. Definição do Produto
 
 * **Para** gestores e colaboradores envolvidos na gestão do [[PNAE|Glossário#pnae]] em âmbito municipal de Paraíso do Tocantins
 * **Que** buscam eficiência nos processos de gestão da alimentação escolar

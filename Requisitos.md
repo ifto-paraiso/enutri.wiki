@@ -189,3 +189,9 @@ Este documento tem por objetivo centralizar o registro de requisitos funcionais,
 | Categoria       | Descrição   | Referências |
 |:---------------:|-------------|:-----------:|
 | Restrição | O servidor do sistema deve operar em sistema operacional Linux.  |  |
+
+### RNF-07
+
+| Categoria       | Descrição   | Referências |
+|:---------------:|-------------|:-----------:|
+| Usabilidade | Para prevenir erros do usuário, o sistema deve solicitar que uma senha seja digitada duas vezes em dois campos separados no ato da alteração de senha ou cadastro de um novo usuário.  |  |

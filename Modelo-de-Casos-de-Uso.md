@@ -48,3 +48,5 @@
 | [[UC-16]] | Gerenciar Tipos de Cardápios |
 
 ## 4. Diagrama de Casos de Uso
+
+![Diagrama de Casos de Uso](https://github.com/renatouchoa/enutri/blob/artefatos/diagramas/uc.png)

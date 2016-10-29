@@ -218,4 +218,4 @@ Este documento tem por objetivo centralizar o registro de requisitos funcionais,
 
 | Categoria       | Descrição   | Referências |
 |:---------------:|-------------|:-----------:|
-| Usabilidade | As mensagens apresentadas pelo sistema devem possuir uma redação simples e clara que, ao invés de intimidar o usuário com um alerta ou erro, indique uma saída construtiva ou possível solução para algum problema.   |  |
+| Usabilidade | As mensagens apresentadas pelo sistema devem possuir uma redação simples e clara que, ao invés de intimidar o usuário com um alerta ou erro, indique uma saída construtiva ou possível solução para algum problema.   | [[UC-01]] |

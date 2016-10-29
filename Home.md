@@ -5,6 +5,7 @@
 ## Usuários
 
 * [[Instalação]]
+* [[Atualização]]
 * [[Manual do Usuário]]
 
 ## Colaboradores do projeto

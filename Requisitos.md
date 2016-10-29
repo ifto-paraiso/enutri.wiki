@@ -237,3 +237,9 @@ Este documento tem por objetivo centralizar o registro de requisitos funcionais,
 | Categoria       | Descrição   | Referências |
 |:---------------:|-------------|:-----------:|
 | Usabilidade | As mensagens apresentadas pelo sistema devem possuir uma redação simples e clara que, ao invés de intimidar o usuário com um alerta ou erro, indique uma saída construtiva ou possível solução para algum problema.   | [[UC-01]] |
+
+### RNF-10
+
+| Categoria       | Descrição   | Referências |
+|:---------------:|-------------|:-----------:|
+| Restrição | Devido à improbabilidade de ocorrência, o cadastro ou alteração das informações das Unidades Federativas deve ser feito diretamente no banco de dados, sem necessidade de existir funcionalidade específica no sistema para essa finalidade.   |  |

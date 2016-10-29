@@ -207,3 +207,15 @@ Este documento tem por objetivo centralizar o registro de requisitos funcionais,
 | Categoria       | Descrição   | Referências |
 |:---------------:|-------------|:-----------:|
 | Usabilidade | Para prevenir erros do usuário, o sistema deve solicitar que uma senha seja digitada duas vezes em dois campos separados no ato da alteração de senha ou cadastro de um novo usuário.  |  |
+
+### RNF-08
+
+| Categoria       | Descrição   | Referências |
+|:---------------:|-------------|:-----------:|
+| Usabilidade | As mensagens apresentadas pelo sistema devem ser classificadas nos tipos: informativa; alerta; erro; sucesso;  |  |
+
+### RNF-09
+
+| Categoria       | Descrição   | Referências |
+|:---------------:|-------------|:-----------:|
+| Usabilidade | As mensagens apresentadas pelo sistema devem possuir uma redação simples e clara que, ao invés de intimidar o usuário com um alerta ou erro, indique uma saída construtiva ou possível solução para algum problema.   |  |

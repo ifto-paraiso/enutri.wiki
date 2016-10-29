@@ -212,7 +212,7 @@ Este documento tem por objetivo centralizar o registro de requisitos funcionais,
 
 | Categoria       | Descrição   | Referências |
 |:---------------:|-------------|:-----------:|
-| Usabilidade | As mensagens apresentadas pelo sistema devem ser classificadas nos tipos: informativa; alerta; erro; sucesso;  |  |
+| Usabilidade | As mensagens apresentadas pelo sistema devem ser classificadas nos tipos: sucesso, erro, alerta, ou informativa.  |  |
 
 ### RNF-09
 

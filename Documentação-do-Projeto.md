@@ -6,8 +6,6 @@ Esta página relaciona os produtos de trabalho produzidos no desenvolvimento do 
 
 * **[[Plano do Projeto]]** - Este artefato define os parâmetros para o acompanhamento do progresso do projeto e especifica os objetivos de alto nível das iterações e seus marcos. Descreve também como o projeto está organizado e quais papéis estão atribuídos a quem.
 * **[Lista de Tarefas](https://github.com/renatouchoa/enutri/projects/5)** - Este artefato contém uma lista de todo trabalho agendado para ser feito dentro do projeto, bem como o trabalho proposto que pode afetar o produto neste ou em projetos futuros.
-* **[[Cronograma]]** -
-* **[[Plano de Iteração]]** - 
 
 ## Requisitos
 

@@ -176,6 +176,12 @@ Este documento tem por objetivo centralizar o registro de requisitos funcionais,
 |-----------|:-----------:|
 | O email do usuário deve ser um endereço de email válido. | [[UC-01]] |
 
+### RN-15
+
+| Descrição | Referências |
+|-----------|:-----------:|
+| Um usuário não pode possuir duas lotações na mesma Unidade Executora. | [[UC-01]] |
+
 ## 4. Requisitos Não Funcionais
 
 ### RNF-01

@@ -182,6 +182,10 @@ Acrônimo do [Programa Nacional da Alimentação Escolar](#programa-nacional-da-
 
 ## S
 
+### Status de Caso de Uso
+
+Os casos de uso podem assumir os seguintes status: identificado, especificado, projetado, implementado, ou descartado.
+
 ### _Stakeholder_
 
 Este papel representa os grupos de interesse cujas necessidades devem ser atendidas pelo projeto. É um papel que deve ser executado por qualquer pessoa que é, ou será, afetada materialmente pelo resultado do projeto. (Consultar o produto de trabalho [[Plano do Projeto|Plano do Projeto#papeis]]).

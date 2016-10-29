@@ -70,13 +70,13 @@ Este documento tem por objetivo centralizar o registro de requisitos funcionais,
 
 | Requisito Funcional | Descrição | Referências |
 |-----------------------------|-----------|:-----------:|
-| Gestão de [[Processos|Glossário#processo]] | O sistema deve permitir o gerenciamento de [[Processos|Glossário#processo]], possibilitando ao [[Coordenador de Apoio Escolar|Glossário#coordenador-de-apoio-escolar]] funções de listagem, cadastro, edição e exclusão de [[Processos|Glossário#processo]] | [[RN-07|Requisitos#rn-07]] |
+| Gestão de [[Processos|Glossário#processo]] | O sistema deve permitir o gerenciamento de [[Processos|Glossário#processo]], possibilitando ao [[Coordenador de Apoio Escolar|Glossário#coordenador-de-apoio-escolar]] funções de listagem, cadastro, edição e exclusão de [[Processos|Glossário#processo]] | [RN-07](#rn-07) |
 
 ### RF-10
 
 | Requisito Funcional | Descrição | Referências |
 |-----------------------------|-----------|:-----------:|
-| Gestão de [[Cardápios|Glossário#cardápio]] | O sistema deve permitir o gerenciamento de [[Cardápios|Glossário#cardápio]] de um [[Processo|Glossário#processo]], possibilitando ao [[Coordenador de Apoio Escolar|Glossário#coordenador-de-apoio-escolar]] funções de listagem, cadastro, edição e exclusão de [[Cardápios|Glossário#cardápio]] de um [[Processo|Glossário#processo]] | [[RN-07|Requisitos#rn-07]]  ||
+| Gestão de [[Cardápios|Glossário#cardápio]] | O sistema deve permitir o gerenciamento de [[Cardápios|Glossário#cardápio]] de um [[Processo|Glossário#processo]], possibilitando ao [[Coordenador de Apoio Escolar|Glossário#coordenador-de-apoio-escolar]] funções de listagem, cadastro, edição e exclusão de [[Cardápios|Glossário#cardápio]] de um [[Processo|Glossário#processo]] | [RN-07](#rn-07)  ||
 
 ### RF-11
 
@@ -128,6 +128,24 @@ Este documento tem por objetivo centralizar o registro de requisitos funcionais,
 |-----------|:-----------:|
 | Os [[Usuários|Glossário#usuário]] com [[lotação|Glossário#lotação]] em alguma [[Unidade Executora|Glossário#unidade-executora]] só poderão gerenciar os [[Processos|Glossário#processo]] das [[Unidades Executoras|Glossário#unidade-executora]] nas quais estiver lotado. |  |
 
+### RN-08
+
+| Descrição | Referências |
+|-----------|:-----------:|
+| Cada usuário só poderá a própria senha de acesso. Não deve ser permitido a nenhum usuário alterar a senha de outro usuário. |  |
+
+### RN-09
+
+| Descrição | Referências |
+|-----------|:-----------:|
+| A senha do usuário deverá ter no mínimo 8 dígitos. |  |
+
+### RN-10
+
+| Descrição | Referências |
+|-----------|:-----------:|
+| A senha de acesso do usuário deverá passar por processo de _hash_ antes de ser armazenada no banco de dados. |  |
+
 ## 4. Requisitos Não Funcionais
 
 ### RNF-01
@@ -140,7 +158,7 @@ Este documento tem por objetivo centralizar o registro de requisitos funcionais,
 
 | Categoria       | Descrição   | Referências |
 |:---------------:|-------------|:-----------:|
-| Usabilidade | As telas do sistema devem possuir consistência visual. |  |
+| Usabilidade | As telas do sistema devem possuir consistência visual. Os elementos visuais com mesmo significado e/ou comportamento devem ter ícones, tamanho, posições, cores e outras características visuais semelhantes em todas as telas. |  |
 
 ### RNF-03
 

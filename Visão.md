@@ -81,3 +81,4 @@ O trabalho atualmente é realizado com auxílio de computadores com sistema oper
 ## 5. Restrições
 
 1. O sistema inicialmente não atenderá aos processos de licitação, execução (entrega de alimentos, controle de estoque e atendimento) e prestação de contas da alimentação escolar;
+1. O projeto não abordará os ciclos posteriores de manutenção e melhorias.

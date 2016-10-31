@@ -96,13 +96,13 @@ Este documento tem por objetivo centralizar o registro de requisitos funcionais,
 
 | Descrição | Referências |
 |-----------|:-----------:|
-| Os usuários devem estar autenticados para utilizarem as funcionalidades do sistema. ||
+| Os usuários devem estar autenticados para utilizarem as funcionalidades do sistema. | [[UC-01]] |
 
 ### RN-02
 
 | Descrição | Referências |
 |-----------|:-----------:|
-| O sistema deve conceder acesso de um usuário a uma funcionalidade específica apenas se o usuário em questão estar relacionado a um grupo de usuários com permissão para utilizar essa funcionalidade. ||
+| O sistema deve conceder acesso de um usuário a uma funcionalidade específica apenas se o usuário em questão estar relacionado a um grupo de usuários com permissão para utilizar essa funcionalidade. | [[UC-01]] |
 
 ### RN-03
 
@@ -120,7 +120,7 @@ Este documento tem por objetivo centralizar o registro de requisitos funcionais,
 
 | Descrição | Referências |
 |-----------|:-----------:|
-| Todos os registros armazenados no banco de dados devem conter suas respectivas datas de cadastro. |  |
+| Todos os registros armazenados no banco de dados devem conter suas respectivas datas de cadastro. | [[UC-01]] |
 
 ### RN-06
 

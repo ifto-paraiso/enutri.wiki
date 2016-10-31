@@ -38,107 +38,23 @@ Relação de todos os requisitos funcionais. O ID está em forma de link para a 
 
 ## 3. Regras de Negócio
 
-| ID | Descrição sucinta |
+| Regra de Negócio | Descrição |
 |:---:|---|
-| [[RN-01]] |  |
-| [[RN-02]] |  |
-| [[RN-03]] |  |
-| [[RN-04]] |  |
-| [[RN-05]] |  |
-| [[RN-06]] |  |
-| [[RN-07]] |  |
-| [[RN-08]] |  |
-| [[RN-09]] |  |
-| [[RN-10]] |  |
-| [[RN-11]] |  |
-| [[RN-12]] |  |
-| [[RN-13]] |  |
-| [[RN-14]] |  |
-| [[RN-15]] |  |
-
-### RN-03
-
-| Descrição | Referências |
-|-----------|:-----------:|
-| O sistema deve impedir a emissão de [[Previsão de Aquisição|Glossário#previsão-de-aquisição]] de [[Processos|Glossário#processo]] rejeitados pelo(a) [[Nutricionista|Glossário#nutricionista]]. ||
-
-### RN-04
-
-| Descrição | Referências |
-|-----------|:-----------:|
-| Sempre que houver qualquer alteração em qualquer cardápio, o processo ao qual ele pertence deve receber o status de "Aguardando Avaliação". ||
-
-### RN-05
-
-| Descrição | Referências |
-|-----------|:-----------:|
-| Todos os registros armazenados no banco de dados devem conter suas respectivas datas de cadastro. | [[UC-01]] |
-
-### RN-06
-
-| Descrição | Referências |
-|-----------|:-----------:|
-| O sistema deve armazenar a data da última alteração de todos os registros do banco de dados. |  |
-
-### RN-07
-
-| Descrição | Referências |
-|-----------|:-----------:|
-| Os [[Usuários|Glossário#usuário]] com [[lotação|Glossário#lotação]] em alguma [[Unidade Executora|Glossário#unidade-executora]] só poderão gerenciar os [[Processos|Glossário#processo]] das [[Unidades Executoras|Glossário#unidade-executora]] nas quais estiver lotado. |  |
-
-### RN-08
-
-| Descrição | Referências |
-|-----------|:-----------:|
-| Cada usuário só poderá a própria senha de acesso. Não deve ser permitido a nenhum usuário alterar a senha de outro usuário. |  |
-
-### RN-09
-
-| Descrição | Referências |
-|-----------|:-----------:|
-| A senha do usuário deverá ter no mínimo 8 dígitos. | [[UC-01]] |
-
-### RN-10
-
-| Descrição | Referências |
-|-----------|:-----------:|
-| A senha de acesso do usuário deverá passar por processo de _hash_ antes de ser armazenada no banco de dados. | [[UC-01]] |
-
-### RN-11
-
-| Descrição | Referências |
-|-----------|:-----------:|
-| São informações obrigatórias para o cadastro de usuário: nome, email, senha, endereço, bairro, UF, município e telefone celular. | [[UC-01]] |
-
-### RN-12
-
-| Descrição | Referências |
-|-----------|:-----------:|
-| No cadastro e alteração de senha de um usuário, os valores dos campos "Senha" e "Confirmação" de senha devem ser iguais. | [[UC-01]]  |
-
-### RN-13
-
-| Descrição | Referências |
-|-----------|:-----------:|
-| O sistema não deve permitir dois usuários diferentes cadastrados com um mesmo endereço de email. | [[UC-01]] |
-
-### RN-14
-
-| Descrição | Referências |
-|-----------|:-----------:|
-| O email do usuário deve ser um endereço de email válido. | [[UC-01]] |
-
-### RN-15
-
-| Descrição | Referências |
-|-----------|:-----------:|
-| Um usuário não pode possuir duas lotações na mesma Unidade Executora. | [[UC-01]] |
-
-### RN-15
-
-| Descrição | Referências |
-|-----------|:-----------:|
-| Um usuário não pode possuir duas lotações na mesma Unidade Executora. | [[UC-01]] |
+| [[RN-01]] | Ao solicitar a utilização de uma funcionalidade, o sistema deve conceder permissão apenas se o usuário estiver autenticado e pertencer a um grupo de usuários com permissão para utilizar essa funcionalidade. |
+| [[RN-02]] | O sistema deve impedir a emissão de [[Previsão de Aquisição|Glossário#previsão-de-aquisição]] de [[Processos|Glossário#processo]] rejeitados pelo(a) [[Nutricionista|Glossário#nutricionista]]. |
+| [[RN-03]] | Sempre que houver qualquer alteração em qualquer cardápio, o processo ao qual ele pertence deve receber o status de "Aguardando Avaliação". |
+| [[RN-04]] | Todos os registros armazenados no banco de dados devem conter suas respectivas datas de cadastro. |
+| [[RN-05]] | O sistema deve armazenar a data da última alteração de todos os registros do banco de dados. |
+| [[RN-06]] | Os [[Usuários|Glossário#usuário]] com [[lotação|Glossário#lotação]] em alguma [[Unidade Executora|Glossário#unidade-executora]] só poderão gerenciar os [[Processos|Glossário#processo]] das [[Unidades Executoras|Glossário#unidade-executora]] nas quais estiver lotado. |
+| [[RN-07]] | Cada usuário só poderá a própria senha de acesso. Não deve ser permitido a nenhum usuário alterar a senha de outro usuário. |
+| [[RN-08]] | A senha do usuário deverá ter no mínimo 8 dígitos. |
+| [[RN-09]] | A senha de acesso do usuário deverá passar por processo de _hash_ antes de ser armazenada no banco de dados. |
+| [[RN-10]] | São informações obrigatórias para o cadastro de usuário: nome, email, senha, endereço, bairro, UF, município e telefone celular. |
+| [[RN-11]] | No cadastro e alteração de senha de um usuário, os valores dos campos "Senha" e "Confirmação" de senha devem ser iguais. |
+| [[RN-12]] | O sistema não deve permitir dois usuários diferentes cadastrados com um mesmo endereço de email. |
+| [[RN-13]] | O email do usuário deve ser um endereço de email válido.  |
+| [[RN-14]] | Um usuário não pode possuir duas lotações na mesma Unidade Executora. |
+| [[RN-15]] | Um usuário não pode possuir duas lotações na mesma Unidade Executora. |
 
 ## 4. Requisitos Não Funcionais
 

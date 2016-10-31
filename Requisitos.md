@@ -27,23 +27,11 @@ Este documento tem por objetivo centralizar o registro de requisitos funcionais,
 | [[RF-05]] | Gestão de [[Alimentos|Glossário#alimento]] |
 | [[RF-06]] | Gestão de [[Modalidades de Ensino|Glossário#modalidade-de-ensino]] |
 | [[RF-07]] | Gestão de [[Referências Nutricionais|Glossário#referência-nutricional]] |
-| [[RF-08]] |  |
+| [[RF-08]] | Gestão de [[Preparações|Glossário#preparação]] |
 | [[RF-09]] |  |
 | [[RF-10]] |  |
 | [[RF-11]] |  |
 | [[RF-12]] |  |
-
-### RF-07
-
-| Requisito Funcional | Descrição | Referências |
-|-----------------------------|-----------|:-----------:|
-| | O sistema deve permitir o gerenciamento de [[Referências Nutricionais|Glossário#referência-nutricional]], possibilitando funções de listagem, cadastro, edição e exclusão de [[Referências|Glossário#referência-nutricionais]] e dos [[Nutrientes|Glossário#nutriente]] que as compõem. ||
-
-### RF-08
-
-| Requisito Funcional | Descrição | Referências |
-|-----------------------------|-----------|:-----------:|
-| Gestão de [[Preparações|Glossário#preparação]] | O sistema deve permitir o gerenciamento de [[Preparações|Glossário#preparação]], possibilitando funções de listagem, cadastro, edição e exclusão de [[Preparações|Glossário#preparação]] e dos [[Nutrientes|Glossário#nutriente]] que as compõem. ||
 
 ### RF-09
 

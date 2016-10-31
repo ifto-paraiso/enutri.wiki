@@ -24,3 +24,4 @@
 * **Requisitos**
     * [[Caso de Uso|Template: Caso de Uso]]
     * [[Caso de Teste|Template: Caso de Teste]]
+    * [[Requisito Funcional|Template: Requisito Funcional]]

@@ -71,4 +71,3 @@ Relação de todos os requisitos funcionais. O ID está em forma de link para a 
 | [[RNF-09]] | Usabilidade | As mensagens apresentadas pelo sistema devem possuir uma redação simples e clara que, ao invés de intimidar o usuário com um alerta ou erro, indique uma saída construtiva ou possível solução para algum problema. |
 | [[RNF-10]] | Restrição  | Devido à improbabilidade de ocorrência, o cadastro ou alteração das informações das Unidades Federativas deve ser feito diretamente no banco de dados, sem necessidade de existir funcionalidade específica no sistema para essa finalidade.  |
 | [[RNF-11]] | Usabilidade | Toda funcionalidade de edição de dados (p. ex. cadastro e edição) deve possuir uma opção para cancelar a operação. |
-| [[RNF-]] |  |  |

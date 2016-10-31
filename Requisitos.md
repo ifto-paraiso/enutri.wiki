@@ -58,68 +58,16 @@ Relação de todos os requisitos funcionais. O ID está em forma de link para a 
 
 ## 4. Requisitos Não Funcionais
 
-### RNF-01
-
-| Categoria       | Descrição   | Referências |
-|:---------------:|-------------|:-----------:|
-| Usabilidade | O sistema deve possuir uma interface com o usuário intuitiva. Os usuários deverão ser capazes de operar plenamente todas as funcionalidades em no máximo 1 (um) dia de treinamento.  |  |
-
-### RNF-02
-
-| Categoria       | Descrição   | Referências |
-|:---------------:|-------------|:-----------:|
-| Usabilidade | As telas do sistema devem possuir consistência visual. Os elementos visuais com mesmo significado e/ou comportamento devem ter ícones, tamanho, posições, cores e outras características visuais semelhantes em todas as telas. |  |
-
-### RNF-03
-
-| Categoria       | Descrição   | Referências |
-|:---------------:|-------------|:-----------:|
-| Usabilidade | Qualquer funcionalidade do sistema deve estar disponível em no máximo três passos (cliques) do usuário.  |  |
-
-### RNF-04
-
-| Categoria       | Descrição   | Referências |
-|:---------------:|-------------|:-----------:|
-| Desempenho | As respostas das [[requisições|Glossário#requisição-http]] dos usuários deverão ser entregues em no máximo 4 (quatro) segundos.  |  |
-
-### RNF-05
-
-| Categoria       | Descrição   | Referências |
-|:---------------:|-------------|:-----------:|
-| Suportabilidade | O sistema deve ter característica modular, de forma a facilitar o acréscimo de novas funcionalidades no futuro.  |  |
-
-### RNF-06
-
-| Categoria       | Descrição   | Referências |
-|:---------------:|-------------|:-----------:|
-| Restrição | O servidor do sistema deve operar em sistema operacional Linux.  |  |
-
-### RNF-07
-
-| Categoria       | Descrição   | Referências |
-|:---------------:|-------------|:-----------:|
-| Usabilidade | Para prevenir erros do usuário, o sistema deve solicitar que uma senha seja digitada duas vezes em dois campos separados no ato da alteração de senha ou cadastro de um novo usuário.  | [[UC-01]] |
-
-### RNF-08
-
-| Categoria       | Descrição   | Referências |
-|:---------------:|-------------|:-----------:|
-| Usabilidade | As mensagens apresentadas pelo sistema devem ser classificadas nos tipos: sucesso, erro, alerta, ou informativa.  |  |
-
-### RNF-09
-
-| Categoria       | Descrição   | Referências |
-|:---------------:|-------------|:-----------:|
-| Usabilidade | As mensagens apresentadas pelo sistema devem possuir uma redação simples e clara que, ao invés de intimidar o usuário com um alerta ou erro, indique uma saída construtiva ou possível solução para algum problema.   | [[UC-01]] |
-
-### RNF-10
-
-| Categoria       | Descrição   | Referências |
-|:---------------:|-------------|:-----------:|
-| Restrição | Devido à improbabilidade de ocorrência, o cadastro ou alteração das informações das Unidades Federativas deve ser feito diretamente no banco de dados, sem necessidade de existir funcionalidade específica no sistema para essa finalidade.   |  |
-
-### RNF-11
-
-| Categoria       | Descrição   | Referências |
-|:---------------:|-------------|:-----------:|
-| Usabilidade | Toda funcionalidade de edição de dados (p. ex. cadastro e edição) deve possuir uma opção para cancelar a operação.  | [[UC-01]] |
+| Requisito Não Funcional | Categoria | Descrição |
+| [[RNF-01]] | Usabilidade | O sistema deve possuir uma interface com o usuário intuitiva. Os usuários deverão ser capazes de operar plenamente todas as funcionalidades em no máximo 1 (um) dia de treinamento. |
+| [[RNF-02]] | Usabilidade | As telas do sistema devem possuir consistência visual. Os elementos visuais com mesmo significado e/ou comportamento devem ter ícones, tamanho, posições, cores e outras características visuais semelhantes em todas as telas. |
+| [[RNF-03]] | Usabilidade | Qualquer funcionalidade do sistema deve estar disponível em no máximo três passos (cliques) do usuário. |
+| [[RNF-04]] | Desempenho  | As respostas das [[requisições|Glossário#requisição-http]] dos usuários deverão ser entregues em no máximo 4 (quatro) segundos.  |
+| [[RNF-05]] | Suportabilidade  | O sistema deve ter característica modular, de forma a facilitar o acréscimo de novas funcionalidades no futuro. |
+| [[RNF-06]] | Restrição  | O servidor do sistema deve operar em sistema operacional Linux. |
+| [[RNF-07]] | Usabilidade | Para prevenir erros do usuário, o sistema deve solicitar que uma senha seja digitada duas vezes em dois campos separados no ato da alteração de senha ou cadastro de um novo usuário. |
+| [[RNF-08]] | Usabilidade | As mensagens apresentadas pelo sistema devem ser classificadas nos tipos: sucesso, erro, alerta, ou informativa. |
+| [[RNF-09]] | Usabilidade | As mensagens apresentadas pelo sistema devem possuir uma redação simples e clara que, ao invés de intimidar o usuário com um alerta ou erro, indique uma saída construtiva ou possível solução para algum problema. |
+| [[RNF-10]] | Restrição  | Devido à improbabilidade de ocorrência, o cadastro ou alteração das informações das Unidades Federativas deve ser feito diretamente no banco de dados, sem necessidade de existir funcionalidade específica no sistema para essa finalidade.  |
+| [[RNF-11]] | Usabilidade | Toda funcionalidade de edição de dados (p. ex. cadastro e edição) deve possuir uma opção para cancelar a operação. |
+| [[RNF-]] |  |  |

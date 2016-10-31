@@ -248,4 +248,4 @@ Este documento tem por objetivo centralizar o registro de requisitos funcionais,
 
 | Categoria       | Descrição   | Referências |
 |:---------------:|-------------|:-----------:|
-| Usabilidade | Toda funcionalidade de edição de informações deve possuir uma opção para cancelar a operação.  | [[UC-01]] |
+| Usabilidade | Toda funcionalidade de edição de dados (p. ex. cadastro e edição) deve possuir uma opção para cancelar a operação.  | [[UC-01]] |

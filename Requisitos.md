@@ -18,6 +18,8 @@ Este documento tem por objetivo centralizar o registro de requisitos funcionais,
 
 ## 2. Requisitos Funcionais
 
+Relação de todos os requisitos funcionais. O ID está em forma de link para a página com detalhes de cada requisito, incluindo os seus respectivos casos de uso.
+
 | ID | Descrição |
 |:---:|----------|
 | [[RF-01]] | Gestão de [[Usuários|Glossário#usuário]] |

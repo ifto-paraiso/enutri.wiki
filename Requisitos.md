@@ -243,3 +243,9 @@ Este documento tem por objetivo centralizar o registro de requisitos funcionais,
 | Categoria       | Descrição   | Referências |
 |:---------------:|-------------|:-----------:|
 | Restrição | Devido à improbabilidade de ocorrência, o cadastro ou alteração das informações das Unidades Federativas deve ser feito diretamente no banco de dados, sem necessidade de existir funcionalidade específica no sistema para essa finalidade.   |  |
+
+### RNF-11
+
+| Categoria       | Descrição   | Referências |
+|:---------------:|-------------|:-----------:|
+| Usabilidade | Toda funcionalidade de edição de informações deve possuir uma opção para cancelar a operação.  | [[UC-01]] |

@@ -18,17 +18,26 @@ Este documento tem por objetivo centralizar o registro de requisitos funcionais,
 
 ## 2. Requisitos Funcionais
 
-### RF-01
-
-| Requisito Funcional | Descrição | Referências |
-|-----------------------------|-----------|:-----------:|
-| Gestão de [[Usuários|Glossário#usuário]] | O sistema deve permitir o gerenciamento das [[Unidades Executoras|Glossário#unidade-executora]], possibilitando funções de listagem, cadastro, edição e exclusão de [[Usuários|Glossário#usuário]]. ||
+| ID | Descrição |
+|:---:|----------|
+| [[RF-01]] | Gestão de [[Usuários|Glossário#usuário]] |
+| [[RF-02]] | Gestão de [[Unidades Executoras|Glossário#unidade-executora]] |
+| [[RF-03]] |  |
+| [[RF-04]] |  |
+| [[RF-05]] |  |
+| [[RF-06]] |  |
+| [[RF-07]] |  |
+| [[RF-08]] |  |
+| [[RF-09]] |  |
+| [[RF-10]] |  |
+| [[RF-11]] |  |
+| [[RF-12]] |  |
 
 ### RF-02
 
 | Requisito Funcional | Descrição | Referências |
 |-----------------------------|-----------|:-----------:|
-| Gestão de [[Unidades Executoras|Glossário#unidade-executora]] | O sistema deve permitir o gerenciamento de [[Unidades Executoras|Glossário#unidade-executora]], possibilitando funções de listagem, cadastro, edição e exclusão de [[Unidades Executoras|Glossário#unidade-executora]]. ||
+|  | O sistema deve permitir o gerenciamento de [[Unidades Executoras|Glossário#unidade-executora]], possibilitando funções de listagem, cadastro, edição e exclusão de [[Unidades Executoras|Glossário#unidade-executora]]. ||
 
 ### RF-03
 
@@ -175,6 +184,12 @@ Este documento tem por objetivo centralizar o registro de requisitos funcionais,
 | Descrição | Referências |
 |-----------|:-----------:|
 | O email do usuário deve ser um endereço de email válido. | [[UC-01]] |
+
+### RN-15
+
+| Descrição | Referências |
+|-----------|:-----------:|
+| Um usuário não pode possuir duas lotações na mesma Unidade Executora. | [[UC-01]] |
 
 ### RN-15
 

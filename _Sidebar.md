@@ -25,3 +25,5 @@
     * [[Caso de Uso|Template: Caso de Uso]]
     * [[Caso de Teste|Template: Caso de Teste]]
     * [[Requisito Funcional|Template: Requisito Funcional]]
+    * [[Regra de Negócio|Template: Regra de Negócio]]
+    * [[Requisito Não Funcional|Template: Requisito Não Funcional]]

@@ -34,20 +34,12 @@ Relação de todos os requisitos funcionais. O ID está em forma de link para a 
 | [[RF-10]] | Gestão de [[Cardápios|Glossário#cardápio]] |
 | [[RF-11]] | [[Centralização de Processos|Glossário#processo-centralizado]] |
 | [[RF-12]] | Gestão de [[Tipos de Cardápios|Glossário#tipo-de-cardápio]] |
+| [[RF-13]] | Autenticação de Usuários |
 
 ## 3. Regras de Negócio
 
-### RN-01
-
-| Descrição | Referências |
-|-----------|:-----------:|
-| Os usuários devem estar autenticados para utilizarem as funcionalidades do sistema. | [[UC-01]] |
-
-### RN-02
-
-| Descrição | Referências |
-|-----------|:-----------:|
-| O sistema deve conceder acesso de um usuário a uma funcionalidade específica apenas se o usuário em questão estar relacionado a um grupo de usuários com permissão para utilizar essa funcionalidade. | [[UC-01]] |
+* [[RN-01]]
+* [[RN-01]]
 
 ### RN-03
 

@@ -28,22 +28,10 @@ Este documento tem por objetivo centralizar o registro de requisitos funcionais,
 | [[RF-06]] | Gestão de [[Modalidades de Ensino|Glossário#modalidade-de-ensino]] |
 | [[RF-07]] | Gestão de [[Referências Nutricionais|Glossário#referência-nutricional]] |
 | [[RF-08]] | Gestão de [[Preparações|Glossário#preparação]] |
-| [[RF-09]] |  |
-| [[RF-10]] |  |
+| [[RF-09]] | Gestão de [[Processos|Glossário#processo]] |
+| [[RF-10]] | Gestão de [[Cardápios|Glossário#cardápio]] |
 | [[RF-11]] |  |
 | [[RF-12]] |  |
-
-### RF-09
-
-| Requisito Funcional | Descrição | Referências |
-|-----------------------------|-----------|:-----------:|
-| Gestão de [[Processos|Glossário#processo]] | O sistema deve permitir o gerenciamento de [[Processos|Glossário#processo]], possibilitando funções de listagem, cadastro, edição e exclusão de [[Processos|Glossário#processo]] | [RN-07](#rn-07) |
-
-### RF-10
-
-| Requisito Funcional | Descrição | Referências |
-|-----------------------------|-----------|:-----------:|
-| Gestão de [[Cardápios|Glossário#cardápio]] | O sistema deve permitir o gerenciamento de [[Cardápios|Glossário#cardápio]] de um [[Processo|Glossário#processo]], possibilitando funções de listagem, cadastro, edição e exclusão de [[Cardápios|Glossário#cardápio]] de um [[Processo|Glossário#processo]] | [RN-07](#rn-07)  ||
 
 ### RF-11
 

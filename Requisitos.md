@@ -224,7 +224,7 @@ Este documento tem por objetivo centralizar o registro de requisitos funcionais,
 
 | Categoria       | Descrição   | Referências |
 |:---------------:|-------------|:-----------:|
-| Usabilidade | Para prevenir erros do usuário, o sistema deve solicitar que uma senha seja digitada duas vezes em dois campos separados no ato da alteração de senha ou cadastro de um novo usuário.  |  |
+| Usabilidade | Para prevenir erros do usuário, o sistema deve solicitar que uma senha seja digitada duas vezes em dois campos separados no ato da alteração de senha ou cadastro de um novo usuário.  | [[UC-01]] |
 
 ### RNF-08
 

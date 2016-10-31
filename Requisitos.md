@@ -32,20 +32,8 @@ Relação de todos os requisitos funcionais. O ID está em forma de link para a 
 | [[RF-08]] | Gestão de [[Preparações|Glossário#preparação]] |
 | [[RF-09]] | Gestão de [[Processos|Glossário#processo]] |
 | [[RF-10]] | Gestão de [[Cardápios|Glossário#cardápio]] |
-| [[RF-11]] |  |
-| [[RF-12]] |  |
-
-### RF-11
-
-| Requisito Funcional | Descrição | Referências |
-|-----------------------------|-----------|:-----------:|
-| [[Centralização de Processos|Glossário#processo-centralizado]] | O sistema deve permitir o gerenciamento de [[Processos Centralizados|Glossário#processo-centralizado]], possibilitando funções de listagem, cadastro, edição e exclusão de [[Processos Centralizados|Glossário#processo-centralizado]]. ||
-
-### RF-12
-
-| Requisito Funcional | Descrição | Referências |
-|-----------------------------|-----------|:-----------:|
-| Gestão de [[Tipos de Cardápios|Glossário#tipo-de-cardápio]] | O sistema deve permitir o gerenciamento de [[Tipos de Cardápios|Glossário#tipo-de-cardápio]], possibilitando funções de listagem, cadastro, edição e exclusão de [[Tipos de Cardápios|Glossário#tipo-de-cardápio]]. ||
+| [[RF-11]] | [[Centralização de Processos|Glossário#processo-centralizado]] |
+| [[RF-12]] | Gestão de [[Tipos de Cardápios|Glossário#tipo-de-cardápio]] |
 
 ## 3. Regras de Negócio
 

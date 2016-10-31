@@ -59,6 +59,7 @@ Relação de todos os requisitos funcionais. O ID está em forma de link para a 
 ## 4. Requisitos Não Funcionais
 
 | Requisito Não Funcional | Categoria | Descrição |
+|:---:|---|---|
 | [[RNF-01]] | Usabilidade | O sistema deve possuir uma interface com o usuário intuitiva. Os usuários deverão ser capazes de operar plenamente todas as funcionalidades em no máximo 1 (um) dia de treinamento. |
 | [[RNF-02]] | Usabilidade | As telas do sistema devem possuir consistência visual. Os elementos visuais com mesmo significado e/ou comportamento devem ter ícones, tamanho, posições, cores e outras características visuais semelhantes em todas as telas. |
 | [[RNF-03]] | Usabilidade | Qualquer funcionalidade do sistema deve estar disponível em no máximo três passos (cliques) do usuário. |

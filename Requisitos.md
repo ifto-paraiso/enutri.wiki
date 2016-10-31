@@ -22,52 +22,22 @@ Este documento tem por objetivo centralizar o registro de requisitos funcionais,
 |:---:|----------|
 | [[RF-01]] | Gestão de [[Usuários|Glossário#usuário]] |
 | [[RF-02]] | Gestão de [[Unidades Executoras|Glossário#unidade-executora]] |
-| [[RF-03]] |  |
-| [[RF-04]] |  |
-| [[RF-05]] |  |
-| [[RF-06]] |  |
-| [[RF-07]] |  |
+| [[RF-03]] | Gestão de [[Nutrientes|Glossário#nutriente]]  |
+| [[RF-04]] | Gestão de [[Exercícios|Glossário#exercicio]] |
+| [[RF-05]] | Gestão de [[Alimentos|Glossário#alimento]] |
+| [[RF-06]] | Gestão de [[Modalidades de Ensino|Glossário#modalidade-de-ensino]] |
+| [[RF-07]] | Gestão de [[Referências Nutricionais|Glossário#referência-nutricional]] |
 | [[RF-08]] |  |
 | [[RF-09]] |  |
 | [[RF-10]] |  |
 | [[RF-11]] |  |
 | [[RF-12]] |  |
 
-### RF-02
-
-| Requisito Funcional | Descrição | Referências |
-|-----------------------------|-----------|:-----------:|
-|  | O sistema deve permitir o gerenciamento de [[Unidades Executoras|Glossário#unidade-executora]], possibilitando funções de listagem, cadastro, edição e exclusão de [[Unidades Executoras|Glossário#unidade-executora]]. ||
-
-### RF-03
-
-| Requisito Funcional | Descrição | Referências |
-|-----------------------------|-----------|:-----------:|
-| Gestão de [[Nutrientes|Glossário#nutriente]] | O sistema deve permitir o gerenciamento dos [[Nutrientes|Glossário#nutriente]] que comporão os [[Alimentos|Glossário#alimento]], possibilitando funções de listagem, cadastro, edição e exclusão de [[Nutrientes|Glossário#nutriente]]. ||
-
-### RF-04
-
-| Requisito Funcional | Descrição | Referências |
-|-----------------------------|-----------|:-----------:|
-| Gestão de [[Exercícios|Glossário#exercicio]] | O sistema deve permitir o gerenciamento de [[Exercícios Financeiros|Glossário#exercício]], possibilitando funções de listagem, cadastro, edição e exclusão de [[Exercícios|Glossário#exercício]] e de [[Participantes|Glossário#participante]] do [[Exercícios|Glossário#exercício]]. ||
-
-### RF-05
-
-| Requisito Funcional | Descrição | Referências |
-|-----------------------------|-----------|:-----------:|
-| Gestão de [[Alimentos|Glossário#alimento]] | O sistema deve permitir o gerenciamento dos [[Alimentos|Glossário#alimento]] que comporão os [[Cardápios|Glossário#cardápio]], possibilitando funções de listagem, cadastro, edição e exclusão de [[Alimentos|Glossário#alimento]] e dos [[Nutrientes|Glossário#nutriente]] que os compõem. ||
-
-### RF-06
-
-| Requisito Funcional | Descrição | Referências |
-|-----------------------------|-----------|:-----------:|
-| Gestão de [[Modalidades de Ensino|Glossário#modalidade-de-ensino]] | O sistema deve permitir o gerenciamento das [[Modalidades de Ensino|Glossário#modalidade-de-ensino]], possibilitando funções de listagem, cadastro, edição e exclusão de [[Modalidades|Glossário#modalidade-de-ensino]]. ||
-
 ### RF-07
 
 | Requisito Funcional | Descrição | Referências |
 |-----------------------------|-----------|:-----------:|
-| Gestão de [[Referências Nutricionais|Glossário#referência-nutricional]] | O sistema deve permitir o gerenciamento de [[Referências Nutricionais|Glossário#referência-nutricional]], possibilitando funções de listagem, cadastro, edição e exclusão de [[Referências|Glossário#referência-nutricionais]] e dos [[Nutrientes|Glossário#nutriente]] que as compõem. ||
+| | O sistema deve permitir o gerenciamento de [[Referências Nutricionais|Glossário#referência-nutricional]], possibilitando funções de listagem, cadastro, edição e exclusão de [[Referências|Glossário#referência-nutricionais]] e dos [[Nutrientes|Glossário#nutriente]] que as compõem. ||
 
 ### RF-08
 

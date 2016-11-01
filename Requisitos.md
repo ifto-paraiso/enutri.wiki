@@ -58,6 +58,17 @@ Relação de todos os requisitos funcionais. O ID está em forma de link para a 
 
 ## 4. Requisitos Não Funcionais
 
+### 4.1. Requisitos de Usabilidade
+
+* [[RNF-01.01]]
+
+### 4.2. Requisitos de Confiabilidade
+
+### 4.3. Requisitos de Desempenho
+
+### 4.4. Requisitos de Segurança
+
+~asdfasdf~
 | Requisito Não Funcional | Categoria | Descrição |
 |:---:|---|---|
 | [[RNF-01]] | Usabilidade | O sistema deve possuir uma interface com o usuário intuitiva. Os usuários deverão ser capazes de operar plenamente todas as funcionalidades em no máximo 1 (um) dia de treinamento. |

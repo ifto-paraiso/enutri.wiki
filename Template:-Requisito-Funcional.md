@@ -12,7 +12,7 @@ _[Nome do Requisito Funcional]_
 
 _[Descrição do requisito funcional]_
 
-## Casos de Uso
+## Referências
 
 * [[Documento de Requisitos]]
 

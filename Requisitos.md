@@ -69,7 +69,6 @@ Relação de todos os requisitos funcionais. O ID está em forma de link para a 
 | [[RNF-01.05]] | Classificação das mensagens |
 | [[RNF-01.06]] | Redação das mensagens |
 | [[RNF-01.07]] | Cancelamento de operações de cadastro/edição |
-| [[RNF-01.08]] | Navegadores (_browsers_) suportados |
 
 ### 4.2. Requisitos de Confiabilidade
 
@@ -87,6 +86,7 @@ Relação de todos os requisitos funcionais. O ID está em forma de link para a 
 | Requisito     | Título |
 |:-------------:|--------|
 | [[RNF-05.01]] | Modularidade |
+| [[RNF-05.02]] | Navegadores (_browsers_) suportados |
 
 ## 4.6. Restrições
 

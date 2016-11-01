@@ -60,7 +60,7 @@ Relação de todos os requisitos funcionais. O ID está em forma de link para a 
 | [[RN-12]] | O sistema não deve permitir dois usuários diferentes cadastrados com um mesmo endereço de email. |
 | [[RN-13]] | O email do usuário deve ser um endereço de email válido.  |
 | [[RN-14]] | Um usuário não pode possuir duas lotações na mesma Unidade Executora. |
-| [[RN-15]] | Um usuário não pode possuir duas lotações na mesma Unidade Executora. |
+| [[RN-15]] | São informações obrigatórias para a edição de usuário: nome, email, endereço, bairro, UF, município e telefone celular. |
 
 ## 4. Requisitos Não Funcionais
 

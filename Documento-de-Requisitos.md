@@ -94,7 +94,7 @@ Relação de todos os requisitos funcionais. O ID está em forma de link para a 
 | [[RNF-05.01]] | Modularidade |
 | [[RNF-05.02]] | Navegadores (_browsers_) suportados |
 
-## 4.6. Restrições
+### 4.6. Restrições
 
 | Requisito     | Título |
 |:-------------:|--------|

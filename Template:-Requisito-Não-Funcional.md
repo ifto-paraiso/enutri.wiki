@@ -29,4 +29,4 @@ _[Descrição do requisito não funcional.]_
 
 ## Referências
 
-* [[UC-xx]]
+* [[Documento de Requisitos|Requisitos]]

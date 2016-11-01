@@ -65,8 +65,11 @@ Relação de todos os requisitos funcionais. O ID está em forma de link para a 
 | [[RNF-01.01]] | Tempo de treinamento dos usuários |
 | [[RNF-01.02]] | Consistência visual |
 | [[RNF-01.03]] | Quantidade de cliques para acionar uma funcionalidade |
-| [[RNF-01.04]] |  |
-| [[RNF-01.05]] |  |
+| [[RNF-01.04]] | Prevenção de erros de definição de senha |
+| [[RNF-01.05]] | Classificação das mensagens |
+| [[RNF-01.06]] | Redação das mensagens |
+| [[RNF-01.07]] | Cancelamento de operações de cadastro/edição |
+| [[RNF-01.08]] | Navegadores (_browsers_) suportados |
 
 ### 4.2. Requisitos de Confiabilidade
 
@@ -89,12 +92,5 @@ Relação de todos os requisitos funcionais. O ID está em forma de link para a 
 
 | Requisito     | Título |
 |:-------------:|--------|
-| [[RNF-06.01]] | Modularidade |
-
-
-| [[RNF-06]] | Restrição  | O servidor do sistema deve operar em sistema operacional Linux. |
-| [[RNF-07]] | Usabilidade | Para prevenir erros do usuário, o sistema deve solicitar que uma senha seja digitada duas vezes em dois campos separados no ato da alteração de senha ou cadastro de um novo usuário. |
-| [[RNF-08]] | Usabilidade | As mensagens apresentadas pelo sistema devem ser classificadas nos tipos: sucesso, erro, alerta, ou informativa. |
-| [[RNF-09]] | Usabilidade | As mensagens apresentadas pelo sistema devem possuir uma redação simples e clara que, ao invés de intimidar o usuário com um alerta ou erro, indique uma saída construtiva ou possível solução para algum problema. |
-| [[RNF-10]] | Restrição  | Devido à improbabilidade de ocorrência, o cadastro ou alteração das informações das Unidades Federativas deve ser feito diretamente no banco de dados, sem necessidade de existir funcionalidade específica no sistema para essa finalidade.  |
-| [[RNF-11]] | Usabilidade | Toda funcionalidade de edição de dados (p. ex. cadastro e edição) deve possuir uma opção para cancelar a operação. |
+| [[RNF-06.01]] | Sistema operacional |
+| [[RNF-06.02]] | Gestão de Unidades Federativas |

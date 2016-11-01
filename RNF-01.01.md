@@ -4,6 +4,10 @@
 
 RNF-01.01
 
+## Título
+
+Tempo de treinamento dos usuários
+
 ## Categoria
 
 - [x] 01. Usabilidade
@@ -18,4 +22,6 @@ RNF-01.01
 - [ ] Desejável
 
 ## Descrição
+
+O sistema deve possuir uma interface com o usuário intuitiva. Os usuários deverão ser capazes de operar plenamente todas as funcionalidades em no máximo 1 (um) dia de treinamento.
 

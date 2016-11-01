@@ -60,7 +60,13 @@ Relação de todos os requisitos funcionais. O ID está em forma de link para a 
 
 ### 4.1. Requisitos de Usabilidade
 
-* [[RNF-01.01]]
+| Requisito     | Título |
+|:-------------:|--------|
+| [[RNF-01.01]] | Tempo de treinamento dos usuários |
+| [[RNF-01.02]] | Consistência visual |
+| [[RNF-01.03]] | Quantidade de cliques para acionar uma funcionalidade |
+| [[RNF-01.04]] |  |
+| [[RNF-01.05]] |  |
 
 ### 4.2. Requisitos de Confiabilidade
 
@@ -68,11 +74,8 @@ Relação de todos os requisitos funcionais. O ID está em forma de link para a 
 
 ### 4.4. Requisitos de Segurança
 
-~asdfasdf~
-| Requisito Não Funcional | Categoria | Descrição |
-|:---:|---|---|
-| [[RNF-01]] | Usabilidade | O sistema deve possuir uma interface com o usuário intuitiva. Os usuários deverão ser capazes de operar plenamente todas as funcionalidades em no máximo 1 (um) dia de treinamento. |
-| [[RNF-02]] | Usabilidade | As telas do sistema devem possuir consistência visual. Os elementos visuais com mesmo significado e/ou comportamento devem ter ícones, tamanho, posições, cores e outras características visuais semelhantes em todas as telas. |
+
+
 | [[RNF-03]] | Usabilidade | Qualquer funcionalidade do sistema deve estar disponível em no máximo três passos (cliques) do usuário. |
 | [[RNF-04]] | Desempenho  | As respostas das [[requisições|Glossário#requisição-http]] dos usuários deverão ser entregues em no máximo 4 (quatro) segundos.  |
 | [[RNF-05]] | Suportabilidade  | O sistema deve ter característica modular, de forma a facilitar o acréscimo de novas funcionalidades no futuro. |

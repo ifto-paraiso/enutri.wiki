@@ -25,3 +25,6 @@ Tempo de treinamento dos usuários
 
 O sistema deve possuir uma interface com o usuário intuitiva. Os usuários deverão ser capazes de operar plenamente todas as funcionalidades em no máximo 1 (um) dia de treinamento.
 
+## Referências
+
+* [[UC-01]]

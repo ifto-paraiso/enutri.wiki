@@ -6,7 +6,7 @@
 * **Requisitos**
     * [[Visão]]
     * [[Glossário]]
-    * [[Documento de Requisitos|Requisitos]]
+    * [[Documento de Requisitos]]
     * [[Modelo de Casos de Uso]]
     * [[Modelo de Domínio]]
 * **Arquitetura**

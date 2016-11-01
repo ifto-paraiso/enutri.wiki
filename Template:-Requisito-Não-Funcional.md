@@ -15,6 +15,7 @@ _[Título do requisito]_
 - [ ] 03. Desempenho
 - [ ] 04. Segurança
 - [ ] 05. Suportabilidade
+- [ ] 06. Restrição
 
 ## Prioridade
 

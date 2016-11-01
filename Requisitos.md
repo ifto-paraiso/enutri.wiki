@@ -72,13 +72,26 @@ Relação de todos os requisitos funcionais. O ID está em forma de link para a 
 
 ### 4.3. Requisitos de Desempenho
 
+| Requisito     | Título |
+|:-------------:|--------|
+| [[RNF-03.01]] | Tempo de resposta do sistema |
+
 ### 4.4. Requisitos de Segurança
 
 
+### 4.5. Requisitos de Suportabilidade
 
-| [[RNF-03]] | Usabilidade | Qualquer funcionalidade do sistema deve estar disponível em no máximo três passos (cliques) do usuário. |
-| [[RNF-04]] | Desempenho  | As respostas das [[requisições|Glossário#requisição-http]] dos usuários deverão ser entregues em no máximo 4 (quatro) segundos.  |
-| [[RNF-05]] | Suportabilidade  | O sistema deve ter característica modular, de forma a facilitar o acréscimo de novas funcionalidades no futuro. |
+| Requisito     | Título |
+|:-------------:|--------|
+| [[RNF-05.01]] | Modularidade |
+
+## 4.6. Restrições
+
+| Requisito     | Título |
+|:-------------:|--------|
+| [[RNF-06.01]] | Modularidade |
+
+
 | [[RNF-06]] | Restrição  | O servidor do sistema deve operar em sistema operacional Linux. |
 | [[RNF-07]] | Usabilidade | Para prevenir erros do usuário, o sistema deve solicitar que uma senha seja digitada duas vezes em dois campos separados no ato da alteração de senha ou cadastro de um novo usuário. |
 | [[RNF-08]] | Usabilidade | As mensagens apresentadas pelo sistema devem ser classificadas nos tipos: sucesso, erro, alerta, ou informativa. |

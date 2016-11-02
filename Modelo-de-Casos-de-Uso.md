@@ -28,24 +28,24 @@
 
 ## 3. Casos de Uso
 
-| ID | Nome do Caso de Uso | Status |
-|:--:|---------------------|--------|
-| [[UC-01]] | Gerenciar Usuários | [[Identificado|Glossário#status-de-caso-de-uso]] |
-| [[UC-02]] | Gerenciar Unidades Executoras | [[Identificado|Glossário#status-de-caso-de-uso]] |
-| [[UC-03]] | Gerenciar Nutrientes | [[Identificado|Glossário#status-de-caso-de-uso]] |
-| [[UC-04]] | Gerenciar Exercícios | [[Identificado|Glossário#status-de-caso-de-uso]] |
-| [[UC-05]] | Gerenciar Alimentos | [[Identificado|Glossário#status-de-caso-de-uso]] |
-| [[UC-06]] | Gerenciar Modalidades de Ensino | [[Identificado|Glossário#status-de-caso-de-uso]] |
-| [[UC-07]] | Gerenciar Referências Nutricionais | [[Identificado|Glossário#status-de-caso-de-uso]] |
-| [[UC-08]] | Gerenciar Preparações | [[Identificado|Glossário#status-de-caso-de-uso]] |
-| [[UC-09]] | Gerenciar Processos | [[Identificado|Glossário#status-de-caso-de-uso]] |
-| [[UC-10]] | Gerenciar Cardápios | [[Identificado|Glossário#status-de-caso-de-uso]] |
-| [[UC-11]] | Gerenciar Processos Centralizados | [[Identificado|Glossário#status-de-caso-de-uso]] |
-| [[UC-12]] | Realizar _Login_ | [[Identificado|Glossário#status-de-caso-de-uso]] |
-| [[UC-13]] | Realizar _Logout_ | [[Identificado|Glossário#status-de-caso-de-uso]] |
-| [[UC-14]] | Avaliar Processo | [[Identificado|Glossário#status-de-caso-de-uso]] |
-| [[UC-15]] | Alterar Senha | [[Identificado|Glossário#status-de-caso-de-uso]] |
-| [[UC-16]] | Gerenciar Tipos de Cardápios | [[Identificado|Glossário#status-de-caso-de-uso]] |
+| ID | Nome do Caso de Uso |
+|:--:|---------------------|
+| [[UC-01]] | Gerenciar Usuários |
+| [[UC-02]] | Gerenciar Unidades Executoras |
+| [[UC-03]] | Gerenciar Nutrientes |
+| [[UC-04]] | Gerenciar Exercícios |
+| [[UC-05]] | Gerenciar Alimentos |
+| [[UC-06]] | Gerenciar Modalidades de Ensino |
+| [[UC-07]] | Gerenciar Referências Nutricionais |
+| [[UC-08]] | Gerenciar Preparações |
+| [[UC-09]] | Gerenciar Processos |
+| [[UC-10]] | Gerenciar Cardápios |
+| [[UC-11]] | Gerenciar Processos Centralizados |
+| [[UC-12]] | Realizar _Login_ |
+| [[UC-13]] | Realizar _Logout_ |
+| [[UC-14]] | Avaliar Processo |
+| [[UC-15]] | Alterar Senha |
+| [[UC-16]] | Gerenciar Tipos de Cardápios |
 
 ## 4. Diagrama de Casos de Uso
 

@@ -4,7 +4,17 @@
 
 ## Elementos do Processo
 
+| Elemento | Descrição |
+|----------|-----------|
+|Ciclo de Vida||
+|Fase||
+|Atividade||
+|Tarefa||
+|Produto de Trabalho||
+
 ## Ciclo de Vida
+
+O ciclo de vida é dividido em quatro fases: Concepção, Elaboração, Construção e Transição.
 
 ### Fases
 
@@ -49,3 +59,15 @@
 ## Produtos de Trabalho
 
 ## Marcos
+
+## Metodologias e Ferramentas
+
+### Gestão do Projeto
+
+### Requisitos
+
+### Análise
+
+### Projeto
+
+### Implementação

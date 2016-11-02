@@ -45,7 +45,7 @@ O ciclo de vida é dividido em quatro fases: Concepção, Elaboração, Constru�
 
 #### Planejar a Iteração
 
-| Atividade | Descrição | Papéis   |Entradas | Saídas |
+| Tarefa    | Descrição | Papéis   |Entradas | Saídas |
 |-----------|-----------|----------|---------|--------|
 |Elaborar o Plano de Iteração||Gerente do Projeto<br>_Stakeholder_|Plano do Projeto|Plano de Iteração|
 
@@ -55,13 +55,27 @@ O ciclo de vida é dividido em quatro fases: Concepção, Elaboração, Constru�
 
 #### Planejar o Projeto
 
-| Atividade | Descrição | Papéis   |Entradas | Saídas |
+|  Tarefa   | Descrição | Papéis   |Entradas | Saídas |
 |-----------|-----------|----------|---------|--------|
 |Elaborar o Plano do Projeto||Gerente do Projeto<br>_Stakeholder_||Plano do Projeto|
 
 ### Requisitos
 
 #### Gerenciar os Requisitos
+
+|  Tarefa   | Descrição | Papéis   |Entradas | Saídas |
+|-----------|-----------|----------|---------|--------|
+|Encontrar e Refinar os Requisitos|||||
+|Encontrar e Especificar os Casos de Uso|||||
+|Elaborar os Casos de Teste|||||
+|Elaborar o Modelo de Domínio|||||
+
+#### Elaborar a Visão
+
+|  Tarefa   | Descrição | Papéis   |Entradas | Saídas |
+|-----------|-----------|----------|---------|--------|
+|Elaborar a Visão ||Gerente do Projeto<br>_Stakeholder_||Visão|
+|Refinar a Visão|||Visão|Visão|
 
 ### Análise
 

@@ -6,7 +6,7 @@
 
 | Elemento | Descrição |
 |----------|-----------|
-|Ciclo de Vida||
+|Papel||
 |Fase||
 |Atividade||
 |Tarefa||
@@ -73,14 +73,17 @@ O ciclo de vida é dividido em quatro fases: Concepção, Elaboração, Constru�
 
 ## Marcos
 
-## Metodologias e Ferramentas
+## Metodologias
 
-### Gestão do Projeto
+## Ferramentas
 
-### Requisitos
-
-### Análise
-
-### Projeto
-
-### Implementação
+|Ferramenta|Descrição|
+|----------|---------|
+|Astah Community||
+|GIT||
+|GitHub Code||
+|GitHub Issues||
+|GitHub Projects||
+|GitHub Wiki||
+|MySQL Workbench||
+|Netbeans IDE||

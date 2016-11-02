@@ -25,9 +25,13 @@
 
 O ciclo de vida é dividido em quatro fases: Concepção, Elaboração, Construção e Transição.
 
+![Ciclo de Vida](https://github.com/renatouchoa/enutri/blob/artefatos/processo/Ciclo%20de%20Vida.png)
+
 ### Fases
 
 #### Concepção
+
+![Fase de Concepção](https://github.com/renatouchoa/enutri/blob/artefatos/processo/Fase%20de%20Concep%C3%A7%C3%A3o.png)
 
 #### Elaboração
 

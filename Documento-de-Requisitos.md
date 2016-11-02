@@ -52,7 +52,7 @@ Relação de todos os requisitos funcionais. O ID está em forma de link para a 
 | [[RN-04]] | Todos os registros armazenados no banco de dados devem conter suas respectivas datas de cadastro. |
 | [[RN-05]] | O sistema deve armazenar a data da última alteração de todos os registros do banco de dados. |
 | [[RN-06]] | Os [[Usuários|Glossário#usuário]] com [[lotação|Glossário#lotação]] em alguma [[Unidade Executora|Glossário#unidade-executora]] só poderão gerenciar os [[Processos|Glossário#processo]] das [[Unidades Executoras|Glossário#unidade-executora]] nas quais estiver lotado. |
-| [[RN-07]] | Cada usuário só poderá a própria senha de acesso. Não deve ser permitido a nenhum usuário alterar a senha de outro usuário. |
+| [[RN-07]] | O Coordenador da Alimentação Escolar é o único usuário que deve ter permissão para alterar a senha de outro usuário. |
 | [[RN-08]] | A senha do usuário deverá ter no mínimo 8 dígitos. |
 | [[RN-09]] | A senha de acesso do usuário deverá passar por processo de _hash_ antes de ser armazenada no banco de dados. |
 | [[RN-10]] | São informações obrigatórias para o cadastro de usuário: nome, email, senha, endereço, bairro, UF, município e telefone celular. |

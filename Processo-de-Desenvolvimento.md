@@ -12,6 +12,15 @@
 |Tarefa||
 |Produto de Trabalho||
 
+## Papéis
+
+|Papel|Descrição|
+|-----|---------|
+|Analista||
+|Desenvolvedor||
+|_Stakeholder_||
+|||
+
 ## Ciclo de Vida
 
 O ciclo de vida é dividido em quatro fases: Concepção, Elaboração, Construção e Transição.
@@ -34,13 +43,17 @@ O ciclo de vida é dividido em quatro fases: Concepção, Elaboração, Constru�
 
 | Atividade | Descrição | Papéis   |Entradas | Saídas |
 |-----------|-----------|----------|---------|--------|
-|Elaborar o Plano de Iteração||Gerente do Projeto||Plano de Iteração|
+|Elaborar o Plano de Iteração||Gerente do Projeto<br>_Stakeholder_|Plano do Projeto|Plano de Iteração|
 
 #### Gerenciar a Iteração
 
 #### Encerrar a Iteração
 
 #### Planejar o Projeto
+
+| Atividade | Descrição | Papéis   |Entradas | Saídas |
+|-----------|-----------|----------|---------|--------|
+|Elaborar o Plano do Projeto||Gerente do Projeto<br>_Stakeholder_||Plano do Projeto|
 
 ### Requisitos
 

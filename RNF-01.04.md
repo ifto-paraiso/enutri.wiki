@@ -29,4 +29,5 @@ Para prevenir erros do usuário, o sistema deve solicitar que uma senha seja dig
 
 ## Referências
 
-* [[UC-xx]]
+* [[Documento de Requisitos]]
+* [[UC-01]]

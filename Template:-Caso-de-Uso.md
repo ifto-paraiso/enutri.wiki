@@ -1,4 +1,4 @@
-# Enutri: [UC-xx] Nome do Caso de Uso
+# Enutri: [UC-01] Gerenciar Usuários
 
 **Índice**
 * 1. [Descrição](#1-descrição)
@@ -6,39 +6,53 @@
 * 3. [Pré Condições](#3-pré-condições)
 * 4. [Fluxo Principal](#4-fluxo-principal)
 * 5. [Fluxos Alternativos](#5-fluxos-alternativos)
-* 6. [Fluxos Secundários (Subfluxos)](#6-fluxos-secundários-subfluxos)
+* 6. [Fluxos de Exceção](#6-fluxos-de-exceção)
 * 7. [Pós Condições](#7-pós-condições)
 
 ## 1. Descrição
 
+Este caso de uso descreve como um usuário utiliza o sistema para gerenciar a base de usuários.
+
 ## 2. Atores
+
+1. Coordenador da Alimentação Escolar
 
 ## 3. Pré Condições
 
 | PreC  | Condição | Referências |
 |:-----:|----------|:-----------:|
-|  00   |  |  |
+|  01   | O usuário deve estar autenticado e possuir permissão. | [[RN-01]] |
 
 ## 4. Fluxo Principal
 
-| Passo | Descrição | Referências |
-|:-----:|-----------|:-----------:|
-| 00    |  |  |
+**Descrição do FP**
+
+| Passo | Descrição | Alternativas | Exceções | Referências |
+|:-----:|-----------|:------------:|:--------:|:-----------:|
+|01|||||
 
 ## 5. Fluxos Alternativos
 
-### 5.1. [FA-01] Nome do Fluxo
+### FA-01
 
-| Passo | Descrição | Referências |
-|:-----:|-----------|:-----------:|
-| 00    |  |  |
+***Descrição do FA***
 
-## 6. Fluxos Secundários (Subfluxos)
+| Passo | Descrição | Alternativas | Exceções | Referências |
+|:-----:|-----------|:------------:|:--------:|:-----------:|
+|01|||||
 
-### 6.1. [FS-01] Nome do fluxo secundário
+## 6. Fluxos de Exceção
+
+### FE-01
+
+***Descrição do FE***
+
+| Passo | Descrição | Alternativas | Exceções | Referências |
+|:-----:|-----------|:------------:|:--------:|:-----------:|
+|01|||||
 
 ## 7. Pós Condições
 
 | PosC  | Condição | Referências |
 |:-----:|----------|:-----------:|
-|  00   |  |  |
+|01|||

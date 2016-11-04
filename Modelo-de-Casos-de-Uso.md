@@ -12,7 +12,7 @@
 
 ### 1.1. Referências
 
-* [[Documento de Requisitos|Requisitos]]
+* [[Documento de Requisitos]]
 * [[Glossário]]
 * [[Visão]]
 

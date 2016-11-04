@@ -29,4 +29,5 @@ Qualquer funcionalidade de edição de dados (p. ex. cadastro e edição) deve p
 
 ## Referências
 
-* [[UC-xx]]
+* [[Documento de Requisitos]]
+* [[UC-01]]

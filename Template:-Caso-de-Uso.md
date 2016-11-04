@@ -56,3 +56,9 @@ Este caso de uso descreve como um usuário utiliza o sistema para gerenciar a ba
 | PosC  | Condição | Referências |
 |:-----:|----------|:-----------:|
 |01|||
+
+## 8. Casos de Teste
+
+|Teste | Descrição |
+|:----:|:---------:|
+|[[TC-01.01]]| Gestão de Usuários |

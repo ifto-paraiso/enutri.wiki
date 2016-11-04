@@ -1,4 +1,4 @@
-# Enutri: [UC-01] Gerenciar Usuários
+# Enutri: [UC-xx] Nome do Caso de Uso
 
 **Índice**
 * 1. [Descrição](#1-descrição)
@@ -8,6 +8,7 @@
 * 5. [Fluxos Alternativos](#5-fluxos-alternativos)
 * 6. [Fluxos de Exceção](#6-fluxos-de-exceção)
 * 7. [Pós Condições](#7-pós-condições)
+* 8. [Casos de Teste](#8-casos-de-teste)
 
 ## 1. Descrição
 
@@ -60,5 +61,5 @@ Este caso de uso descreve como um usuário utiliza o sistema para gerenciar a ba
 ## 8. Casos de Teste
 
 |Teste | Descrição |
-|:----:|:---------:|
-|[[TC-01.01]]| Gestão de Usuários |
+|:----:|:---------|
+|[[TC-xx]]|  |

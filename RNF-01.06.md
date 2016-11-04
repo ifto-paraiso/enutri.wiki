@@ -28,4 +28,5 @@ Redação das mensagens.
 As mensagens apresentadas pelo sistema devem possuir uma redação simples e clara que, ao invés de intimidar o usuário com um alerta ou erro, indique uma saída construtiva ou possível solução para algum problema.
 ## Referências
 
-* [[UC-xx]]
+* [[Documento de Requisitos]]
+* [[UC-01]]

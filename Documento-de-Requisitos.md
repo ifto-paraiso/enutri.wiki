@@ -74,7 +74,7 @@ Relação de todos os requisitos funcionais. O ID está em forma de link para a 
 | [[RNF-01.04]] | Prevenção de erros de definição de senha |
 | [[RNF-01.05]] | Classificação das mensagens |
 | [[RNF-01.06]] | Redação das mensagens |
-| [[RNF-01.07]] | Cancelamento de operações de cadastro/edição |
+| [[RNF-01.07]] | Cancelamento de operações de cadastro/edição/exclusão. |
 
 ### 4.2. Requisitos de Confiabilidade
 

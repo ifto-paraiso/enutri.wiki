@@ -29,4 +29,5 @@ As mensagens apresentadas ao usuário devem ser classificadas nos tipos: sucesso
 
 ## Referências
 
-* [[UC-xx]]
+* [[Documento de Requisitos]]
+* [[UC-01]]

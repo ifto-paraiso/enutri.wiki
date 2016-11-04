@@ -6,7 +6,7 @@ RNF-01.07
 
 ## Título
 
-Cancelamento de operações de cadastro/edição.
+Cancelamento de operações de cadastro/edição/exclusão.
 
 ## Categoria
 
@@ -25,7 +25,7 @@ Cancelamento de operações de cadastro/edição.
 
 ## Descrição
 
-Qualquer funcionalidade de edição de dados (p. ex. cadastro e edição) deve possuir uma opção para cancelar a operação.
+Qualquer funcionalidade de edição de dados (p. ex. cadastro e edição) ou exclusão deve possuir uma opção para cancelar a operação antes da mesma ser confirmada.
 
 ## Referências
 

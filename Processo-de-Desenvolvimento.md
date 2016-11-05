@@ -65,7 +65,8 @@ O ciclo de vida é dividido em quatro fases: Concepção, Elaboração, Constru�
 
 |  Tarefa   | Descrição | Papéis   |Entradas | Saídas |
 |-----------|-----------|----------|---------|--------|
-|Encontrar e Refinar os Requisitos|||||
+|Capturar Vocabulário||||[[Glossário]]|
+|Encontrar e Refinar os Requisitos||||[[Modelo de Casos de Uso]]<br>[[Documento de Requisitos]]|
 |Encontrar e Especificar os Casos de Uso|||||
 |Elaborar os Casos de Teste|||||
 |Elaborar o Modelo de Domínio|||||

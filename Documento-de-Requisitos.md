@@ -62,6 +62,7 @@ Relação de todos os requisitos funcionais. O ID está em forma de link para a 
 | [[RN-14]] | Restrição de lotação do Usuário. |
 | [[RN-15]] | Dados exigidos edição de um Usuário. |
 | [[RN-16]] | Dados obrigatórios no cadastro e edição de uma UEx. |
+| [[RN-17]] | Dados obrigatórios no cadastro e edição de um Nutriente. |
 
 ## 4. Requisitos Não Funcionais
 

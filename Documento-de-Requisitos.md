@@ -90,6 +90,9 @@ Relação de todos os requisitos funcionais. O ID está em forma de link para a 
 
 ### 4.4. Requisitos de Segurança
 
+| Requisito     | Título |
+|:-------------:|--------|
+| [[RNF-04.01]] | Uso de protocolo seguro. |
 
 ### 4.5. Requisitos de Suportabilidade
 

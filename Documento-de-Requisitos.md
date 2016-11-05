@@ -63,6 +63,8 @@ Relação de todos os requisitos funcionais. O ID está em forma de link para a 
 | [[RN-15]] | Dados exigidos edição de um Usuário. |
 | [[RN-16]] | Dados obrigatórios no cadastro e edição de uma UEx. |
 | [[RN-17]] | Dados obrigatórios no cadastro e edição de um Nutriente. |
+| [[RN-18]] | Dados obrigatórios no cadastro e edição de um Exercício. |
+| [[RN-19]] | Dados obrigatórios no cadastro e edição de um Participante de um Exercício. |
 
 ## 4. Requisitos Não Funcionais
 

@@ -72,7 +72,8 @@ O processo de desenvolvimento segue o modelo de ciclo de vida iterativo e increm
 
 | Fase      | Iteração     | Objetivos  | Início     | Fim        | Duração  |
 |:---------:|:------------:|------------|:----------:|:----------:|:--------:|
-| Concepção | [[I1|IP-I1]] |            | 27/10/2016 | 30/10/2016 | 3 dias   |
+| Concepção | [[I1|IP-I1]] | Iniciar o projeto e descrever a visão do produto e do problema a ser resolvido. | 27/10/2016 | 30/10/2016 | 3 dias   |
+|Concepção|[[E1|IP-E1]]|Refinar os requisitos, especificar os casos de uso e elaborar casos de teste.|30/10/2016||10 dias|
 
 ### 4.3. Marcos
 

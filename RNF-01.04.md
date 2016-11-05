@@ -25,7 +25,7 @@ Prevenção de erros na definição de senha.
 
 ## Descrição
 
-Para prevenir erros do usuário, o sistema deve solicitar que uma senha seja digitada duas vezes em dois campos separados no ato da alteração de senha ou cadastro de um novo usuário.
+Para prevenir erros do usuário, o sistema deve solicitar que uma senha seja digitada duas vezes em dois campos separados no ato da alteração/redefinição de senha ou cadastro de um novo usuário.
 
 ## Referências
 

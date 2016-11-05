@@ -11,7 +11,9 @@
     * [[Modelo de Domínio]]
 * **Arquitetura**
     * [[Documento da Arquitetura]]
-* **Desenvolvimento**
+* **Projeto**
+    * [[Modelo Lógico do Banco de Dados]]
+* **Implementação**
     * [[Repositório de Produção|Repositórios]]
     * [[Repositório de Testes|Repositórios]]
 

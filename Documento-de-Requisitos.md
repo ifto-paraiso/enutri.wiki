@@ -52,7 +52,7 @@ Relação de todos os requisitos funcionais. O ID está em forma de link para a 
 | [[RN-04]] | Regra para criação de registros no banco de dados. |
 | [[RN-05]] | Regra para edição de registros no banco de dados. |
 | [[RN-06]] | Restrição de acesso a usuários lotados. |
-| [[RN-07]] | Cada usuário deve possuir permissão para alterar apenas a própria senha. |
+| [[RN-07]] | Restrição para alteração da senha do Usuário. |
 | [[RN-08]] | A senha do usuário deverá ter no mínimo 8 dígitos. |
 | [[RN-09]] | Criptografia de senha. |
 | [[RN-10]] | Dados exigidos no cadastro de Usuários. |

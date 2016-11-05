@@ -30,8 +30,8 @@ Este documento tem por objetivo documentar a primeira iteração da fase de Conc
 |:----------:|--------------------------------|
 | 27/10/2016 | Início da iteração             |
 | 30/10/2016 | [[Visão]] definida             |
-|            | [[Plano do Projeto]] definido  |
-| (30/10/2016) | Previsão do término da iteração |
+| 30/10/2016 | [[Plano do Projeto]] definido  |
+| 30/10/2016 | Término da iteração            |
 
 ## 4. Tarefas
 
@@ -52,7 +52,12 @@ Este documento tem por objetivo documentar a primeira iteração da fase de Conc
 
 ## 5. Critérios de Avaliação
 
-1. [[Visão]] definida e aceita;
+1. [[Visão]] definida;
+1. [[Plano do Projeto]] elaborado;
+1. [[Documento de Requisitos]] elaborado, identificando os principais requisitos;
+1. [[Modelo de Domínio]] elaborado, com entidades, atributos e relacionamentos identificados;
+1. [[Modelo de Casos de Uso]] elaborado, com atores e casos de uso identificados;
+1. Aprovação dos produtos pelos _stakeholders_.
 
 ## 6. Resultados
 
@@ -64,8 +69,15 @@ Devido a restrições impostas pelo tempo previsto para a finalização do proje
 
 ### 6.2. Avaliação
 
-1.  [[Visão]] foi definida e aceita, podendo ser refinada nas etapas posteriores do projeto, caso seja necessário;
+1. [[Visão]] foi definida, podendo ser refinada nas etapas posteriores do projeto, caso seja necessário;
+1. [[Plano do Projeto]] elaborado, com cronograma estimado e ciclo de vida descrito;
+1. [[Documento de Requisitos]] elaborado, identificando os requisitos funcionais do sistema;
+1. [[Modelo de Domínio]] elaborado, com entidades, atributos e relacionamentos identificados.
+1. [[Modelo de Casos de Uso]] elaborado, com atores e casos de uso identificados;
+1. Artefatos discutidos, avaliados e aceitos pelos _stakeholders_.
 
 ### 6.3. Considerações
+
+A Fase de Concepção buscou identificar os requisitos em uma perspectiva abrangente, buscando acordo entre os _stakeholders_ sobre o problema a ser resolvido. Na Fase de Elaboração os requisitos serão refinados em nível suficiente para a implementação da solução.
 
 ### 6.4. Lições Aprendidas

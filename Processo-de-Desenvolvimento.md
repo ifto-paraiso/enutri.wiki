@@ -1,8 +1,8 @@
 # Enutri: Processo de Desenvolvimento
 
-## Introdução
+## 1. Introdução
 
-## Elementos do Processo
+## 2. Elementos do Processo
 
 | Elemento | Descrição |
 |----------|-----------|
@@ -12,7 +12,7 @@
 |Tarefa||
 |Produto de Trabalho||
 
-## Papéis
+## 3. Papéis
 
 |Papel|Descrição|
 |-----|---------|
@@ -21,47 +21,57 @@
 |_Stakeholder_||
 |||
 
-## Ciclo de Vida
+## 4. Ciclo de Vida
 
 O ciclo de vida é dividido em quatro fases: Concepção, Elaboração, Construção e Transição.
 
 ![Ciclo de Vida](https://github.com/renatouchoa/enutri/blob/artefatos/processo/Ciclo%20de%20Vida.png)
 
-### Fases
+### 4.1. Fases
 
-#### Concepção
+#### 4.1.1. Concepção
 
 ![Fase de Concepção](https://github.com/renatouchoa/enutri/blob/artefatos/processo/Fase%20de%20Concep%C3%A7%C3%A3o.png)
 
-#### Elaboração
+#### 4.1.2. Elaboração
 
-#### Construção
+#### 4.1.3. Construção
 
-#### Transição
+#### 4.1.4. Transição
 
-## Atividades
+## 5. Atividades
 
-### Gestão do Projeto
+### 5.1. Gestão do Projeto
 
-#### Planejar a Iteração
+#### 5.1.1. Planejar a Iteração
 
-| Tarefa    | Descrição | Papéis   |Entradas | Saídas |
-|-----------|-----------|----------|---------|--------|
-|Elaborar o Plano de Iteração||Gerente do Projeto<br>_Stakeholder_|Plano do Projeto|Plano de Iteração|
+##### 5.1.1.1. Elaborar o Plano de Iteração
 
-#### Gerenciar a Iteração
+#### 5.1.2. Gerenciar a Iteração
 
-#### Encerrar a Iteração
+##### 5.1.2.1. Avaliar a Iteração
 
-#### Planejar o Projeto
+#### 5.1.3. Encerrar a Iteração
 
-|  Tarefa   | Descrição | Papéis   |Entradas | Saídas |
-|-----------|-----------|----------|---------|--------|
-|Elaborar o Plano do Projeto||Gerente do Projeto<br>_Stakeholder_||Plano do Projeto|
+##### 5.1.3.1. Atualizar o Plano do Projeto
 
-### Requisitos
+#### 5.1.4. Planejar o Projeto
 
-#### Gerenciar os Requisitos
+##### 5.1.4.1. Elaborar o Plano do Projeto
+
+### 5.2. Requisitos
+
+#### 5.2.1. Gerenciar os Requisitos
+
+##### 5.2.1.1. Capturar Vocabulário
+
+##### 5.2.1.2. Encontrar e Refinar Requisitos
+
+##### 5.2.1.3. Encontrar e Especificar Casos de Uso
+
+##### 5.2.1.4. Elaborar Casos de Teste
+
+##### 5.2.1.5. Elaborar o Modelo de Domínio
 
 |  Tarefa   | Descrição | Papéis   |Entradas | Saídas |
 |-----------|-----------|----------|---------|--------|

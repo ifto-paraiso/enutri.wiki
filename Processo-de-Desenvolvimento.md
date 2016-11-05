@@ -51,6 +51,8 @@ O ciclo de vida é dividido em quatro fases: Concepção, Elaboração, Constru�
 
 ##### 5.1.2.1. Avaliar a Iteração
 
+##### 5.1.2.2. Manter a Lista de Tarefas
+
 #### 5.1.3. Encerrar a Iteração
 
 ##### 5.1.3.1. Atualizar o Plano do Projeto
@@ -67,9 +69,9 @@ O ciclo de vida é dividido em quatro fases: Concepção, Elaboração, Constru�
 
 ##### 5.2.1.2. Encontrar e Refinar Requisitos
 
-##### 5.2.1.3. Encontrar e Especificar Casos de Uso
+##### 5.2.1.3. Encontrar e Especificar os Casos de Uso
 
-##### 5.2.1.4. Elaborar Casos de Teste
+##### 5.2.1.4. Elaborar os Casos de Teste
 
 ##### 5.2.1.5. Elaborar o Modelo de Domínio
 
@@ -97,6 +99,10 @@ O ciclo de vida é dividido em quatro fases: Concepção, Elaboração, Constru�
 ### Implementação
 
 ### Implantação
+
+#### Treinar os Usuários
+
+#### Homologar o Produto
 
 ## Produtos de Trabalho
 

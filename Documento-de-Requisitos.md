@@ -44,23 +44,23 @@ Relação de todos os requisitos funcionais. O ID está em forma de link para a 
 
 ## 3. Regras de Negócio
 
-| Regra de Negócio | Descrição |
+| Regra de Negócio | Descrição sucinta |
 |:---:|---|
-| [[RN-01]] | Ao solicitar a utilização de uma funcionalidade, o sistema deve conceder permissão apenas se o usuário estiver autenticado e pertencer a um grupo de usuários com permissão para utilizar essa funcionalidade. |
-| [[RN-02]] | O sistema deve impedir a emissão de [[Previsão de Aquisição|Glossário#previsão-de-aquisição]] de [[Processos|Glossário#processo]] rejeitados pelo(a) [[Nutricionista|Glossário#nutricionista]]. |
-| [[RN-03]] | Sempre que houver qualquer alteração em qualquer cardápio, o processo ao qual ele pertence deve receber o status de "Aguardando Avaliação". |
-| [[RN-04]] | Todos os registros armazenados no banco de dados devem conter suas respectivas datas de cadastro. |
-| [[RN-05]] | O sistema deve armazenar a data da última alteração de todos os registros do banco de dados. |
-| [[RN-06]] | Os [[Usuários|Glossário#usuário]] com [[lotação|Glossário#lotação]] em alguma [[Unidade Executora|Glossário#unidade-executora]] só poderão gerenciar os [[Processos|Glossário#processo]] das [[Unidades Executoras|Glossário#unidade-executora]] nas quais estiver lotado. |
+| [[RN-01]] | Controle de acesso geral. |
+| [[RN-02]] | Controle de emissão de Previsão de Aquisição. |
+| [[RN-03]] | Regra para edição de Cardápio. |
+| [[RN-04]] | Regra para criação de registros no banco de dados. |
+| [[RN-05]] | Regra para edição de registros no banco de dados. |
+| [[RN-06]] | Restrição de acesso a usuários lotados. |
 | [[RN-07]] | Cada usuário deve possuir permissão para alterar apenas a própria senha. |
 | [[RN-08]] | A senha do usuário deverá ter no mínimo 8 dígitos. |
-| [[RN-09]] | A senha de acesso do usuário deverá passar por processo de _hash_ antes de ser armazenada no banco de dados. |
-| [[RN-10]] | São informações obrigatórias para o cadastro de usuário: nome, email, senha, endereço, bairro, UF, município e telefone celular. |
-| [[RN-11]] | No cadastro, alteração e redefinição de senha de um usuário, os valores dos campos "Senha" e "Confirmação" de senha devem ser iguais. |
-| [[RN-12]] | O sistema não deve permitir dois usuários diferentes cadastrados com um mesmo endereço de email. |
-| [[RN-13]] | O email do usuário deve ser um endereço de email válido.  |
-| [[RN-14]] | Um usuário não pode possuir duas lotações na mesma Unidade Executora. |
-| [[RN-15]] | São informações obrigatórias para a edição de usuário: nome, email, endereço, bairro, UF, município e telefone celular. |
+| [[RN-09]] | Criptografia de senha. |
+| [[RN-10]] | Dados exigidos no cadastro de Usuários. |
+| [[RN-11]] | Validação de senha (confirmação de senha). |
+| [[RN-12]] | Validação do email do Usuário (email único). |
+| [[RN-13]] | Validação do email do Usuário (email válido).  |
+| [[RN-14]] | Restrição de lotação do Usuário. |
+| [[RN-15]] | Dados exigidos edição de um Usuário. |
 | [[RN-16]] | Dados obrigatórios no cadastro e edição de uma UEx. |
 
 ## 4. Requisitos Não Funcionais

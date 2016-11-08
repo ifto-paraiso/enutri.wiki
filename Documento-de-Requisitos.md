@@ -66,6 +66,9 @@ Relação de todos os requisitos funcionais. O ID está em forma de link para a 
 | [[RN-18]] | Dados obrigatórios no cadastro e edição de um Exercício. |
 | [[RN-19]] | Dados obrigatórios no cadastro e edição de um Participante de um Exercício. |
 | [[RN-20]] | Ano único para cada Exercício. |
+| [[RN-21]] | Dados obrigatórios no cadastro e edição de um Alimento. |
+| [[RN-22]] | Validação do fator de conversão de unidade de medida do Alimento. |
+
 
 ## 4. Requisitos Não Funcionais
 

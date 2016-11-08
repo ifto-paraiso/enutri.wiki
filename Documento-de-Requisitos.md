@@ -71,6 +71,7 @@ Relação de todos os requisitos funcionais. O ID está em forma de link para a 
 | [[RN-23]] | Validação dos dados do Nutriente do Alimento. |
 | [[RN-24]] | Validação dos dados da Modalidade de Ensino. |
 | [[RN-25]] | Validação dos dados da Referência Nutricional |
+| [[RN-26]] | Validação dos dados do Nutriente da Referência Nutricional |
 
 ## 4. Requisitos Não Funcionais
 

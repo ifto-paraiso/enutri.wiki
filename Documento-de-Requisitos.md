@@ -74,6 +74,7 @@ Relação de todos os requisitos funcionais. O ID está em forma de link para a 
 | [[RN-26]] | Validação dos dados do Nutriente da Referência Nutricional. |
 | [[RN-27]] | Validação dos dados da Preparação. |
 | [[RN-28]] | Validação dos dados do Ingrediente de uma Preparação. |
+| [[RN-29]] | Validação dos dados da Centralização. |
 
 ## 4. Requisitos Não Funcionais
 

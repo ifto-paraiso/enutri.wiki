@@ -46,6 +46,7 @@
 | [[UC-14]] | Avaliar Processo |
 | [[UC-15]] | Alterar Senha |
 | [[UC-16]] | Gerenciar Tipos de Cardápios |
+| [[UC-17]] | Exibir Boas Vindas |
 
 ## 4. Diagrama de Casos de Uso
 

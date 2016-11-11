@@ -21,6 +21,18 @@
 |_Stakeholder_||
 |||
 
+## Disciplinas
+
+### Análise e Projeto
+
+### Implementação
+
+### Gestão do Projeto
+
+### Requisitos
+
+### Teste
+
 ## <a name="lifecycle"></a>4. Ciclo de Vida
 
 O ciclo de vida é dividido em quatro fases: Concepção, Elaboração, Construção e Transição.

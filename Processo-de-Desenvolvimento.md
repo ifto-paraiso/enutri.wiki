@@ -1,8 +1,8 @@
 # Enutri: Processo de Desenvolvimento
 
-## 1. Introdução
+## <a name="introducao"></a>1. Introdução
 
-## 2. Elementos do Processo
+## <a name="elementos"></a>2. Elementos do Processo
 
 | Elemento | Descrição |
 |----------|-----------|
@@ -12,7 +12,7 @@
 |Tarefa||
 |Produto de Trabalho||
 
-## 3. Papéis
+## <a name="papeis"></a>3. Papéis
 
 |Papel|Descrição|
 |-----|---------|
@@ -21,23 +21,31 @@
 |_Stakeholder_||
 |||
 
-## 4. Ciclo de Vida
+## <a name="lifecycle"></a>4. Ciclo de Vida
 
 O ciclo de vida é dividido em quatro fases: Concepção, Elaboração, Construção e Transição.
 
 ![Ciclo de Vida](https://github.com/renatouchoa/enutri/blob/artefatos/processo/Ciclo%20de%20Vida.png)
 
-### 4.1. Fases
+### <a name="fases"></a>4.1. Fases
 
-#### 4.1.1. Concepção
+#### <a name="fase-concepcao"></a>4.1.1. Concepção
 
 ![Fase de Concepção](https://github.com/renatouchoa/enutri/blob/artefatos/processo/Fase%20de%20Concep%C3%A7%C3%A3o.png)
 
-#### 4.1.2. Elaboração
+#### <a name="fase-elaboracao"></a>4.1.2. Elaboração
 
-#### 4.1.3. Construção
+##### <a name="fase-elaboracao-arquitetura"></a>4.1.2.1. Desenvolvimento da Arquitetura
 
-#### 4.1.4. Transição
+##### <a name="fase-elaboracao-ui"></a>4.1.2.2. Desenvolvimento da Interface com o Usuário
+
+##### <a name="fase-elaboracao-construcao"></a>4.1.2.3. Planejamento da Construção
+
+##### <a name="fase-elaboracao-arquitetura"></a>4.1.2.4. Refinamento dos Requisitos
+
+#### <a name="fase-construcao"></a>4.1.3. Construção
+
+#### <a name="fase-transicao"></a>4.1.4. Transição
 
 ## 5. Atividades
 

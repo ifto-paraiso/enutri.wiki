@@ -53,6 +53,12 @@ O ciclo de vida é dividido em quatro fases: Concepção, Elaboração, Constru�
 
 #### 5.1.1. Planejar a Iteração
 
+Desenvolver um plano detalhado para uma única iteração e identificar os seus objetivos e critérios de avaliação.
+
+|Papéis|Entradas|Saídas|
+|---|---|---|
+|- Todos|- Plano do Projeto<br>- Visão|- Plano do Projeto<br>- Plano de Iteração|
+
 ##### 5.1.1.1. Elaborar o Plano de Iteração
 
 #### 5.1.2. Gerenciar a Iteração

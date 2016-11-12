@@ -25,13 +25,59 @@
 
 ### Análise e Projeto
 
+#### Tarefa: Analisar e Descrever os Requisitos Arquiteturais
+
+#### Tarefa: Analisar os Requisitos do Banco de Dados
+
+#### Tarefa: Desenvolver o Banco de Dados
+
+#### Tarefa: Projetar a Solução
+
+#### 
+
 ### Implementação
+
+#### Tarefa: Desenvolver a Arquitetura
+
+#### Tarefa: Implementar Solução
 
 ### Gestão do Projeto
 
+#### Tarefa: Planejar o Projeto
+
+#### Tarefa: Planejar a Iteração
+
+#### Tarefa: Gerenciar a Iteração
+
+#### Tarefa: Encerrar a Iteração
+
 ### Requisitos
 
+#### Tarefa: Definir a Visão
+
+#### Tarefa: Encontrar e Descrever os Requisitos
+
+#### Tarefa: Detalhar os Requisitos
+
 ### Teste
+
+#### Tarefa: Criar Casos de Teste
+
+#### Tarefa: Testar o Sistema no Ambiente do Usuário
+
+#### Tarefa: Implementar Testes Unitários
+
+#### Tarefa: Testar Solução
+
+### Implantação
+
+#### Tarefa: Integrar Solução
+
+#### Tarefa: Treinar os Usuários
+
+#### Tarefa: Implantar o Sistema no Ambiente do Usuário
+
+#### Tarefa: Obter Aceite do _Stakeholder_
 
 ## <a name="lifecycle"></a>4. Ciclo de Vida
 

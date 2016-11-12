@@ -33,8 +33,6 @@
 
 #### Tarefa: Projetar a Solução
 
-#### 
-
 ### Implementação
 
 #### Tarefa: Desenvolver a Arquitetura
@@ -93,17 +91,15 @@ O ciclo de vida é dividido em quatro fases: Concepção, Elaboração, Constru�
 
 #### <a name="fase-elaboracao"></a>4.1.2. Elaboração
 
-##### <a name="fase-elaboracao-arquitetura"></a>4.1.2.1. Desenvolvimento da Arquitetura
-
-##### <a name="fase-elaboracao-ui"></a>4.1.2.2. Desenvolvimento da Interface com o Usuário
-
-##### <a name="fase-elaboracao-construcao"></a>4.1.2.3. Planejamento da Construção
-
-##### <a name="fase-elaboracao-arquitetura"></a>4.1.2.4. Refinamento dos Requisitos
+![Fase de Elaboração](https://github.com/renatouchoa/enutri/blob/artefatos/processo/Fase%20de%20Elabora%C3%A7%C3%A3o.png)
 
 #### <a name="fase-construcao"></a>4.1.3. Construção
 
+![Fase de Construção](https://github.com/renatouchoa/enutri/blob/artefatos/processo/Fase%20de%20Constru%C3%A7%C3%A3o.png)
+
 #### <a name="fase-transicao"></a>4.1.4. Transição
+
+![Fase de Transição](https://github.com/renatouchoa/enutri/blob/artefatos/processo/Fase%20de%20Transi%C3%A7%C3%A3o.png)
 
 ## Produtos de Trabalho
 

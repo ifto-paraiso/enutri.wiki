@@ -2,7 +2,7 @@
 
 |Iteração Anterior| Fase Atual | Iteração Atual | Próxima Iteração |
 |:---------------:|:----------:|:----:|:----------------:|
-|[[I1|IP-I1]]|**Elaboração**|**E1**|[[E1|IP-E2]]|
+|[[I1|IP-I1]]|**Elaboração**|**E1**|[[E2|IP-E2]]|
 
 **Índice**
 * 1. [Introdução](#introducao)

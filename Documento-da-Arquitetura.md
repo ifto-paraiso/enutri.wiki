@@ -6,4 +6,4 @@
 
 ## 2. Diagrama
 
-[![Diagrama do Modelo Lógico do Banco de Dados](https://github.com/renatouchoa/enutri/blob/artefatos/diagramas/db-logico.png)](https://github.com/renatouchoa/enutri/blob/artefatos/diagramas/db-logico.png)
+[![Diagrama do Modelo Lógico do Banco de Dados](https://github.com/renatouchoa/enutri/blob/artefatos/diagramas/db-logico.png)](https://raw.githubusercontent.com/renatouchoa/enutri/artefatos/diagramas/db-logico.png)

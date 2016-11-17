@@ -33,8 +33,8 @@ Desenvolver o banco de dados da aplicação.
 
 | Data       | Descrição                      |
 |:----------:|--------------------------------|
-| 30/10/2016 | Início da iteração             |
-| 15/11/2016 | Término da iteração            |
+| 15/11/2016 | Início da iteração             |
+| 17/11/2016 | Término da iteração            |
 
 ## 4. <a name="criterios"></a>Critérios de Avaliação
 

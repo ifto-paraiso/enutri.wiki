@@ -11,4 +11,4 @@
 
 ## 2. Diagrama
 
-![Modelo de Domínio](https://github.com/renatouchoa/enutri/blob/artefatos/diagramas/dominio.png)
+[![Modelo de Domínio](https://github.com/renatouchoa/enutri/blob/artefatos/diagramas/dominio.png)](https://github.com/renatouchoa/enutri/blob/artefatos/diagramas/dominio.png)

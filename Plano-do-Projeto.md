@@ -75,7 +75,8 @@ O processo de desenvolvimento segue o modelo de ciclo de vida iterativo e increm
 | Concepção | [[I1|IP-I1]] | Iniciar o projeto e descrever a visão do produto e do problema a ser resolvido. | 27/10/2016 | 30/10/2016 | 3 dias   |
 |Elaboração|[[E1|IP-E1]]|Refinar os requisitos, especificar os casos de uso e elaborar casos de teste.|30/10/2016|15/11/2016|16 dias|
 |Elaboração|[[E2|IP-E2]]|Desenvolver o banco de dados da aplicação.|15/11/2016|17/11/2016|2 dias|
-|Elaboração|[[E3|IP-E3]]|Desenvolve dos sistemas de autenticação e controle de acesso|22/12/2016|23/12/2016|1 dia|
+|Elaboração|[[E3|IP-E3]]|Desenvolver os sistemas de autenticação e controle de acesso|22/12/2016|23/12/2016|1 dia|
+|Construção|[[C1|IP-C1]]|Desenvolver demais funcionalidade da gestão de usuários.|23/12/2016|24/12/2016|1 dia|
 
 ### 4.3. Marcos
 
